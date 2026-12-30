@@ -1,0 +1,188 @@
+{
+  "_comment": "党史/党政科普视频栏目注册表。PPT 里的视频链接一律来自这里的**栏目页实时抓取**，不是本文件里写死的地址——视频页会下架、会换 URL，写死必腐烂。",
+  "_rule": [
+    "禁止凭记忆或猜测生成任何视频 URL、视频 ID、集数、时长。",
+    "生成 PPT 视频页时：先从 columns 里的 url 实时抓取，解析出 {标题, 视频页 URL, 所属栏目}，只写抓到的东西。",
+    "抓取失败就明确写'未获取到视频链接'并说明原因，不要用占位链接糊过去。",
+    "video_url 用视频**页面**地址（可在浏览器播放），不要试图解析 mp4/m3u8 直链——那是站方播放器接口，随时会变。",
+    "columns 里的 example 仅供解析器自测，不得写进任何成品材料。"
+  ],
+  "_verified": "2026-10-11",
+  "link_patterns": {
+    "cctv_family_video": "/\\d{4}-\\d{2}-\\d{2}/VIDE\\d+\\.shtml",
+    "cctv_family_article": "/\\d{4}-\\d{2}-\\d{2}/ARTI\\d+\\.shtml",
+    "note": "共产党员网视频页与文章页共用日期目录，靠 VIDE / ARTI 前缀区分；同一栏目页往往两种混排，取视频要按前缀过滤"
+  },
+  "columns": [
+    {
+      "id": "dkkjl_zhanbo",
+      "site_id": "onethreesevenone",
+      "name": "“党课开讲啦”党课展播",
+      "url": "https://www.12371.cn/special/dkkjl/dkzb/",
+      "kind": "party_lesson_video",
+      "topic": ["党课", "精品党课", "党员教育"],
+      "priority": 1,
+      "verified_video_count": 311,
+      "example": "https://www.12371.cn/2025-01-16/VIDE1737004081039151.shtml",
+      "note": "党员教育视频最大库存，做党课课件首选"
+    },
+    {
+      "id": "dkkjl",
+      "site_id": "onethreesevenone",
+      "name": "“党课开讲啦”活动专栏",
+      "url": "https://www.12371.cn/special/dkkjl/",
+      "kind": "party_lesson_video",
+      "topic": ["党课", "活动"],
+      "priority": 2
+    },
+    {
+      "id": "dyjydsp18",
+      "site_id": "onethreesevenone",
+      "name": "第十八届全国党员教育电视片观摩交流活动获奖作品展播",
+      "url": "https://www.12371.cn/special/dyjydsp18/",
+      "kind": "documentary",
+      "topic": ["党员教育电视片", "先进典型", "纪录片"],
+      "priority": 1,
+      "verified_video_count": 42
+    },
+    {
+      "id": "by9",
+      "site_id": "onethreesevenone",
+      "name": "《榜样9》专题节目",
+      "url": "https://www.12371.cn/special/by9/",
+      "kind": "role_model",
+      "topic": ["榜样", "先进典型", "优秀共产党员"],
+      "priority": 1,
+      "verified_video_count": 9
+    },
+    {
+      "id": "by10",
+      "site_id": "onethreesevenone",
+      "name": "《榜样10》专题节目",
+      "url": "https://www.12371.cn/special/by10/",
+      "kind": "role_model",
+      "topic": ["榜样", "先进典型"],
+      "priority": 1,
+      "verified_video_count": 1
+    },
+    {
+      "id": "by8",
+      "site_id": "onethreesevenone",
+      "name": "《榜样8》专题节目",
+      "url": "https://www.12371.cn/special/by8/",
+      "kind": "role_model",
+      "topic": ["榜样", "先进典型"],
+      "priority": 2
+    },
+    {
+      "id": "by7",
+      "site_id": "onethreesevenone",
+      "name": "《榜样7》专题节目",
+      "url": "https://www.12371.cn/special/by7/",
+      "kind": "role_model",
+      "topic": ["榜样", "先进典型"],
+      "priority": 3
+    },
+    {
+      "id": "by6",
+      "site_id": "onethreesevenone",
+      "name": "《榜样6》（建党100周年特别节目）",
+      "url": "https://www.12371.cn/special/by6/",
+      "kind": "role_model",
+      "topic": ["榜样", "建党百年"],
+      "priority": 3
+    },
+    {
+      "id": "ersjszpx",
+      "site_id": "onethreesevenone",
+      "name": "学习贯彻党的二十届四中全会精神培训课程",
+      "url": "https://www.12371.cn/special/ersjszpx/",
+      "kind": "training_course",
+      "topic": ["中央全会精神", "培训课程"],
+      "priority": 1,
+      "verified_video_count": 2,
+      "note": "栏目名随最新一次中央全会更新；使用前先确认标题是否仍是当前全会精神"
+    },
+    {
+      "id": "zgjs",
+      "site_id": "onethreesevenone",
+      "name": "中国精神——中国共产党人的精神谱系",
+      "url": "https://www.12371.cn/special/zgjs/",
+      "kind": "spirit_series",
+      "topic": ["精神谱系", "中国共产党人精神谱系"],
+      "priority": 1,
+      "verified_video_count": 0,
+      "note": "以图文为主，视频需进子页二次抓取；配合 knowledge/spirits.json 使用"
+    },
+    {
+      "id": "dzby",
+      "site_id": "onethreesevenone",
+      "name": "先进典型（党史百年专栏下）",
+      "url": "https://www.12371.cn/special/dzby/",
+      "kind": "history_figure",
+      "topic": ["先进典型", "党史人物"],
+      "priority": 2,
+      "verified_video_count": 0
+    },
+    {
+      "id": "dszswd",
+      "site_id": "onethreesevenone",
+      "name": "党史知识问答",
+      "url": "https://www.12371.cn/special/dszswd/",
+      "kind": "quiz",
+      "topic": ["党史知识", "答题", "竞赛"],
+      "priority": 2,
+      "verified_article_count": 125,
+      "note": "做'党史知识竞赛''学习打卡'类材料的题库来源"
+    },
+    {
+      "id": "kjjm",
+      "site_id": "onethreesevenone",
+      "name": "课件节目（共产党员网视频总入口）",
+      "url": "https://www.12371.cn/kjjm/",
+      "kind": "hub",
+      "topic": ["课件", "视频"],
+      "priority": 1,
+      "note": "总入口页，从这里能发现新的视频子栏目；注册新视频源先跑这一页"
+    },
+    {
+      "id": "kjzy",
+      "site_id": "onethreesevenone",
+      "name": "课件资源",
+      "url": "https://www.12371.cn/special/kjzy/",
+      "kind": "courseware_asset",
+      "topic": ["课件", "资源下载"],
+      "priority": 2
+    },
+    {
+      "id": "cctv_gjjy",
+      "site_id": "external_cctv",
+      "name": "央视《国家记忆》",
+      "url": "https://tv.cctv.com/lm/gjjy/",
+      "video_set_url": "http://tv.cctv.com/lm/gjjy/videoset/index.shtml",
+      "kind": "documentary",
+      "topic": ["党史纪录片", "国家记忆"],
+      "priority": 2,
+      "note": "CCTV 自有页面结构，不是 VIDE*.shtml；链接格式需单独适配，未验证前只登记不抓取"
+    }
+  ],
+  "external_sites": {
+    "external_cctv": {
+      "name": "央视网（CCTV.com）",
+      "host": "tv.cctv.com",
+      "tier": "external",
+      "encoding": "utf-8",
+      "pace_seconds": 1.0,
+      "note": "非 config/sites.json 里的采集源，仅用于视频链接发现；抓取失败不阻塞主流程"
+    }
+  },
+  "ppt_usage": {
+    "slide_kinds": [
+      {"kind": "video_index", "title": "延伸学习·视频", "layout": "3-4 张视频卡片（栏目名 + 标题 + 链接 + 二维码占位）"},
+      {"kind": "video_single", "title": "观看视频", "layout": "1 条视频：标题 / 栏目 / 链接 / 时长（若页面有）/ 观看要点 3 条"},
+      {"kind": "video_playlist", "title": "专题学习片单", "layout": "按主题串起来的观看顺序，每条注明来源"}
+    ],
+    "requirement": "每个视频链接必须带来源栏目名，并在 PPT 备注页写明'链接采集时间'，方便日后核查是否失效",
+    "fallback": "栏目抓取不到视频时，改用 core/figures.py 生成时间轴或大数字卡，不留空白页"
+  }
+}

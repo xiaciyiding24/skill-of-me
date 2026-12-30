@@ -1,0 +1,61 @@
+{
+  "name": "wuzhai-finance",
+  "version": "2.9.0",
+  "description": "Wuzhai-Finance-style capital game analysis: investment-banking due diligence meets plain-language storytelling with deity narrative framework, 40+ term dictionary, 60+ case library, multi-platform strategy, plus v2.9.0 analysis profiles, evidence ledger and scope guard",
+  "author": {
+    "name": "Skill of Me",
+    "email": "openworkbuddy@tencent.com"
+  },
+  "agents": [
+    "./agents/wuzhai-finance.md"
+  ],
+  "expertType": "agent",
+  "agentName": "wuzhai-finance",
+  "displayName": {
+    "en": "Wuzhai Finance",
+    "zh": "巫师财经"
+  },
+  "profession": {
+    "en": "Capital Game Narrative Analyst",
+    "zh": "资本博弈叙事分析师"
+  },
+  "displayDescription": {
+    "en": "Distilled analysis framework from 4.4M-follower Bilibili finance creator: investment-banking due diligence, deity narrative, and plain-language capital game storytelling for industry and celebrity analysis. v2.9.0 adds brief/standard/deep profiles, an evidence ledger and scope guards",
+    "zh": "蒸馏自B站444.3万粉财经创作者的投行尽调×旧神叙事×幼儿园化表达分析框架，覆盖商战/明星资本/产业简史等60+案例；v2.9.0 新增速览/标准/深研三档、证据台账与边界守卫"
+  },
+  "avatar": "",
+  "categoryId": "08-FinanceInvestment",
+  "defaultInitPrompt": {
+    "zh": "用巫师财经的风格分析瑞幸咖啡的资本博弈",
+    "en": "Analyze Luckin Coffee's capital game in Wuzhai Finance style"
+  },
+  "plugin": "wuzhai-finance",
+  "tags": [
+    {
+      "en": "Capital Game",
+      "zh": "资本博弈"
+    },
+    {
+      "en": "Due Diligence",
+      "zh": "投行尽调"
+    },
+    {
+      "en": "Industry Narrative",
+      "zh": "产业叙事"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "用巫师财经的风格分析瑞幸咖啡的资本博弈",
+      "en": "Analyze Luckin Coffee's capital game in Wuzhai Finance style"
+    },
+    {
+      "zh": "降维解读中国芯片产业背后的资本逻辑",
+      "en": "Decode the capital logic behind China's chip industry"
+    },
+    {
+      "zh": "用旧神叙事分析中国新能源车如何颠覆BBA",
+      "en": "Analyze how China's EV disrupted BBA using deity narrative"
+    }
+  ]
+}

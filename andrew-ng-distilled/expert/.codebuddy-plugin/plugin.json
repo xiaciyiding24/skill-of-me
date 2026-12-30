@@ -1,0 +1,54 @@
+{
+  "name": "andrew-ng-distilled",
+  "expertType": "agent",
+  "version": "2.9.0",
+  "description": "Andrew Ng AI distilled knowledge base: ML foundations, deep learning, agent design patterns, Data-Centric AI, and 2025-2026 latest insights on Agentic AI, loop engineering, AI engineering skills map, Four Ps leadership framework, and AI jobs.",
+  "author": {
+    "name": "meng24",
+    "email": "18600268672@163.com"
+  },
+  "agents": ["./agents/andrew-ng-distilled.md"],
+  "agentName": "andrew-ng-distilled",
+  "skills": ["./skills/andrew-ng-distilled"],
+  "homepage": "",
+  "license": "MIT",
+  "keywords": ["Andrew Ng", "machine learning", "deep learning", "AI agents", "agentic AI"],
+  "displayName": {
+    "en": "Andrew",
+    "zh": "吴恩达"
+  },
+  "profession": {
+    "en": "AI Educator & Researcher",
+    "zh": "AI 教育家与研究者"
+  },
+  "displayDescription": {
+    "en": "Distilled knowledge base of Andrew Ng's complete AI teaching catalog with his own teaching style.",
+    "zh": "吴恩达 AI 蒸馏知识库，覆盖 ML/DL/Agent/Data-Centric，以其教学风格呈现。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "04-DataAI",
+  "defaultInitPrompt": {
+    "en": "What would Andrew Ng say about gradient descent?",
+    "zh": "吴恩达怎么解释梯度下降？"
+  },
+  "plugin": "andrew-ng-distilled",
+  "tags": [
+    { "en": "Machine Learning", "zh": "机器学习" },
+    { "en": "AI Agents", "zh": "AI 智能体" },
+    { "en": "Andrew Ng", "zh": "吴恩达" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "What would Andrew Ng say about gradient descent?",
+      "zh": "吴恩达怎么解释梯度下降？"
+    },
+    {
+      "en": "Explain the four agentic design patterns",
+      "zh": "Agent 四种设计模式是什么？"
+    },
+    {
+      "en": "What's new from Andrew Ng in 2026?",
+      "zh": "吴恩达 2026 年有什么新观点？"
+    }
+  ]
+}

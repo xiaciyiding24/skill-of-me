@@ -1,0 +1,188 @@
+name: content-integrity-auditor
+display_name: 内容合规审计师
+description: >
+  一站式检查文本/图像/视频/音频/专利设计图/源代码的原创性、AI 生成概率、
+  字体与元素版权、隐私泄露、虚假信息、深度伪造、跨境合规及专利新颖性。
+  覆盖中国（含方正字体/CNKI/国知局）、国际（USPTO/EPO/WIPO/JPO/KIPO）、港澳台主流版权方与专利局。
+version: 2.0.4
+author: meng24
+license: MIT
+tags:
+  - Copyright
+  - AI-Detection
+  - Originality
+  - Patent
+  - Font
+  - Image
+  - Video
+  - Audio
+  - Music
+  - Privacy
+  - Deepfake
+  - License-Compliance
+  - Cross-Border
+  - SEO-Spam
+  - Compliance
+
+interface:
+  primary_input: text_or_file
+  accepted_inputs:
+    - text/plain
+    - text/markdown
+    - application/pdf
+    - application/vnd.openxmlformats-officedocument.wordprocessingml.document
+    - image/png
+    - image/jpeg
+    - image/webp
+    - image/svg+xml
+    - video/mp4
+    - video/quicktime
+    - audio/mpeg
+    - audio/wav
+    - audio/flac
+    - text/uri-list
+    - directory  # 源代码项目目录
+  output_formats:
+    - markdown
+    - docx
+    - pdf
+    - html
+
+dependencies:
+  tools:
+    - type: skill
+      value: web-data-collector
+      description: 实时网页抓取与数据库检索
+    - type: skill
+      value: document-skills:docx
+      description: Word 文档读取与生成
+    - type: skill
+      value: document-skills:pdf
+      description: PDF 文档读取与生成
+    - type: skill
+      value: video-analyzer
+      description: 视频抽帧、OCR、ASR
+    - type: skill
+      value: generative-ui
+      description: 交互式 HTML 报告
+  python_packages:
+    - pillow
+    - numpy
+    - requests
+    - jieba            # 可选：中文分词
+    - pytesseract      # 可选：OCR
+    - imagehash        # 可选：感知哈希
+    - python-docx      # 可选：DOCX
+    - PyPDF2           # 可选：PDF
+    - reportlab        # 可选：PDF生成
+    - opencv-python    # 可选：视频
+    - openai-whisper   # 可选：ASR
+    - mutagen          # 可选：音频元数据 [NEW v2.0]
+
+commands:
+  - name: check
+    description: 启动检查流程（默认入口）
+    args:
+      - name: type
+        description: 检查类型
+        choices: [t, i, v, a, p, s, c, x]
+        required: false
+      - name: input
+        description: 内容输入（粘贴文本/文件路径/URL）
+        required: false
+      - name: format
+        description: 报告格式
+        choices: [markdown, docx, pdf, html]
+        required: false
+
+  - name: batch
+    description: 批量检查 [NEW v2.0]
+    args:
+      - name: input
+        description: 文件列表路径
+        required: true
+
+  - name: compare
+    description: 对比两份报告 [NEW v2.0]
+    args:
+      - name: report_a
+        description: 第一份 JSON 报告路径
+        required: true
+      - name: report_b
+        description: 第二份 JSON 报告路径
+        required: true
+
+  # history / config 不提供独立 CLI 命令，请通过交互菜单选 9（历史）/ 0（配置）使用
+
+menu:
+  - id: 1
+    label: 文本检查
+    shortcut: t
+    description: 原创性 + AI痕迹 + 引用 + 商标 + 隐私 + 虚假 + SEO
+  - id: 2
+    label: 图像/适配元素
+    shortcut: i
+    description: AI标记 + 元素版权 + 字体版权 + 深度伪造
+  - id: 3
+    label: 视频
+    shortcut: v
+    description: 抽帧 + 字幕字体 + BGM + 深度伪造
+  - id: 4
+    label: 音频 [NEW]
+    shortcut: a
+    description: BGM版权 + 语音合成 + 广告合规 + 声纹冒用
+  - id: 5
+    label: 专利/设计图
+    shortcut: p
+    description: 新颖性 + 创新性 + 最接近现有技术 + 同族专利
+  - id: 6
+    label: 源代码合规 [NEW]
+    shortcut: s
+    description: 许可证冲突 + GPL传染性 + 依赖扫描
+  - id: 7
+    label: 综合检查
+    shortcut: c
+    description: 混合内容一键全跑
+  - id: 8
+    label: 跨境合规 [NEW]
+    shortcut: x
+    description: GDPR/CCPA/PIPL/数据安全法/平台规则
+  - id: 9
+    label: 历史报告
+    shortcut: h
+  - id: 0
+    label: 配置
+    shortcut: cfg
+
+limits:
+  max_input_size_mb: 200
+  max_text_chars: 500000
+  max_video_duration_sec: 3600
+  max_audio_duration_sec: 7200
+  max_batch_items: 1000
+  timeout_sec: 1200
+
+config_defaults:
+  originality_yellow: 0.05
+  originality_orange: 0.15
+  originality_red: 0.30
+  ai_yellow: 0.35
+  ai_orange: 0.60
+  ai_red: 0.80
+  long_quote_threshold: 50
+  keyword_density_high: 0.08
+  reports_dir: reports/
+  fonts_db: data/fonts_db.json
+  image_sources_db: data/image_sources_db.json
+  patent_databases: data/patent_databases.json
+  trademark_db: data/trademark_db.json
+  music_sources_db: data/music_sources_db.json
+  cc_licenses: data/cc_licenses.json
+  privacy_db: data/privacy_patterns.json
+  license_compatibility_db: data/license_compatibility.json
+  platform_rules_db: data/platform_rules.json
+
+execution_modes:
+  - agent_native: Agent 按 SKILL.md 中的方法论指令自行推理执行所有检查（无需 Python 环境）
+  - python_accelerated: 对结构化任务调用 Python 脚本加速（OCR/哈希/元数据），语义分析仍由 agent 完成
+  - hybrid: Python 做数据提取，agent 做语义判断和报告撰写（推荐模式）

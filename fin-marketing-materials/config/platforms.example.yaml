@@ -1,0 +1,154 @@
+# 全平台来源配置参考模板（格式与 user_sources.yaml 相同，可用于 --config 或合并进 config/user_sources.yaml）
+# 使用前请将示例 start_urls 替换为真实链接；Cookie 一律用 ${环境变量名} 引用，不要把明文 Cookie 写进文件！
+# 机构名单注意：在 user_sources.yaml 中同名机构会“整条目覆盖”内置机构的 channels，而非追加。
+
+disable: []   # 例如停用某个内置机构：disable: [某基金公司]
+
+institutions:
+  # 1) 微信公众号：直接列文章 URL（公开文章可匿名读取；命中环境异常验证会如实报 blocked）
+  - name: 示例机构-公众号合集
+    type: fund
+    channels:
+      - channel: wechat
+        collector: wechat
+        enabled: true
+        start_urls:
+          - "https://mp.weixin.qq.com/s/REPLACE_WITH_REAL_ARTICLE_ID"
+        options: {max_items: 20}
+        # headers: {Cookie: "${WECHAT_COOKIE}"}   # 可选：自有 Cookie
+
+  # 2) 微博：单条微博链接 / 用户主页 UID / 指定 container_id（Cookie 走环境变量）
+  - name: 示例机构-微博
+    type: fund
+    channels:
+      - channel: weibo
+        collector: weibo
+        enabled: true
+        start_urls:
+          - "https://weibo.com/u/1234567890"
+        headers:
+          Cookie: "${WEIBO_COOKIE}"
+        options:
+          max_items: 20
+          max_pages: 1
+          # container_id: "1076031234567890"     # 可选：指定时间线容器（默认自动拼 107603+uid）
+
+  # 3) B站：BV 视频链接、b23.tv 短链、UP主空间链接（内置 WBI 签名）
+  - name: 示例机构-B站
+    type: fund
+    channels:
+      - channel: bilibili
+        collector: bilibili
+        enabled: true
+        start_urls:
+          - "https://space.bilibili.com/123456789"
+          - "https://www.bilibili.com/video/BV1xx411c7mD"
+        options:
+          max_items: 10
+          download_video: false   # 设为 true 且 --download-kinds 含 video 才会下载低清预览流
+
+  # 4) 抖音：支持直接粘贴含链接的分享文案；遇到登录墙会报 auth_required 并给指引
+  - name: 示例机构-抖音
+    type: fund
+    channels:
+      - channel: douyin
+        collector: douyin
+        enabled: true
+        start_urls:
+          - "4.82 复制打开抖音，看看【示例作品】 https://v.douyin.com/REPLACE_ME/ 复制此链接"
+        options: {max_items: 10}
+        # headers: {Cookie: "${DOUYIN_COOKIE}"}
+
+  # 5) 雪球：自动预热 xq_a_token，鉴权失败自动重试一次；可配置自有 Cookie
+  - name: 示例机构-雪球
+    type: platform
+    channels:
+      - channel: xueqiu
+        collector: xueqiu
+        enabled: true
+        start_urls:
+          - "https://xueqiu.com/u/123456"
+        options: {max_items: 20, max_pages: 1}
+        # headers: {Cookie: "${XUEQIU_COOKIE}"}
+
+  # 6) 小红书 / 视频号等 JS 或强登录态平台：Playwright 浏览器收集器（使用系统 Edge/Chrome）
+  - name: 示例机构-小红书
+    type: fund
+    channels:
+      - channel: xiaohongshu
+        collector: browser
+        enabled: false   # 示例默认停用；确认已 pip install playwright 并提供链接与 Cookie 后再启用
+        start_urls:
+          - "https://www.xiaohongshu.com/explore/REPLACE_ME"
+        headers:
+          Cookie: "${XHS_COOKIE}"
+        options:
+          mode: detail          # detail=把 start_url 本身作为一条素材提取图文；links=从列表页提取链接
+          wait_ms: 3000
+          headless: true
+
+  # 7) 通用 JSON API：路径映射 + URL 模板
+  - name: 示例机构-开放接口
+    type: fund
+    channels:
+      - channel: official_site
+        collector: api
+        enabled: false
+        start_urls: ["https://api.example.com/v1/articles"]
+        options:
+          method: GET
+          params: {page: 1, size: 20}
+          list_path: data.list
+          title_key: title,name
+          url_key: url,id
+          url_template: "https://www.example.com/detail/{id}.html"
+          date_key: publishTime
+          summary_key: summary
+          image_key: coverUrl
+          fetch_detail: false
+
+  # 8) 多源导入：CSV/JSON/XLSX 清单或混合链接 + 本地文件
+  - name: 手工多平台导入
+    type: other
+    channels:
+      - channel: other
+        collector: import
+        enabled: true
+        start_urls:
+          - "D:/素材库/手工收集清单.csv"    # 支持 csv/tsv/json/jsonl/xlsx/txt，含中文列名
+          - "D:/海报图片/双11海报.jpg"      # 本地文件直接归档
+          - "https://mp.weixin.qq.com/s/REPLACE_WITH_REAL_ARTICLE_ID"  # 链接自动路由到对应平台收集器
+        options:
+          enrich: true          # 是否调用平台专属收集器富化链接（默认 true）
+          max_items: 500
+
+  # 9) 通用网页栏目页：同域链接提取 + 关键词过滤 + 正文回抓下载
+  - name: 示例机构-官网栏目
+    type: fund
+    channels:
+      - channel: official_site
+        collector: web
+        enabled: false
+        start_urls: ["https://www.example.com/news/"]
+        exclude_keywords: [招聘, 公示]
+        options: {max_links: 30}
+
+  # 10) RSS / Atom 订阅源：自动解析条目与 enclosure 附件（如音频播客）
+  - name: 示例机构-RSS
+    type: media
+    channels:
+      - channel: rss
+        collector: rss
+        enabled: false
+        start_urls: ["https://www.example.com/feed.xml"]
+        options: {max_items: 30}
+
+  # 11) 搜索发现：按关键词在搜索引擎中检索机构相关公开素材（可选 bing/sogou/so360）
+  - name: 示例机构-搜索发现
+    type: fund
+    channels:
+      - channel: search
+        collector: search
+        enabled: false
+        start_urls: ["基金定投 投资者教育"]
+        options: {engine: bing, max_results: 15, strict_keywords: false}

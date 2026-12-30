@@ -1,0 +1,157 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "updated": "2026-07-27",
+    "note": "隐私信息检测正则模式库。针对中文环境优化，含校验规则与脱敏模板。",
+    "citations": ["PIPL Art. 28", "GB/T 35273-2020 个人信息安全规范", "GDPR Art. 4"]
+  },
+  "patterns": [
+    {
+      "id": "cn_id_card",
+      "name": "中国居民身份证号（18位）",
+      "regex": "[1-9]\\d{5}(?:19|20)\\d{2}(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\\d|3[01])\\d{3}[\\dXx]",
+      "validator": "checksum_mod11_weighted",
+      "validator_description": "前17位加权求和 mod 11，映射到末位",
+      "severity": "critical",
+      "risk_level": "red",
+      "mask_pattern": "******{YYYYMMDD}****",
+      "note": "18位身份证号。出生日期需在合理范围内（1900-当前年），校验码必须是正确的。",
+      "law_reference": "PIPL 第28条：敏感个人信息"
+    },
+    {
+      "id": "cn_id_card_15",
+      "name": "中国居民身份证号（15位旧版）",
+      "regex": "[1-9]\\d{7}(?:0[1-9]|1[0-2])(?:0[1-9]|[12]\\d|3[01])\\d{3}",
+      "validator": "date_range_check",
+      "severity": "critical",
+      "risk_level": "red",
+      "mask_pattern": "******{YYMMDD}***",
+      "note": "15位旧版身份证号（2000年以前签发）。如仍有效，风险等同于18位。"
+    },
+    {
+      "id": "cn_phone",
+      "name": "中国手机号码",
+      "regex": "(?<![0-9])1[3-9]\\d{9}(?![0-9])",
+      "validator": "prefix_check",
+      "validator_description": "前3位需为有效运营商号段",
+      "severity": "high",
+      "risk_level": "red",
+      "mask_pattern": "1{3}****{4}",
+      "note": "含中国移动/联通/电信/广电全部号段（130-199）。排除连续的测试号如 13800138000。",
+      "test_numbers": ["13800138000", "13900139000", "18888888888"]
+    },
+    {
+      "id": "cn_bank_card",
+      "name": "银行卡号",
+      "regex": "\\b\\d{16,19}\\b",
+      "validator": "luhn_algorithm",
+      "validator_description": "Luhn 算法（模10校验）",
+      "severity": "high",
+      "risk_level": "red",
+      "mask_pattern": "**** **** **** {4}",
+      "note": "需 Luhn 算法验证，排除非银行卡的16-19位数字串"
+    },
+    {
+      "id": "email_address",
+      "name": "电子邮箱",
+      "regex": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}",
+      "validator": "domain_valid",
+      "validator_description": "域名部分需为有效顶级域名",
+      "severity": "medium",
+      "risk_level": "orange",
+      "mask_pattern": "{first2}***@{domain}",
+      "note": "个人邮箱泄露风险。企业内部邮箱（如 @company.com）根据上下文判定。"
+    },
+    {
+      "id": "cn_address",
+      "name": "中国家庭地址",
+      "regex": "(?:省|市|区|县|镇|乡|村|路|街|巷|弄|号|栋|单元|室|楼|层|小区|花苑|公寓|大厦).{3,40}(?:号|室|楼|层|单元)",
+      "validator": "context_check",
+      "validator_description": "需上下文确认是家庭住址而非公共地址",
+      "severity": "medium",
+      "risk_level": "orange",
+      "mask_pattern": "{province_city}***",
+      "note": "详细到门牌号的地址为高风险。仅省市区级别为低风险。"
+    },
+    {
+      "id": "ip_address_v4",
+      "name": "IPv4 地址",
+      "regex": "\\b(?:(?:25[0-5]|2[0-4]\\d|[01]?\\d\\d?)\\.){3}(?:25[0-5]|2[0-4]\\d|[01]?\\d\\d?)\\b",
+      "validator": "range_check",
+      "validator_description": "排除保留地址（10.x, 172.16-31.x, 192.168.x）",
+      "severity": "low",
+      "risk_level": "yellow",
+      "mask_pattern": "{first}.{second}.*.*",
+      "note": "公网IP为个人隐私信息。内网地址（192.168.x / 10.x）在无其他关联信息时为低风险。"
+    },
+    {
+      "id": "cn_license_plate",
+      "name": "中国车牌号",
+      "regex": "[京津沪渝冀豫云辽黑湘皖鲁新苏浙赣鄂桂甘晋蒙陕吉闽贵粤川青藏琼宁][A-Z][A-HJ-NP-Z0-9]{4,5}[A-HJ-NP-Z0-9挂学警港澳]",
+      "validator": "prefix_format_check",
+      "severity": "medium",
+      "risk_level": "yellow",
+      "mask_pattern": "{province}{letter}****",
+      "note": "完整车牌号可关联到车主信息。新闻报道中的车牌通常不视为泄露。"
+    },
+    {
+      "id": "cn_unified_social_credit_code",
+      "name": "统一社会信用代码",
+      "regex": "[0-9A-HJ-NPQRTUWXY]{2}\\d{6}[0-9A-HJ-NPQRTUWXY]{10}",
+      "validator": "checksum_mod31",
+      "severity": "low",
+      "risk_level": "yellow",
+      "mask_pattern": "{first8}**********",
+      "note": "企业公开信息，但关联个人时需注意（如个体工商户）。"
+    },
+    {
+      "id": "cn_passport",
+      "name": "中国护照号",
+      "regex": "[EeDdSsPpGg]\\d{7,8}",
+      "validator": "prefix_format_check",
+      "severity": "critical",
+      "risk_level": "red",
+      "mask_pattern": "{type}****{last3}",
+      "note": "E=普通护照(电子), G=普通护照(旧版), S=公务, D=外交, P=因私"
+    },
+    {
+      "id": "international_phone",
+      "name": "国际手机号（常见格式）",
+      "regex": "(?:\\+\\d{1,3}[ -]?)?\\(?\\d{2,4}\\)?[ -]?\\d{3,4}[ -]?\\d{3,4}",
+      "validator": "country_code_check",
+      "severity": "high",
+      "risk_level": "red",
+      "mask_pattern": "+{country} **** ****",
+      "note": "含国际区号的手机/固定电话号码。需验证区号有效性。"
+    },
+    {
+      "id": "credit_card_international",
+      "name": "国际信用卡号",
+      "regex": "\\b(?:4[0-9]{12}(?:[0-9]{3})?|5[1-5][0-9]{14}|3[47][0-9]{13}|6(?:011|5[0-9]{2})[0-9]{12})\\b",
+      "validator": "luhn_algorithm",
+      "severity": "critical",
+      "risk_level": "red",
+      "mask_pattern": "**** **** **** {last4}",
+      "note": "Visa(4开头)/MasterCard(51-55)/AmEx(34,37)/Discover(6011,65)"
+    }
+  ],
+  "context_exemptions": {
+    "description": "以下上下文中的隐私信息可降低风险判定",
+    "rules": [
+      {"context": "代码或配置文件中的示例变量", "examples": ["const phone = '13800138000'", "test_id = '110101199001011234'"]},
+      {"context": "公开的客服/投诉电话", "examples": ["400-xxx-xxxx", "95xxx", "12345", "12315"]},
+      {"context": "新闻报道中的已公开信息", "note": "但如需转载应尊重被报道者意愿"},
+      {"context": "法律文书/公开判决书", "note": "但引用时通常已脱敏"},
+      {"context": "企业工商登记公开信息", "note": "含法人/股东信息，来源为公开数据"}
+    ]
+  },
+  "mask_strategies": {
+    "default": "保留首尾，中间用 * 替换",
+    "phone": "保留前3后4，中间用 **** 替换",
+    "id_card": "保留前6后4，中间出生日期和序列号用 ****** 替换",
+    "email": "保留首2字符和域名，中间用 *** 替换",
+    "address": "保留省市区，详细地址用 *** 替换",
+    "bank_card": "仅保留末4位，其余用 **** 替换",
+    "ip": "保留前2段，后2段用 *.* 替换"
+  }
+}

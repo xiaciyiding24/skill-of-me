@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<!-- 本模板仅供 agent 自执行模式参考，Python 模式以内嵌模板（report_builder.py）为准 -->
+<title>内容合规审计报告 — 模板</title>
+<style>
+  :root {
+    --green: #2e7d32;
+    --yellow: #f57c00;
+    --orange: #e65100;
+    --red: #c62828;
+    --black: #212121;
+    --bg: #fafafa;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; max-width: 920px; margin: 32px auto; padding: 0 16px; color: #222; line-height: 1.6; }
+  header.banner { padding: 32px; border-radius: 12px; color: white; background: var(--yellow); margin-bottom: 24px; }
+  header.banner.green { background: var(--green); }
+  header.banner.orange { background: var(--orange); }
+  header.banner.red { background: var(--red); }
+  header.banner.black { background: var(--black); }
+  header.banner h1 { margin: 0 0 8px; font-size: 28px; }
+  header.banner .risk { font-size: 22px; font-weight: bold; letter-spacing: 2px; }
+  section { background: white; padding: 20px; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+  h2 { font-size: 20px; margin-top: 0; border-bottom: 2px solid var(--bg); padding-bottom: 8px; }
+  h3 { font-size: 16px; color: #555; }
+  table.meta { width: 100%; border-collapse: collapse; }
+  table.meta th { text-align: left; width: 120px; padding: 6px 0; color: #777; }
+  table.meta td { padding: 6px 0; }
+  code { background: var(--bg); padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, "Cascadia Code", monospace; }
+  .check { border-left: 4px solid var(--yellow); padding-left: 16px; margin: 12px 0; }
+  .check.green { border-color: var(--green); }
+  .check.red { border-color: var(--red); }
+  details summary { cursor: pointer; padding: 8px 0; font-weight: 500; }
+  .recommendations { background: #fff8e1; padding: 16px; border-radius: 8px; }
+  .appendix { background: #f5f5f5; padding: 16px; border-radius: 8px; font-size: 14px; color: #555; }
+  .footer { text-align: center; color: #999; margin-top: 32px; font-size: 12px; }
+  ul.checklist { list-style: none; padding-left: 0; }
+  ul.checklist li::before { content: "▸ "; color: var(--yellow); }
+</style>
+</head>
+<body>
+<header class="banner">
+  <h1>内容合规审计报告</h1>
+  <div class="risk">风险等级：<span id="risk-badge">YELLOW</span></div>
+  <p id="summary">— 摘要 —</p>
+</header>
+
+<section>
+  <h2>元数据</h2>
+  <table class="meta">
+    <tr><th>报告 ID</th><td><code id="report-id">—</code></td></tr>
+    <tr><th>类型</th><td id="type">—</td></tr>
+    <tr><th>哈希</th><td><code id="hash">—</code></td></tr>
+    <tr><th>时间</th><td id="timestamp">—</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>检查清单</h2>
+  <div id="checks"><!-- 由 report_builder._html 动态填充 --></div>
+</section>
+
+<section class="recommendations">
+  <h2>建议</h2>
+  <ul class="checklist" id="recs"><!-- 由 report_builder 动态填充 --></ul>
+</section>
+
+<section class="appendix">
+  <h2>附录：局限性</h2>
+  <ul>
+    <li>AI 检测、新颖性评分为启发式估计，<b>非定论</b></li>
+    <li>本地版权库为精选常用数据，<b>不保证覆盖全部权利人</b></li>
+    <li>不替代律师出具的法律意见</li>
+    <li>跨语言/跨平台转载需补充人工核查</li>
+  </ul>
+</section>
+
+<div class="footer">
+  本报告由 <code>content-integrity-auditor</code> 生成（v2.0.4） · 仅供内部参考，不构成法律意见
+</div>
+</body>
+</html>

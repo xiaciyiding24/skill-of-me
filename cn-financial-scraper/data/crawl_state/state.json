@@ -1,0 +1,24 @@
+{
+ "version": 1,
+ "updated_at": 1798621726,
+ "entries": {
+  "0290cc59e24f7a9f": {
+   "url": "https://fn-example.test/news/1",
+   "etag": "\"v1\"",
+   "last_modified": "",
+   "content_hash": "67df368c35789d1e46593c2e258c5f6da882a432b538ed52321e6666a2b525f4",
+   "title": "一",
+   "status": 200,
+   "fetched_at": 1798621726
+  },
+  "1c639a9e8ddf6194": {
+   "url": "https://fn-example.test/news/2",
+   "etag": "\"v1\"",
+   "last_modified": "",
+   "content_hash": "171eaa6b8cd282c989626bb89de26e27fc8fac8a2ab57044fe2b3513b41bbd61",
+   "title": "二",
+   "status": 200,
+   "fetched_at": 1798621726
+  }
+ }
+}

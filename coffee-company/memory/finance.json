@@ -1,0 +1,24 @@
+{
+  "cash_balance": {
+    "cny": 100000,
+    "usd": 0
+  },
+  "monthly_budget": {
+    "cny": 50000,
+    "usd": 6900
+  },
+  "transactions": [],
+  "receivables": [],
+  "income_summary": {
+    "this_month_cny": 0,
+    "last_month_cny": 0,
+    "ytd_cny": 0
+  },
+  "expense_summary": {
+    "this_month_cny": 0,
+    "last_month_cny": 0,
+    "ytd_cny": 0
+  },
+  "version": 2,
+  "last_updated": "2026-07-18T23:09:40"
+}

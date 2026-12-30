@@ -1,0 +1,124 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "updated": "2026-07-29",
+    "note": "平台特定合规规则库。覆盖国内外主流内容/应用平台的关键规则与高发违规。声明：平台政策随时更新，发布前请以各平台官方最新规则为准。",
+    "sources": [
+      "微信公众平台运营规范",
+      "抖音社区自律公约 / 抖音电商规则中心",
+      "小红书社区规范 / 蒲公英平台规则",
+      "YouTube Community Guidelines / YouTube Help",
+      "Meta Advertising Standards",
+      "Apple App Store Review Guidelines",
+      "Google Play Developer Program Policies"
+    ]
+  },
+  "platforms": [
+    {
+      "id": "wechat_official",
+      "name": "微信公众号",
+      "key_rules": [
+        "禁止诱导分享/诱导关注（如\"转发朋友圈即可领取\"）",
+        "禁止标题党：标题与正文内容严重不符",
+        "医疗/药品/保健品内容需相应资质，禁止违规医疗广告",
+        "转载需获得授权，原创声明须满足平台原创标准"
+      ],
+      "common_violations": [
+        "虚假信息",
+        "医疗广告",
+        "诱导分享",
+        "标题党"
+      ]
+    },
+    {
+      "id": "douyin",
+      "name": "抖音",
+      "key_rules": [
+        "AI 生成内容需添加明显标识",
+        "禁止虚假宣传、夸大功效",
+        "禁止搬运/抄袭他人视频",
+        "电商带货需遵守商品分享规则与广告法"
+      ],
+      "common_violations": [
+        "虚假宣传",
+        "AI 生成内容未标识",
+        "搬运侵权"
+      ]
+    },
+    {
+      "id": "xiaohongshu",
+      "name": "小红书",
+      "key_rules": [
+        "商业合作软文必须通过蒲公英平台并标注\"广告/赞助\"",
+        "禁止虚假种草、夸大产品功效",
+        "禁止发布未经验证的医疗/医美效果对比",
+        "禁止导流至站外交易"
+      ],
+      "common_violations": [
+        "虚假种草",
+        "未标注广告",
+        "医美夸大宣传"
+      ]
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "key_rules": [
+        "版权音乐由 Content ID 自动检测，使用未授权音乐会被静音/下架/版权主张",
+        "AI 生成的逼真内容需在发布时声明（altered content disclosure）",
+        "儿童内容需标记 made for kids 并遵守 COPPA",
+        "禁止误导性缩略图与标题（clickbait 违规）"
+      ],
+      "common_violations": [
+        "版权音乐",
+        "儿童内容合规",
+        "AI 内容未声明"
+      ]
+    },
+    {
+      "id": "facebook_instagram",
+      "name": "Facebook/Instagram",
+      "key_rules": [
+        "政治/社会议题广告需验证身份并附\"Paid for by\"声明",
+        "禁止歧视性广告定向（住房/就业/信贷受特殊保护）",
+        "禁止成人内容、虚假健康声明",
+        "AI 生成内容按 Meta 政策标注"
+      ],
+      "common_violations": [
+        "歧视性广告",
+        "政治广告未验证身份",
+        "虚假健康声明"
+      ]
+    },
+    {
+      "id": "app_store",
+      "name": "App Store",
+      "key_rules": [
+        "必须提供隐私标签（App Privacy Details），如实声明数据收集",
+        "收集用户数据需在隐私政策中披露并取得同意",
+        "禁止隐瞒数据收集或与隐私标签不符的实际行为",
+        "涉及用户生成内容需有审核与举报机制"
+      ],
+      "common_violations": [
+        "隐瞒数据收集",
+        "隐私标签与实际不符",
+        "缺少隐私政策链接"
+      ]
+    },
+    {
+      "id": "google_play",
+      "name": "Google Play",
+      "key_rules": [
+        "必须提供有效隐私政策（应用内 + Play 商店页面）",
+        "敏感权限（短信/通话记录/无障碍等）需单独声明用途",
+        "需完成 Data Safety 表单并如实填写",
+        "目标 API 级别需满足当期要求"
+      ],
+      "common_violations": [
+        "权限滥用",
+        "隐私政策缺失或失效",
+        "Data Safety 声明不实"
+      ]
+    }
+  ]
+}

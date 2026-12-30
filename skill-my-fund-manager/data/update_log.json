@@ -1,0 +1,39 @@
+{
+  "updates": [
+    {
+      "version": "2.3.0",
+      "date": "2026-09-04",
+      "changes": {
+        "data_optimization": {
+          "seed_library": {
+            "total_managers": 80,
+            "categories": {
+              "公募明星": 30,
+              "私募百亿": 20,
+              "QDII海外": 15,
+              "当红经理": 15
+            },
+            "knowledge_completeness": "80/80 (100%)",
+            "id_coverage": "31/80 (38.75%)"
+          },
+          "distilled_managers": {
+            "count": 58,
+            "max": 100
+          }
+        },
+        "version_sync": {
+          "SKILL.md": "2.3.0",
+          "plugin.json": "2.3.0",
+          "roster.json": "updated 2026-09-04",
+          "famous_managers_2025_2026.json": "updated 2026-09-04"
+        },
+        "tests": {
+          "total": 212,
+          "passed": 212,
+          "failed": 0
+        }
+      },
+      "summary": "v2.3.0 数据优化升级：版本号统一，种子库完整性验证，数据统计更新"
+    }
+  ]
+}

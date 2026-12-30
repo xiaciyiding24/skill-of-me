@@ -1,0 +1,12 @@
+{
+  "region": "山东·潍坊",
+  "lat": 36.65,
+  "lon": 117.12,
+  "source": "MOCK (no API key configured)",
+  "forecast_3day": [
+    {"date": "2026-07-15", "text": "多云", "t_min": 19, "t_max": 28, "rainfall_mm": 6,  "wind": "2级", "humidity": 65, "alert": null},
+    {"date": "2026-07-16", "text": "大到暴雨", "t_min": 19, "t_max": 27, "rainfall_mm": 38, "wind": "3级", "humidity": 88, "alert": "暴雨预警"},
+    {"date": "2026-07-17", "text": "晴", "t_min": 18, "t_max": 26, "rainfall_mm": 0,  "wind": "2级", "humidity": 60, "alert": null}
+  ],
+  "advice": "明日有大雨,提前检查排水沟,抢收成熟作物并加固棚舍。"
+}

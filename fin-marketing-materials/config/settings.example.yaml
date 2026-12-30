@@ -1,0 +1,27 @@
+# 全局运行参数模板
+# 用法：python scripts/run_collection.py collect --settings config/settings.example.yaml --out output
+# 优先级：命令行显式参数 > settings.yaml > 程序内置默认值
+
+# ---- 网络与礼貌采集 ----
+min_interval: 2.0          # 同一域名最小请求间隔（秒），多线程共享同一 HttpClient 时按域加锁生效
+timeout: 15                # 单次请求超时（秒）
+retries: 2                 # 超时/连接失败/5xx/403 限流时的最大重试次数（指数退避）
+verify_ssl: true           # 内网自签证书排查可设 false（命令行对应 --no-verify-ssl）
+proxy: ""                  # 例如 "http://127.0.0.1:7890"；留空则自动遵循 HTTP_PROXY/HTTPS_PROXY 环境变量
+respect_robots: true       # 是否遵守目标站点 robots.txt（CLI collect/all 默认 true；--no-robots 可关闭）
+
+# ---- 统一资产下载与正文富化（CLI collect/all 默认开启） ----
+download: true             # 是否下载正文与素材文件（命令行 --no-download 关闭，只存元数据）
+download_kinds:            # 下载文件类别：html / text / image / document / video / audio，或 [all]
+  - html                   # 原始 HTML（便于离线复核原貌）
+  - text                   # 提取的正文纯文本 body.txt
+  - image                  # 封面海报与正文图片（带平台防盗链 Referer）
+  - document               # PDF 白皮书 / Word / Excel / PPT 等附件
+  # - video                 # 视频流（默认不开启，需目标公开可下载且体积受限）
+  # - audio                 # 音频文件（如播客 RSS enclosure）
+max_file_mb: 50            # 单个文件大小硬上限（MB），超限记录 too_large 并跳过，不撑爆磁盘
+max_files_per_item: 8      # 每条素材最多下载的二进制文件数（图片+文档+音视频合计；txt/html 不占额度）
+max_images_per_item: 6     # 每条素材最多下载的图片数
+
+# 说明：Pipeline 程序化调用默认 download=False（保护离线单测与只跑元数据的旧集成）；
+#       CLI collect/all 默认 download=true。下载在主线程串行合并执行以保证 SQLite 安全与按域配速。

@@ -1,0 +1,394 @@
+{
+  "name": "fund-advisor",
+  "version": "12.9.1",
+  "description": "基金投资智能顾问 v12.9.1 — 2026-12-17 全量数据刷新与采集链加固：4,423 位经理 / 30,927 只产品 / 162 家公司 / 632 只基金十大重仓（5,929 行）/ 1,400 条定报观点 / 1,185 条经理新闻；经理、公司、产品目录、产品业绩与新闻刷新至 2026-12-17，持仓与定报观点仍锚定 2026 三季报（2026-09-30）的 2026-10-28/29 采集快照。产品库 31 列：21,093 只带单位净值（覆盖目录 68.2%，本轮业绩刷新 20,907 只/67.6%）、18,911 只有近1年收益、14,021 只有近3年、21,083 只带申购费率，风险等级 R1-R5 标准化；重建时按 code 回填业绩列，不丢产品筛选/同类排行/多基金对比/单基详情能力。新闻链统一走 ManagerNewsCollector（扁平 schema、信封态写盘、逐经理异常隔离），月度更新与全量链口径一致；列式解码、LRU 缓存与筛选分位改为等价快路径，功能与返回值不变。沿用统一投顾分析编排（hub）、86 个 MCP 工具、七路发布前一致性闸、零二进制文本信封分发（三张大表为 .json 纯文本，正文 zlib+base64）、密钥形态扫描与文档数字反查闸。保留口语化对话/投顾建议/组合配置与优化/量化回测与预测/季度持仓环比/数据质量审计/实时估值/外部 MCP 接入/知识库互联/语音交互与自进化学习，纯本地零依赖（只需 Python 3.8+）。共 86 个 MCP 工具。",
+  "author": "社区开发者",
+  "tags": [
+    "基金",
+    "基金经理",
+    "投资顾问",
+    "量化分析",
+    "A股",
+    "投资组合",
+    "资产配置",
+    "业绩跟踪",
+    "投后检视",
+    "自学习",
+    "适当性",
+    "财经新闻",
+    "止盈止损",
+    "市场行情",
+    "净值走势",
+    "基金对比",
+    "持仓分析",
+    "智能对话",
+    "多源数据",
+    "风格定制",
+    "调仓建议",
+    "组合优化",
+    "目标跟踪",
+    "语音交互"
+  ],
+  "icon": "fund",
+  "welcome": "您好！我是基金投资智能顾问 v12.9.1，数据刷新至 2026-12-17（4,423 经理/30,927 产品/162 公司/632 只基金十大重仓，1,400 条定报观点、1,185 条经理新闻；持仓与观点为 2026 三季报 2026-09-30 的采集快照）。产品库已带净值与 10 个周期收益，可直接问同类里近一年收益最高的是谁、帮我对比这几只基金；定报观点可按经理逐季对照；另有季度持仓环比：经理群体加减仓方向、组合穿透敞口迁移、经理调仓画像、观点情绪迁移；也可用 data audit 查数据质量、data live-nav 拉官方净值；需要端到端结论时用 hub full 一次跑通基金→组合→配置→建议。同时保留外部 MCP 接入、知识库互联、组合 X 光、市场脉搏、组合优化、目标跟踪、语音与自学习能力；发布前可用 consistency --strict 校验版本、工具与数据口径。",
+  "ownerId": "user-local",
+  "createdAt": "2026-05-20",
+  "updatedAt": "2026-12-29",
+  "maintenance": {
+    "schedule": [
+      "每月第一个工作日"
+    ],
+    "lastUpdate": "2026-12-17",
+    "dataSource": [
+      "天天基金网（东财）",
+      "akshare（扩展：宏观/净值/持仓/指数）",
+      "财联社（cls.cn 电报）",
+      "华尔街见闻（wallstreetcn.com）",
+      "中证指数官网（csindex.com.cn）",
+      "晨星中国（morningstar.cn）",
+      "好买基金（howbuy.com）",
+      "韭圈儿（funddb.cn）",
+      "蛋卷基金（danjuanfunds.com）",
+      "新浪财经",
+      "腾讯财经",
+      "和讯网",
+      "基金业协会（AMAC）"
+    ],
+    "monthlyUpdate": "2026-12-17"
+  },
+  "database": {
+    "fundCompanies": "data/fund_companies_distilled.json",
+    "fundManagers": "data/fund_managers_distilled.json",
+    "holdingsDatabase": "data/holdings_database.json",
+    "styleProfiles": "data/style_profiles.json",
+    "managerViews": "data/manager_views.json",
+    "externalData": "data/external_data.json",
+    "fundProducts": "data/fund_products.json",
+    "fullManagerRoster": "由 monthly_updater.py 运行时生成于 data/",
+    "distributionNote": "fund_products / manager_news / manager_views 以文本信封分发（同名 .json 文件，正文 {\"_enc\":\"zlib+base64\",\"d\":\"…\"}，纯 ASCII 合法 JSON——上传通道按扩展名把 .gz 判成二进制拒收，v12.5 弃用 .gz），读取一律走 fund_advisor_paths.load_json_data()（自动还原后再解码列式）；重新打包前跑 python clean.py --pack，--unpack 还原缩进明文"
+  },
+  "databaseStats": {
+    "fundManagers": 4423,
+    "fundCompanies": 162,
+    "holdingsNote": "全市场基金经理现任基金十大重仓股，v7.2 紧凑 h/m 格式，锚定报告期 2026Q3（2026-09-30），采集快照 2026-10-28，统一经 load_holdings()/normalize_holdings() 解码；本轮未重采持仓",
+    "managerViews": 1400,
+    "managerViewsNote": "定期报告 PDF 摘录（2026Q3 1,222 条 + 2026Q2 178 条，view_collector.py 断点续采并按 (基金代码, 报告期) 去重；正文按汉字数≥20 过滤，目录页点线不再入库；采集快照 2026-10-29，本轮未重采观点）",
+    "managerNews": 1185,
+    "managerNewsNote": "经理新闻/访谈/公告（2026-12-17 由修复后的 ManagerNewsCollector 重采前 200 位经理：新闻 991 / 访谈 193 / 公告 1，FUND_ADVISOR_NEWS_LIMIT 控制；meta.managers_scanned=4423）",
+    "externalDataRecords": 0,
+    "fundProducts": 30927,
+    "data_freshness": "2026-12-17",
+    "dataState": "real",
+    "dataStateNote": "v12.9.1 全量刷新态：经理 4,423 / 产品 30,927 / 公司 162 / 新闻 1,185 于 2026-12-17 重建；产品 31 列，21,093 只带单位净值（覆盖 68.2%，净值日以 2026-12-16 为主），本轮业绩刷新 20,907 只（67.6%）、18,911 只有近1年收益、14,021 只有近3年、21,083 只带申购费率；风险等级 R1-R5 标准化（R1 981 / R2 5,018 / R3 6,818 / R4 10,064 / R5 7,993，53 行无类型不猜）。持仓与定报观点沿用 2026 三季报（2026-09-30）采集快照：632 只基金 / 5,929 行（97% 行为 2026Q3）、1,400 条观点，本轮不重采、不伪造新报告期；派生质量/新鲜度/更新历史报告已按当前日期重跑，健康分与 stale 标记见 data/data_quality.json 与 data/data_freshness.json。产品目录/新闻/观点三张大表以文本信封（.json 纯文本，zlib+base64）分发，整包约 8.9 MB / 200 个文件（上限 10 MB / 200 个文件）。",
+    "holdingsFunds": 632,
+    "updated": "2026-12-17"
+  },
+  "autoUpdate": {
+    "monthlyUpdater": "scripts/maintenance/monthly_updater.py",
+    "description": "每月第一个工作日自动从天天基金网更新全量基金经理名单和管理产品"
+  },
+  "features": [
+    "多模型适配层（9 大国产大模型 + 自定义 OpenAI 兼容端点 + 流式 SSE）",
+    "基金经理档案查询（当前 4,423 人）",
+    "投资风格分析",
+    "横向对比与可视化（归一化走势图）",
+    "基金净值走势（ECharts 图表）",
+    "同类替代基金查找",
+    "多套餐投资组合推荐",
+    "量化信号分析（9 维信号：均线偏离/RSI/布林带/动量/波动率/趋势/最大回撤/夏普比率/持仓集中度）",
+    "净值预测（线性回归 + 置信区间）",
+    "持仓导入（截图OCR/Word/PDF/Excel/CSV/URL/文本粘贴）",
+    "持仓导出（Excel/CSV）",
+    "客户持仓仓库管理",
+    "止盈止损提醒",
+    "投资心态跟踪",
+    "基金经理话术引擎",
+    "市场行情总览（6 大指数实时行情 + 30 日走势）",
+    "财经新闻聚合（新浪财经/腾讯财经/和讯网/东财股吧）",
+    "智能对话引擎（17种意图识别 + 情感回复）",
+    "风险问卷打分与适当性校验（v7.0）",
+    "资产配置引擎（SAA/下滑曲线/核心卫星/风险平价/均值方差）（v7.0）",
+    "投后周/月检视引擎（六维Dashboard+归因+告警汇总）（v7.0）",
+    "全指标分析库（夏普/索提诺/卡玛/IR/Beta/滚动指标）（v7.0）",
+    "自进化学习闭环（建议留痕/事后回填/参数校准/策略库进化）（v7.0）",
+    "量化回测引擎（历史模拟/策略回测/压力测试/VaR/CVaR）（v8.0）",
+    "多因子筛选引擎（六维因子暴露/同业相对强度/分层排名）（v8.0）",
+    "情景模拟器（市场冲击/换仓/利率/通胀 What-If）（v8.0）",
+    "Tushare 数据源增强（可选，净值/宏观/指数）（v8.0）",
+    "净值缓存数据库（本地 SQLite，回测数据基础）（v8.0）",
+    "实时净值跟踪权重修正、基金预测稳定随机种子、数据缓存文件变更失效（v8.1）",
+    "组合优化引擎（均值方差/最大夏普/风险平价/有效前沿/调仓方案含费用与回本估算）（v10.2）",
+    "投资目标跟踪（所需年化/对数正态达成概率/里程碑/止盈止损纪律信号）（v10.2）",
+    "语音交互（零依赖 TTS/STT 三级降级 + 9 类口语意图 + 对话循环）（v10.2）",
+    "全量数据一站式重建：经理/产品/公司/重仓/季度快照 + 经理新闻采集阶段（FUND_ADVISOR_NEWS_LIMIT）（v10.3）",
+    "增量更新零依赖加固：月份回退纯 datetime 实现，去 dateutil 隐依赖（v10.3）",
+    "语音组合优化日频年化口径修复（12→252），新鲜度检测新增 news 维度（v10.3）",
+    "数据刷新至 2026-12-17：4,423 经理/30,927 产品/162 公司/1,185 新闻；632 只基金重仓与 1,400 条观点沿用 2026 三季报（2026-09-30）采集快照，2026Q2 与 2026Q3 快照并存（v12.9）",
+    "观点采集限流韧性：公告附件接口基金域优先降级/断点续采/限流自适应冷却/增量落盘（v10.4）",
+    "修复：持仓快照兜底季度标签非法格式（%YQ%m）、全量更新数据目录硬编码、可再生名录纳入上传清理（v10.4）",
+    "组合X光透视：穿透十大重仓（2026 半年报）→ 个股集中度可见口径HHI/基金间重仓重叠/经理与公司集中度/风格行业暴露/多样化评分+分级警示（v10.5）",
+    "市场脉搏：经理定期报告观点+新闻词典法情绪聚合（乐观/中性/谨慎+脉搏值）+热点主题词频+观点摘录；谨慎观点联动配置权益中枢-5pp（留痕可选）（v10.5）",
+    "投顾报告接入经理最新半年报观点与新闻动态（离线本地库，缺失诚实跳过）；组合优化支持单资产权重上限（封顶单纯形投影）（v10.5）",
+    "修复：观点采集断点续采返回值只含本轮新采导致整库落盘时冲掉存量（回归）；data_freshness.json 全量更新后自动刷新（v10.5）",
+    "外部 MCP 数据接入：多数据源注册（data/mcp_sources.json + 环境变量 FUND_ADVISOR_EXTERNAL_MCP_*，凭证走 ENV_ 前缀透传零明文）；stdio JSON-RPC 会话（initialize/tools/list/tools/call，断线自动重连）；类别路由查询（nav/fund/macro/index/news/rating 关键词匹配 + tool_hint 精选）；LRU+TTL 查询缓存（默认 200 条/300 秒）；外部净值摄取入 nav_cache（宽容 dwjz/ljz/fsrqt 等别名字段，溯源留痕 data/mcp_ingested.json 上限 200 条）；健康度追踪（连续失败 3 次冷却 30 秒，成功即清零）；未配置时静默降级不影响主功能；MCP 工具 66→73（v12.0）",
+    "数据质量审计：核心文件/计数/重复主键/交叉引用覆盖率/新鲜度/占位骨架一次检查，输出 data/data_quality.json（v12.1）",
+    "实时基金数据：天天基金盘中估值 + 官方净值历史客户端，估值接口不可用时回退基金详情页；净值可写入 nav_cache 并留溯源（v12.1）",
+    "CLI 数据运维：python -m fund_advisor data status/audit/refresh/update/live-nav（v12.1）",
+    "持仓快照 2026Q2 与 2026Q3 并存，季度环比可算；当期全量口径以 databaseStats 为准（v12.2 引入，v12.6 对账）",
+    "季度持仓环比引擎 scripts/analysis/quarterly_diff.py：经理群体加/减仓个股榜（可见换手口径）、组合穿透敞口迁移与集中度变化、单经理调仓画像、定报观点情绪迁移；四档降级诚实标注，单季快照不编造环比（v12.2）",
+    "投顾报告接入上季重仓动作（advisor_engine 输出 2026Q2→2026Q3 加/减/新进/退出与可见换手率），投资顾问答复带上两季持仓证据（v12.2）",
+    "CLI 新增 python -m fund_advisor quarterly review|moves|drift|activity|sentiment；MCP 工具 73→77；工具清单改由 scripts/gen_tool_catalog.py 从注册代码生成 references/tool_catalog.md，文档数字由 tests/test_v122_docs.py 发布闸反查（含联网域名与子进程清单对账）（v12.2）",
+    "产品业绩采集 scripts/data_collection/product_metrics.py：东方财富排行接口翻页取全市场开放式基金，解析净值/10 个周期收益/申购费率/成立日期，合并进 fund_products.json（原子写盘 + .bak，抓不到数据不写盘）（v12.3）",
+    "产品筛选引擎 scripts/analysis/product_screener.py：screen（收益/费率/R1-R5/关键词过滤 + 同类分位）/ rank（分类型 Top N 与中位数）/ compare（逐周期对比）/ detail（单基详情 + 同类排名），缺数据不参与排名（v12.3）",
+    "MCP 工具 77→81（screen_funds / rank_funds / compare_funds / get_fund_performance）；CLI 新增 python -m fund_advisor products；risk_level 由长文标准化为 R1-R5（v12.3）",
+    "发布前一致性校验闸 scripts/consistency_check.py + CLI consistency：版本链（9 处）/MCP 工具注册与工具清单及用户指南表格/元数据模块与数据路径/质量报告与新鲜度及更新历史计数四路对账，--strict 失败即退出 1（v12.6）",
+    "修复：data_quality.json 的 files.holdings.rows 与 counts.holdings_rows 自相矛盾、update_meta 末条 products 与交付量不符、USER-GUIDE 工具表缺四个量化回测类工具、clean.py --check 自身产生 pyc 残留、包入口 __init__.py 自删 __init__.cpython-*.pyc 并 atexit 兜底（python -m 会在执行包代码前写 pyc，故上传通道曾拒收该文件）、知识库页脚写死 v11.0（v12.6）",
+    "统一投顾分析编排层 + CLI hub + 5 个 MCP 工具（工具数 81→86），风险词表与持仓口径归一、无净值序列诚实降级；一致性闸由四路扩到七路（v12.7 / v12.8）",
+    "全量重建口径修正：产品目录重建时按 code 回填 31 列业绩与档案列、holdings 记基金数而行数另记 holdings_rows、全量链新闻阶段与月度更新统一走 ManagerNewsCollector（扁平 schema + 信封态 write_json_data + 逐经理异常隔离），月度观点去重连同存量一起（v12.9）",
+    "列式解码等长列快路径、LRU 缓存容量 5→8、产品筛选/详情分位与排名改二分且与旧实现等价、write_json_data 无缩进时真正 minify、data_quarter 与 _data_asof 走带 mtime 失效的缓存（v12.9，返回值与语义不变）",
+    "2026-12-17 全量数据刷新 + 全包结构对账：版本链 9 处、4 处分发描述、welcome/dataStateNote/features/changelog、SKILL/README/USER-GUIDE/CHANGELOG/database_schema/faq/手把手实测输出与全部派生报告统一到当期数据口径（v12.9）",
+    "核心投顾链路质量优化：修复目标收益溢出与非有限值传播，统一持仓归一/重复代码合并，补齐配置优化维度校验并修正均值方差协方差转换，加固定投/费率/筛选/绩效/回测/情景边界；新增 30 项离线回归，全量 770 项通过（v12.9.1）"
+  ],
+  "modules": {
+    "llmProviders": "scripts/llm_providers.py",
+    "conversationEngine": "scripts/client_manager/conversation_engine.py",
+    "holdingsImporter": "scripts/client_manager/holdings_importer.py",
+    "fundQuantAnalyzer": "scripts/analysis/fund_quant_analyzer.py",
+    "comparisonEngine": "scripts/analysis/comparison_engine.py",
+    "portfolioRecommender": "scripts/analysis/portfolio_recommender_v2.py",
+    "newsAdvisor": "scripts/analysis/news_advisor.py",
+    "performanceTracker": "scripts/client_manager/performance_tracker.py",
+    "fundAdvisorSpeech": "scripts/client_manager/fund_advisor_speech.py",
+    "mcpServer": "mcp_server.py",
+    "monthlyUpdater": "scripts/maintenance/monthly_updater.py",
+    "fullUpdate": "scripts/full_update.py",
+    "autoUpdater": "scripts/maintenance/auto_updater.py",
+    "multiSource": "scripts/data_collection/multi_source/",
+    "advisorEngine": "scripts/analysis/advisor_engine.py",
+    "stylePortfolioBuilder": "scripts/analysis/style_portfolio_builder.py",
+    "portfolioRebalancer": "scripts/analysis/portfolio_rebalancer.py",
+    "perfMetrics": "scripts/analysis/perf_metrics.py",
+    "assetAllocator": "scripts/analysis/asset_allocator.py",
+    "reviewEngine": "scripts/analysis/review_engine.py",
+    "learningEngine": "scripts/learning/learning_engine.py",
+    "backtestEngine": "scripts/analysis/backtest_engine.py",
+    "factorEngine": "scripts/analysis/factor_engine.py",
+    "scenarioSimulator": "scripts/analysis/scenario_simulator.py",
+    "navCache": "scripts/data_collection/nav_cache.py",
+    "tushareProvider": "scripts/tushare_provider.py",
+    "portfolioEnhancer": "scripts/analysis/portfolio_enhancer.py",
+    "goalTracker": "scripts/analysis/goal_tracker.py",
+    "fundAnalysisHub": "scripts/analysis/fund_analysis_hub.py",
+    "voiceInterface": "scripts/client_manager/voice_interface.py",
+    "mcpDataBridge": "scripts/data_collection/mcp_data_bridge.py",
+    "consistencyCheck": "scripts/consistency_check.py"
+  },
+  "entrypoints": {
+    "mcp": "mcp_server.py"
+  },
+  "changelog": [
+    {
+      "version": "12.9.1",
+      "date": "2026-12-29",
+      "summary": "核心投顾链路质量优化：全面审查目标跟踪、统一编排、资产配置、定投费率、产品筛选、绩效指标、组合优化、回测与情景模拟；修复极端收益溢出、NaN/Inf 传播、零收益排序错误、重复代码/权重失真、优化器维度与协方差口径、空标的与非法输入等边界问题；新增 30 项离线回归，基线 739 通过/1 失败，优化后 770 项全通过，语法解析 157/157、一致性 21/21、交付残留检查通过。未联网重采数据，未新增文件，保持 200 文件上限与 86 个 MCP 工具不变。"
+    },
+    {
+      "version": "12.9.0",
+      "date": "2026-12-17",
+      "summary": "数据全量刷新 + 采集链加固 + 全包结构对账：经理 4,423 / 产品 30,927 / 公司 162 / 新闻 1,185 于 2026-12-17 重建，产品 31 列按 code 回填业绩（21,093 只带净值、20,907 只本轮刷新、18,911 只近1年、14,021 只近3年、21,083 只申购费率，R1-R5 标准化）；持仓 632 只基金/5,929 行与 1,400 条定报观点沿用 2026 三季报采集快照，不伪造新报告期。新闻链修复响应形状防御与逐经理异常隔离，月度更新改用 ManagerNewsCollector 统一扁平 schema 与信封写盘，月度观点去重连同存量；update_meta 的 holdings 改记基金数、行数另记 holdings_rows；列式解码快路径、LRU 5→8、筛选分位/排名二分、无缩进 minify 等性能优化均保持返回值等价。结构侧把版本链 9 处、4 处分发描述、welcome/dataStateNote/features/changelog、SKILL/README/USER-GUIDE/CHANGELOG/database_schema/faq/手把手实测输出、质量/新鲜度/更新历史派生报告统一到当期口径，清理运行期 nav_cache.db，发布前七路一致性闸、密钥扫描、上传体积/文件数/扩展名闸全绿；86 个 MCP 工具与原有功能目标不变。"
+    },
+    {
+      "version": "12.8.0",
+      "date": "2026-12-14",
+      "summary": "编排层交付质量升级：hub 文本输出对齐已算出的数据——基金业绩行带同类中位/排名/样本量，组合穿透行可读（未匹配基金与多样化评分读出来），新增 format_allocation_report / format_full_report让 allocate/full 文本模式给全链而非裸 JSON 或只剩建议；金额型目标接进所有入口（CLI --goal 纯数字/冒号格式/场景词三态 + MCP get_smart_advice/run_full_advisory_tool 的 goal_json，deadline 缺省按 --years 起算）；风险词表统一收尾：normalize_risk_level 下沉到 asset_allocator 作唯一事实源（hub re-export），dca_planner/fund_quant_analyzer/portfolio_recommender_v2/user_profile_manager 弃用旧词表；view_collector 的 requests/PyPDF2 改延迟导入（离线路径零 pip 依赖）；一致性闸由六路扩到七路（新增「模块文档入口名」），修掉 module_map 15 处入口名漂移；删除 macro_analyzer 两个无引用死函数；displayDescription 残留的 81 工具口径修正。"
+    },
+    {
+      "version": "12.7.0",
+      "date": "2026-12-14",
+      "summary": "统一投顾分析编排层落地为对外版本：CLI hub（fund/portfolio/allocate/advise/full）+ 5 个 MCP 工具（工具数 81 → 86），基金/组合/配置/投顾四层数据贯通；风险词表（五档+中英别名+C1-C5+R1-R5）与持仓结构（code/fund_code、百分数/小数、金额）在 hub 层归一，下游不再各自猜测；无净值序列时风险指标与相关性按区间收益与资产类别先验诚实降级并标 degraded，不拿 0 冒充缺失；一致性闸由四路扩到六路，新增「描述版本口径」「描述工具数口径」「模块文档覆盖」，并以 references/module_map.md 登记 97 个模块；三处分发元数据描述从 v12.5/81 工具校正为 v12.7/86。"
+    },
+    {
+      "version": "12.6.0",
+      "date": "2026-11-29",
+      "summary": "升级与一致性收敛：新增 scripts/consistency_check.py 与 CLI python -m fund_advisor consistency（--json/--strict），一次对账版本链 9 处、MCP 工具注册数与 TOOL_COUNT/tool_catalog/USER-GUIDE 表格、_meta.modules/database 路径、databaseStats 与 data_quality/data_freshness/update_meta 计数，任一漂移退出码 1；修复 data_quality.json 的 files.holdings.rows=0 与 counts.holdings_rows=5929 自相矛盾、update_meta 末条 products=28210 与交付 28192 不符；派生报告按当前日期重跑（stale 警告如实呈现）；USER-GUIDE 工具表补齐 run_backtest/stress_test_portfolio/analyze_factor_exposures/simulate_scenario 四个 v8 工具；kb_render 页脚版本改为运行时反查，不再写死 v11.0；clean.py --check 自身导入不再制造 pyc 残留；README 与 _meta.welcome/dataStateNote 的版本口径统一；README 目录结构删除已移除的 install/Dockerfile/requirements 等失效引用；修正 _meta.modules 四处错路径与 SKILL.md 一处错路径；新增 tests/test_v126_consistency.py 六项回归。底层行情数据仍锚定 2026 三季报（2026-10-29 刷新），未伪造新净值。"
+    },
+    {
+      "version": "12.5.0",
+      "date": "2026-10-29",
+      "summary": "实测上传通道按扩展名把 .gz 判成二进制整批拒收（\"不支持的文件类型: fund_products.json.gz/manager_news.json.gz/manager_views.json.gz\"），v12.3–v12.4 的压缩分发路线作废；而三张大表明文 minify 后 12.0 MB、整包 17.34 MB 又超 10 MB 单包上限。改为文本信封：文件名不变（xxx.json），正文 {\"_enc\":\"zlib+base64\",\"d\":\"<ascii>\"}，仍是合法 JSON 纯文本、纯 ASCII，数据一条不砍，整包 8.29 MB / 195 文件（无扩展名的 .gitignore 同批被拒，已移出并加扩展名白名单闸）。读取侧 fund_advisor_paths 新增 pack_text/unpack_envelope，load_json_data 检测 _enc 自动还原，write_json_data(pack=…) 按盘上形态回写并清掉历史 .gz 副本，resolve_data_file 双形态解析退役；data_loader/data_quality/auto_updater/update_scheduler/product_metrics/full_data_refresh/comparison_engine/monthly_updater/view_collector/manager_persona/fund_advisor_bootstrap 的 gz 特判全部拆除；product_metrics 刷新后保持信封态（stored_as=json.envelope）不留明文与 .bak；clean.py 的 --gz/--ungz 换成 --pack/--unpack，--check 把任何 .gz 残留判不合格，CLEAN_GLOBS 补 **/*.json.gz，build_expert_package.py 只认 .json 并把 .gz 列进垃圾清单。tests/test_v124_gz_views.py 改写为 tests/test_v125_text_pack.py（行为闸：信封读取/断点续采/写回形态/往返无损/在库三表纯 ASCII；静态闸：禁止裸 open 三张大表、.gz 残留即失败），679 项测试 0 失败 0 跳过；database_schema/faq-and-antipatterns/README/SKILL/USER-GUIDE 分发口径同步。"
+    },
+    {
+      "version": "12.4.0",
+      "date": "2026-10-29",
+      "summary": "数据刷新至 2026-10-29 并锚定 2026 三季报（4,373 经理/28,192 产品/163 公司/632 只基金十大重仓 5,929 行/1,400 条定报观点/1,192 条新闻；产品 20,677 只带净值、18,382 只有近 1 年业绩）。定报观点采集器五个连击的解析缺陷修掉：①目录页也写着章节标题，第一处命中把「……… 13」点线当成正文入库（存量清点见第⑤条的 91/56）；②标题变体少个「的」字就漏配；③终止锚未做行锚定，跨页吞掉下一节；④异常被 except 吞成空串后，断点续采把这只基金永久标记为已采；⑤第一版只是剪掉点线再看字数，而目录把后面几节标题一起列着，剪完仍剩六七十个汉字、照样过闸门——改成命中处出现点线＋页码即整段作废。正文闸门从「字符数≥50」改成「汉字数≥20」——点线、页码、纯数字表格都过不了；脏记录整批清除后重采 818 只，取到 663 只（81%）；存量校验（此前因只读明文被压缩态静默 skip，一并修好）又抓出 91 条 2026Q2 目录残影，清零后 56 条已无正文、随之删除，观点库 418 → 1,400 条、0 条整段点线。分发体积：manager_views.json 3.59 MB 把整包顶到 10.04 MB（超 10 MB 上限），连同产品目录/新闻一并走 .json.gz（观点 3.59→1.06 MB），整包降到 7.52 MB / 196 文件；8 处裸 open/exists 的读取点改成透明解码（manager_persona 曾因只判 path.exists() 把人设卡的观点与新闻整块读空），新增 fund_advisor_paths.write_json_data() 按盘上原形态原子回写。product_metrics 的 .bak 残留收口（临时文件 + os.replace 才是原子性来源，备份写完即删），clean.py 的 DATA_FILE_GLOBS 补 *.bak、GZ_TARGETS 补观点库。删掉 view_generator.py——它无引用地把模板话术写进真实观点库，是把编造内容混进采集成果的路径。新增 tests/test_v124_gz_views.py（124 项：8 个读取点行为 + 压缩/解压往返 + 写盘原子性 + 静态闸禁止裸 open 大表 + 包体/文件数上限），文档对账闸补 README/USER-GUIDE/_meta.json 当期数字；修复 test_docs_advertise_current_tool_count 把正文当 parametrize 参数导致 nodeid 三万字、pytest 写 PYTEST_CURRENT_TEST 时 Windows 直接 ValueError。反模式与 FAQ 集中到 references/faq-and-antipatterns.md，并写明 outlook 为空意味着「没解析到正文」而不是「经理没写展望」。"
+    },
+    {
+      "version": "12.3.1",
+      "date": "2026-10-29",
+      "summary": "分发优化：SkillHub 单包上限 10 MB，加入产品业绩列后 fund_products.json 达 9.0 MB、整包 16.2 MB 超限。改为 .json.gz 透明读取（load_json_data 先明文后压缩，data_quality 同步支持），产品目录 9.0MB→1.2MB、新闻 713KB→21KB，整包降到 7.0 MB；product_metrics 刷新时保留压缩布局，clean.py 新增 --gz/--ungz，打包校验同时接受两种扩展名。"
+    },
+    {
+      "version": "12.3.0",
+      "date": "2026-10-29",
+      "summary": "产品数据强化：新增 scripts/data_collection/product_metrics.py，用东方财富排行接口采到 20,678 只开放式基金的单位净值、10 个周期收益、申购费率与成立日期，合并进 data/fund_products.json（28,184 行不变，覆盖 73.4%，原子写盘并留 .bak）；风险等级由风险收益特征长文标准化为 R1-R5，长文迁至 risk_return_profile。新增 scripts/analysis/product_screener.py 产品筛选引擎（筛选/排行/对比/详情 + 同类分位与样本量，缺数据诚实剔除）与 4 个 MCP 工具（77→81）、products CLI，新增 tests/test_v123_product_metrics.py 回归测试。"
+    },
+    {
+      "version": "12.2.0",
+      "date": "2026-10-28",
+      "summary": "数据刷新至 2026-10-28 并锚定 2026 三季报（2026-09-30：4,372 经理/28,184 产品/163 公司/632 只基金重仓/418 条观点/1,194 新闻）；新增季度持仓环比引擎 quarterly_diff（群体加减仓/组合穿透迁移/经理调仓画像/观点情绪迁移）+ CLI quarterly + 4 个 MCP 工具（73→77）；报告期文案改由数据 meta 反查，去硬编码；修复产品目录被档案增强覆写导致 28k→500 的数据丢失、backtest_engine 裸导入 nav_cache、经理跟仓净值缓存静默失效；修复 v10 经理对话/人设/跟仓 6 个 MCP 工具因导入路径写成 analysis.*（实际在 client_manager/）而长期静默失败，并把自检清单三条错误路径改对、补行为级回归测试；兼容 mcp 2.x（FastMCP 改名 MCPServer 后 server 会变空壳），新增真实子进程 stdio 协议自证；SKILL.md 按 Agent Skills 规范重构（frontmatter 单行 description、正文 326→162 行、API/工具目录/版本历史下沉 references/）；新增文档对账发布闸。"
+    },
+    {
+      "version": "12.1.0",
+      "date": "2026-10-20",
+      "summary": "数据刷新至 2026-10-20（4,358 经理/28,107 产品/163 公司/211 重仓/327 观点/1,194 新闻）；新增数据质量审计、实时估值/官方净值客户端、data CLI；修复 fund_advisor 打包入口/multi_source 兼容层/学习模板路径/净值缓存 API；全量测试通过。"
+    },
+    {
+      "date": "2026-10-02",
+      "version": "12.0.0",
+      "summary": "外部 MCP 数据接入版 — 新增 scripts/data_collection/mcp_data_bridge.py（纯标准库零依赖）：多数据源注册（data/mcp_sources.json 持久化 + 环境变量 FUND_ADVISOR_EXTERNAL_MCP_COMMAND/NAME/ENV_* 默认源，凭证零明文）；ExternalMCPSession stdio JSON-RPC 会话（initialize/tools/list/tools/call + 断线自动重连 + shlex 命令解析）；QueryCache LRU+TTL 查询缓存（默认 200 条/300 秒，命中率统计）；类别路由（nav/fund/macro/index/news/rating 六类关键词匹配外部工具 + tool_hint 精选）；数据摄取（extract_payload 兼容 MCP content 数组与裸 JSON；normalize_nav_records 宽容 date/nav/acc_nav 中英文别名字段；外部净值→nav_cache SQLite；快照与摄取留痕 data/mcp_ingested.json 上限 200 条带 source 溯源）；健康度追踪（连续失败 3 次冷却 30 秒，成功即清零；health() 汇总源状态/工具数/缓存统计）；未配置时静默降级不影响主功能。MCP 工具 66→73（mcp_source_add/mcp_source_list/mcp_source_remove/mcp_source_connect/mcp_query/mcp_fetch_fund_nav/get_mcp_data_health）；CLI 新增 python -m fund_advisor mcp-bridge（check/list/add/remove/connect/query/nav）；新增 tests/test_v120_mcp_bridge.py 53 用例（FakePopen 打桩 JSON-RPC 协议全离线）；工具数 pin 测试同步 66→73。"
+    },
+    {
+      "date": "2026-09-01",
+      "version": "11.0.0",
+      "summary": "知识库互联版 — 新增 scripts/knowledge_base/ 包八文件：kb_http(零依赖http.client，header小写原样)/ima_client(腾讯ima官方OpenAPI，md5幂等/100009分块/20002节流)/kb_render(基金卡片·组合·目标产品·MOC四渲染器，frontmatter为读回契约)/kb_adapters(十类目标写入)/kb_sync(目标管理+bundle构建+失败隔离+CLI)/kb_reader(md/json/csv/sqlite读回+ima/yuque/siyuan联网读回+组合导入闭环)/watchlist(目标产品池:优先级/标签/提醒线/观点富化)/portfolio_store(组合录入:权重校验/现金余量/幂等调仓)；MCP 54→66(知识库8+目标产品2+组合2)；CLI 新增 python -m fund_advisor kb；数据确认锚定 2026Q2(2026-06-30 半年报)；修复 frontmatter 列表头解析缺陷；新增 tests/test_v110_kb.py 32 用例。"
+    },
+    {
+      "date": "2026-08-31",
+      "version": "10.5.0",
+      "summary": "投顾与组合配置强化 — 新增 portfolio_xray.py 组合X光透视（穿透持仓库 2026 半年报十大重仓：跨基金个股穿透聚合+可见口径HHI/两两基金重仓重叠(Jaccard)/经理·公司集中度/风格行业暴露/可解释扣分制多样化评分0-100+分级警示与建议）；新增 market_pulse.py 市场脉搏（经理观点+新闻词典法三档情绪+整体脉搏值+热点主题词频+代表性观点摘录，market_tilt_note 翻译为配置建议：谨慎→权益中枢-5pp 留痕微调、乐观只提示不机械加仓）；asset_allocator.build_allocation_plan 新增 market_view/apply_tilt 参数（默认 None 行为不变）；advisor_engine 新增 manager_context（fund_code→最新半年报观点+经理近3条新闻，离线本地库惰性索引）并接入综合建议与报告；portfolio_enhancer 支持 max_weight 单资产上限（封顶单纯形二分投影，cap<1/n 自动放宽，默认不封顶行为不变）；MCP 工具 52→54（portfolio_xray/get_market_pulse，optimize_portfolio_weights 增 max_weight 入参）；修复 view_collector.collect_views_for_managers 返回值只含本轮新采记录、main() 整库落盘冲掉断点续采存量的回归（现返回存量+新采合并结果并按基金×季度去重择优）；修复 data_freshness.json 占位残留（run_full_update 收尾自动刷新，AutoUpdater.write_freshness_file）；观点库增量扩容至 339 只基金半年报观点；新增 tests/test_v105_advisor_portfolio.py 28 用例回归测试。"
+    },
+    {
+      "date": "2026-08-31",
+      "version": "10.4.0",
+      "summary": "2026 半年报数据刷新 + 稳定性升级 — 联网全量重建真实数据（报告期 2026-06-30：4,313 经理/27,715 产品/163 公司/211 重仓·成功率 70.3%/2026Q2 快照归档/1,187 经理新闻）；经理观点采集升级至 2026 半年报优先（中期报告居首，季度标签与持仓库快照对齐 2026Q2）；修复 holdings_history 兜底季度标签非法格式（strftime('%YQ%m') 产生 '2026Q08' → 正确季度推算）；修复 run_full_update 持仓库/产品路径硬编码全局 DATA_DIR（改用实例 data_dir）；观点采集限流韧性增强（公告附件接口基金专用域优先+备用域降级/指数退避会话重建/断点续采/连续失败自适应冷却/增量落盘）；报告期硬编码全面同步（database_builder 季度映射补 2026Q2、report_parser/view_generator/update_humanized_speech 报告期文案）；clean.py 纳入可再生名录与测试产物；新增 tests/test_v104_halfyear.py 19 用例回归测试（含交付守卫）。"
+    },
+    {
+      "date": "2026-08-25",
+      "version": "10.3.0",
+      "summary": "数据全量刷新 + 稳定性优化 — 联网全量重建真实数据（4,293 经理/27,605 产品/163 公司/211 重仓/2026Q2 快照归档/1,192 经理新闻）；全量更新链路新增经理新闻采集阶段（run_news_phase，FUND_ADVISOR_NEWS_LIMIT 控制，默认 TOP 200）；修复 monthly_updater.detect_new_reports 残留 dateutil 隐依赖（新增纯 datetime _subtract_months，零依赖环境不再因 ImportError 中断增量更新）；修复语音组合优化意图日频净值收益误用月度年化因子（12→252）；新鲜度检测新增 news 维度；清理 portfolio_enhancer._valid_matrix 死代码；新增 tests/test_v103_fixes.py 14 用例回归测试。"
+    },
+    {
+      "date": "2026-08-24",
+      "version": "10.2.0",
+      "summary": "组合/目标/语音三大增强 — 新增 portfolio_enhancer.py（均值方差 Frank-Wolfe/最大夏普多起点/风险平价/等权 + 有效前沿采样 + 组合评价含最大回撤 + 调仓方案含费用与回本估算）；新增 goal_tracker.py（所需年化/对数正态达成概率解析式/复利里程碑领先落后标注/止盈止损回撤纪律信号/GoalTracker 多目标 JSON 持久化）；新增 voice_interface.py（pyttsx3→SAPI→打印 三级 TTS、vosk→SAPI 听写→打字 三级 STT、9 类口语意图解析、executor 可注入对话循环），入口 python -m fund_advisor voice；MCP 工具 48→52（optimize_portfolio_weights/build_rebalance_plan/get_goal_progress_report/parse_voice_intent）；新增 tests/test_v102_portfolio_voice.py 全离线测试。全部纯标准库零新依赖，数据缺失诚实降级不编造。"
+    },
+    {
+      "date": "2026-08-17",
+      "version": "10.1.0",
+      "summary": "测试优化与健壮性升级 — 修复 ppt_report_generator.py 11 处缩进错误导致的 IndentationError（模块无法导入）；新增全覆盖编译烟囱测试（自动扫描全部 .py 文件）与 client_manager 核心模块导入测试；pytest.ini 取消全局屏蔽 DeprecationWarning（实测零警告）；元数据一致性修复（pyproject/plugin description 过时 v9 表述、版本统一）；验证 Python 3.11/3.14 双版本全量测试通过。"
+    },
+    {
+      "date": "2026-08-01",
+      "version": "8.2.0",
+      "summary": "修复与性能优化 — 实时净值跟踪权重计算、基金预测稳定随机种子（跨进程可复现）、数据缓存文件变更立即失效、测试入口改为进程内 pytest；新增 5 个回归测试，116 个测试全部通过。"
+    },
+    {
+      "version": "7.2.0",
+      "date": "2026-07-21",
+      "changes": [
+        "修复: query_fund/query_manager 字段错配(原恒返回未找到)",
+        "修复: 持仓数据读取链路 — 新增 load_holdings() 统一解码 h/m、f/m、holdings、by_manager 四种格式",
+        "修复: monthly_updater 对嵌套列式 external_data 的解析崩溃; invitation_engine/sector_predictor/comparison_engine 数据加载",
+        "数据: 重新采集 2026Q2 真实十大重仓(替换占位数据, 采集驱动新增占位数据质检); 经理4,270人/公司164家/产品27,304只/经理观点52条",
+        "MCP工具 28->30: get_advisor_report(投顾报告) / compare_managers(经理对比)",
+        "清理: 删除10个死代码脚本(_compressed_loader/run_workflow/analysis下8个分析脚本)",
+        "测试: 新增 tests/test_holdings_loader.py 与 test_query_tools.py"
+      ]
+    },
+    {
+      "version": "7.1.0",
+      "date": "2026-07-21",
+      "changes": [
+        "定投规划器: 新增 scripts/analysis/dca_planner.py(plan_dca 月定投金额SAA拆分+核心卫星/养老教育下滑曲线/逐年末悲观中性乐观三档终值测算(情景假设如实标注)/止盈目标与检视频率纪律/format_dca_plan可读输出)",
+        "调仓成本测算器: 新增 scripts/analysis/fee_calculator.py(赎回费阶梯含<7天1.5%惩罚性费率/申购费默认1折/estimate_rebalance_cost换仓总成本+执行建议/breakeven_months回本周期)",
+        "MCP工具 26->28: plan_dca_investment / estimate_rebalance_cost",
+        "SKILL.md: 新增§1.7定投规划/§1.8调仓成本测算与Recipe 9/10; 版本7.1.0",
+        "修复: test_config_placeholder 在本机配置DEEPSEEK_API_KEY环境变量时假失败(改用monkeypatch隔离环境)",
+        "零新依赖(纯标准库); tests/test_dca_fee.py 9项, 全量100 passed"
+      ]
+    },
+    {
+      "version": "7.0.0",
+      "date": "2026-07-20",
+      "changes": [
+        "组合配置增强: 新增 asset_allocator.py(10题问卷打分->五轴->5档风险等级/SAA基准+期限目标微调/养老教育下滑曲线/核心卫星拆分/风险平价+均值方差优化器/基金-客户适当性校验/一站式build_allocation_plan)",
+        "投后追踪增强: 新增 review_engine.py(组合净值序列构建+离线降级标注/weekly_review六维Dashboard/monthly_review归因+告警+下次检视日/markdown报告渲染)",
+        "投资分析增强: 新增 perf_metrics.py 全指标库(年化/波动/夏普/索提诺/卡玛/最大回撤含持续天数/IR/TE/Beta/滚动指标/基准对比, 纯标准库)",
+        "自进化自学习: 新增 scripts/learning/ 包(learning_engine.py+playbook_default.json) — 建议留痕advice_log.jsonl/事后回填outcomes.jsonl/命中统计/保守校准calibration.json(止盈20-50/止损-30~-10/漂移3-10/样本>=5才调)/策略库playbook.json低胜率自动停用; apply_calibration供各模块取参",
+        "MCP工具 18->26: run_portfolio_healthcheck/get_attribution_analysis(补齐SKILL.md已宣称但缺失的工具)/score_risk_profile/build_allocation_plan/get_portfolio_metrics/generate_review_report/log_advice/get_learning_report",
+        "知识库: 新增 references/investment_knowledge.md(配置理论/组合实践/基金评估/行为金融/费用税务/合规红线) 与 references/learning_loop.md(学习闭环数据格式/回填流程/校准规则)",
+        "SKILL.md: 三大能力->五大能力(新增投资分析/自学习), Recipe 6-8(配置方案增强/投后月检视/学习报告), 修复Common Pitfalls编号, MCP工具表按26个对齐",
+        "零新依赖(纯标准库, akshare仍为可选); tests/test_v7_modules.py 11项离线测试全通过, v6测试无回归"
+      ]
+    },
+    {
+      "version": "6.0.0",
+      "date": "2026-07-19",
+      "changes": [
+        "多源数据采集层: 新增 scripts/data_collection/multi_source/ 包(9类源: akshare扩展/财联社/华尔街见闻/中证指数/晨星/好买/韭圈儿/蛋卷/东方财富v2), 统一DataSource基类+MultiSourceProvider聚合器, 逐源优雅降级+provenance",
+        "数据源不再限于天天基金/东方财富: 修复 macro_analyzer 9个硬编码假数据为 akshare 真实宏观(GDP/CPI/PPI/PMI/M2/LPR); 修复 full_data_refresh.py max_managers= kwarg bug; news_advisor 文件缺失时自动多源抓取",
+        "投资顾问增强: 新增 advisor_engine.py(多源评级聚合+风格漂移检测+风险调整对比+持仓加权PE/PB估值)",
+        "风格定制组合: 新增 style_portfolio_builder.py(10题问卷->5轴风格画像->目标配置+风格化基金筛选+漂移监控)",
+        "持续跟踪+调仓: 新增 portfolio_rebalancer.py(持仓确认baseline+多源净值持续跟踪+漂移再平衡+信号驱动调仓); performance_tracker 增加 generate_enhanced_adjustment_advice(向后兼容)",
+        "MCP工具 12->18: get_fund_multi_source/get_macro_real/build_style_portfolio/track_portfolio_returns/get_rebalance_advice/get_fund_ratings",
+        "不新增重依赖(akshare已在用); 不删除旧采集器(标记deprecated保持兼容); 不自动执行调仓(仅建议); 不用tushare"
+      ]
+    },
+    {
+      "version": "5.5.1",
+      "date": "2026-07-09",
+      "changes": [
+        "安全修复: 移除run_workflow.py中的exec()动态代码执行，改为安全展示模式",
+        "安全修复: pyproject.toml依赖版本从下限约束(>=)改为精确锁定(==)",
+        "安全优化: 通过腾讯安全云鼎实验室安全评估",
+        "SKILL.md: 新增安全特性章节"
+      ]
+    },
+    {
+      "date": "2026-07-08",
+      "version": "5.3.2",
+      "summary": "升级优化：修复 SKILL.md 章节编号跳跃(1→3)；修复 USER-GUIDE.md 过时内容(移除已废弃的web/requirements.txt引用)；修复 README.md 重复段落和过时版本号；修复 CHANGELOG.md 格式损坏；修复 mcp_server.py 中文双句号标点；统一意图计数为17种；代码去重：mcp_server.py/data_loader.py 复用 fund_advisor_paths 的列式JSON解码（-35行）；版本号统一至5.3.2。"
+    },
+    {
+      "date": "2026-07-07",
+      "version": "5.3.1",
+      "summary": "MCP服务优化：修复_validate_file函数格式与DATA_DIR引用；新增query_fund/query_manager 2个MCP工具暴露基金查询与经理档案能力；Excel/CSV导入去重提取_parse_holdings_rows共享解析器(-45行)；MCP工具数 10→12；SKILL.md/README/_meta.json版本同步至5.3.1。"
+    },
+    {
+      "date": "2026-07-02",
+      "version": "5.3.0",
+      "summary": "大版本清理：移除 Web UI 仪表盘（Flask）与桌面客户端（PyWebView），移除好友分析功能（添加好友/导入好友持仓/列表/分析/报告）；收敛为纯 MCP 服务（11 个工具）；代码去重（holdings_importer 顶部剩余 _validate_url）；依赖去除 flask/flask-cors/webview；清理文档；数据时效刷新至 2026-07-02。"
+    },
+    {
+      "date": "2026-06-29",
+      "version": "5.2.2",
+      "summary": "文档与数据一致性修复：_meta.json 去重 features、修正经理数 4220→4241、补齐 5.2.1 changelog、新增 fund_products 到 database/stats；SKILL.md/README.md 数据表补充 fund_products.json(27,128) 和 style_profiles.json(8类)；auto_updater 优化去重+扩展追踪；版本号统一至 5.2.2"
+    },
+    {
+      "date": "2026-06-28",
+      "version": "5.2.1",
+      "summary": "修复 auto_updater 数据新鲜度检测（压缩格式误读）、bootstrap 阈值调整、_meta.json 补充 update_meta.json；发现 fund_companies style_code 丢失待补回"
+    },
+    {
+      "date": "2026-06-24",
+      "version": "5.2.0",
+      "summary": "新增好友分析功能：支持添加好友、从文本导入好友持仓、分析好友持仓、生成好友报告；MCP工具新增5个好友相关工具；对话引擎新增好友分析意图；持仓导入支持文本粘贴格式"
+    },
+    {
+      "date": "2026-06-23",
+      "version": "5.1.6",
+      "summary": "数据时效刷新：typical_companies 补全、占位文件填示例结构、style_code 注入、版本号 5.1.5 -> 5.1.6；基金公司与经理数据量保持 164/4240 不变"
+    },
+    {
+      "date": "2026-06-22",
+      "version": "5.1.5",
+      "summary": "数据刷新与运行优化：版本号统一至5.1.5，基金经理数量修正为4,220人，所有数据日期更新至2026-06-22；SKILL.md精简优化；数据加载增加内存缓存；MCP工具增强错误处理；__main__.py版本号动态化"
+    },
+    {
+      "date": "2026-06-21",
+      "version": "5.1.4",
+      "summary": "优化：SKILL.md从32KB精简到3.2KB（90%），去除桌面UI设计规范/API端点/目录树/重复代码示例；增加auto_trigger自动触发规则；清理4个__pycache__缓存目录（486KB）；删除portfolio_recommender_v1_DEPRECATED.py（17KB）"
+    }
+  ],
+  "data_freshness": "2026-12-17"
+}

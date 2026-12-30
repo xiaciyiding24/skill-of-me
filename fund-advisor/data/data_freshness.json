@@ -1,0 +1,43 @@
+{
+  "initialized": true,
+  "generated_at": "2026-12-17 13:11:01",
+  "placeholder": false,
+  "note": "",
+  "files": {
+    "managers": {
+      "status": "✅",
+      "days_old": 0,
+      "count": 4423
+    },
+    "companies": {
+      "status": "✅",
+      "days_old": 0,
+      "count": 162
+    },
+    "products": {
+      "status": "✅",
+      "days_old": 0,
+      "count": 30927
+    },
+    "holdings": {
+      "status": "✅",
+      "days_old": 50,
+      "count": 632
+    },
+    "views": {
+      "status": "⚠️",
+      "days_old": 49,
+      "count": 1400
+    },
+    "news": {
+      "status": "✅",
+      "days_old": 0,
+      "count": 1185
+    },
+    "external": {
+      "status": "unknown",
+      "days_old": 0,
+      "count": 0
+    }
+  }
+}

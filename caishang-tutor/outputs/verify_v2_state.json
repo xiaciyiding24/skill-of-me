@@ -1,0 +1,1609 @@
+{
+  "version": 1,
+  "profile": {
+    "created": "2026-09-01",
+    "nickname": null,
+    "answers": [
+      {
+        "dim": "现金流感知",
+        "answer": "A",
+        "score": 0
+      },
+      {
+        "dim": "应急防线",
+        "answer": "B",
+        "score": 1
+      },
+      {
+        "dim": "工具认知",
+        "answer": "C",
+        "score": 2
+      },
+      {
+        "dim": "风险与防骗",
+        "answer": "A",
+        "score": 0
+      },
+      {
+        "dim": "目标规划",
+        "answer": "B",
+        "score": 1
+      }
+    ],
+    "score": 4,
+    "max_score": 10,
+    "start_level": 2,
+    "level_label": "L2 工具认知",
+    "comment": "有基本意识但工具箱是空的：L2 带你逐个认识存款到保险的每一件工具。"
+  },
+  "plan": {
+    "duration_days": 30,
+    "start_date": "2026-09-01",
+    "daily_minutes": 20,
+    "start_level": 2,
+    "lessons": [
+      "l2_01",
+      "l2_02",
+      "l2_03",
+      "l2_04",
+      "l2_05",
+      "l2_06",
+      "l2_07",
+      "l2_08",
+      "l2_09",
+      "l2_10",
+      "l2_11",
+      "l2_12",
+      "l3_01",
+      "l3_02",
+      "l3_03",
+      "l3_04",
+      "l3_05",
+      "l3_06",
+      "l3_07",
+      "l3_08",
+      "l3_09",
+      "l3_10",
+      "l4_01",
+      "l4_02",
+      "l4_03",
+      "l4_04",
+      "l4_05",
+      "l4_06",
+      "l4_07",
+      "l4_08",
+      "l4_09",
+      "l4_10",
+      "l5_01",
+      "l5_02",
+      "l5_03",
+      "l5_04",
+      "l5_05",
+      "l5_06",
+      "l5_07",
+      "l5_08"
+    ],
+    "units": [
+      {
+        "stage": "L2",
+        "stage_name": "L2-工具认知",
+        "desc": "存款国债货基债基股票基金指数 ETF 保险——认识工具箱",
+        "lessons": [
+          "l2_01",
+          "l2_02",
+          "l2_03",
+          "l2_04",
+          "l2_05",
+          "l2_06",
+          "l2_07",
+          "l2_08",
+          "l2_09",
+          "l2_10",
+          "l2_11",
+          "l2_12"
+        ],
+        "count": 12,
+        "minutes": 113
+      },
+      {
+        "stage": "L3",
+        "stage_name": "L3-投资实践",
+        "desc": "开户费用定投估值配置再平衡——动手干活",
+        "lessons": [
+          "l3_01",
+          "l3_02",
+          "l3_03",
+          "l3_04",
+          "l3_05",
+          "l3_06",
+          "l3_07",
+          "l3_08",
+          "l3_09",
+          "l3_10"
+        ],
+        "count": 10,
+        "minutes": 111
+      },
+      {
+        "stage": "L4",
+        "stage_name": "L4-家庭规划与进阶专题",
+        "desc": "资产负债表、教育养老房贷、行为金融、特色品种",
+        "lessons": [
+          "l4_01",
+          "l4_02",
+          "l4_03",
+          "l4_04",
+          "l4_05",
+          "l4_06",
+          "l4_07",
+          "l4_08",
+          "l4_09",
+          "l4_10"
+        ],
+        "count": 10,
+        "minutes": 114
+      },
+      {
+        "stage": "L5",
+        "stage_name": "L5-风险防范与权益保护",
+        "desc": "防非反诈、适当性、维权救济、财商传承",
+        "lessons": [
+          "l5_01",
+          "l5_02",
+          "l5_03",
+          "l5_04",
+          "l5_05",
+          "l5_06",
+          "l5_07",
+          "l5_08"
+        ],
+        "count": 8,
+        "minutes": 86
+      }
+    ],
+    "total_lessons": 40,
+    "total_minutes": 424,
+    "exam_per_unit": 4,
+    "created": "2026-09-01",
+    "confirmed": true
+  },
+  "calendar": {
+    "start_date": "2026-09-01",
+    "duration_days": 30,
+    "generated": "2026-09-01",
+    "days": [
+      {
+        "date": "2026-09-01",
+        "lessons": [
+          "l2_01",
+          "l2_02"
+        ],
+        "exam": null,
+        "minutes": 18,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-02",
+        "lessons": [
+          "l2_03",
+          "l2_04"
+        ],
+        "exam": null,
+        "minutes": 17,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-03",
+        "lessons": [
+          "l2_05",
+          "l2_06"
+        ],
+        "exam": null,
+        "minutes": 18,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-04",
+        "lessons": [
+          "l2_07",
+          "l2_08"
+        ],
+        "exam": null,
+        "minutes": 21,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-05",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 5,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-09-06",
+        "lessons": [
+          "l2_09",
+          "l2_10"
+        ],
+        "exam": null,
+        "minutes": 19,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-07",
+        "lessons": [
+          "l2_11",
+          "l2_12"
+        ],
+        "exam": null,
+        "minutes": 20,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-08",
+        "lessons": [],
+        "exam": "L2",
+        "minutes": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-09",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 2,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-09-10",
+        "lessons": [
+          "l3_01",
+          "l3_02"
+        ],
+        "exam": null,
+        "minutes": 21,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-11",
+        "lessons": [
+          "l3_03",
+          "l3_04"
+        ],
+        "exam": null,
+        "minutes": 23,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-12",
+        "lessons": [
+          "l3_05",
+          "l3_06"
+        ],
+        "exam": null,
+        "minutes": 23,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-13",
+        "lessons": [
+          "l3_07",
+          "l3_08"
+        ],
+        "exam": null,
+        "minutes": 23,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-14",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 0,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-09-15",
+        "lessons": [
+          "l3_09",
+          "l3_10"
+        ],
+        "exam": null,
+        "minutes": 21,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-16",
+        "lessons": [],
+        "exam": "L3",
+        "minutes": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-17",
+        "lessons": [
+          "l4_01",
+          "l4_02"
+        ],
+        "exam": null,
+        "minutes": 25,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-18",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 4,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-09-19",
+        "lessons": [
+          "l4_03",
+          "l4_04"
+        ],
+        "exam": null,
+        "minutes": 23,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-20",
+        "lessons": [
+          "l4_05",
+          "l4_06"
+        ],
+        "exam": null,
+        "minutes": 23,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-21",
+        "lessons": [
+          "l4_07",
+          "l4_08"
+        ],
+        "exam": null,
+        "minutes": 22,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-22",
+        "lessons": [
+          "l4_09",
+          "l4_10"
+        ],
+        "exam": null,
+        "minutes": 21,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-23",
+        "lessons": [],
+        "exam": "L4",
+        "minutes": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-24",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 3,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-09-25",
+        "lessons": [
+          "l5_01",
+          "l5_02"
+        ],
+        "exam": null,
+        "minutes": 22,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-26",
+        "lessons": [
+          "l5_03",
+          "l5_04"
+        ],
+        "exam": null,
+        "minutes": 24,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-27",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 6,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-09-28",
+        "lessons": [
+          "l5_05",
+          "l5_06"
+        ],
+        "exam": null,
+        "minutes": 21,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-29",
+        "lessons": [
+          "l5_07",
+          "l5_08"
+        ],
+        "exam": null,
+        "minutes": 19,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-30",
+        "lessons": [],
+        "exam": "L5",
+        "minutes": 0,
+        "weekday": 2
+      }
+    ]
+  },
+  "progress": {
+    "completed": {},
+    "reviews_done": {},
+    "exams": [],
+    "streak": {
+      "current": 0,
+      "best": 0,
+      "last_date": null
+    }
+  },
+  "mistakes": [],
+  "exam_active": null,
+  "kb_targets": [
+    {
+      "name": "ima验证",
+      "type": "ima",
+      "path": null,
+      "options": {},
+      "created": "2026-09-01"
+    }
+  ],
+  "last_sync": "2026-09-01",
+  "kb_knowledge": {
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_c81b4983ab285499a119a998aa5ddbb57419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_c81b4983ab285499a119a998aa5ddbb57419228206421351",
+      "source": "ima_kb",
+      "title": "全球资金流动周报第18期：全球货币基金大幅净流出，中国股基流入规模触及极值.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "fetch_failed"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_da93e398ec2606ab993d6c144c8ca1177419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_da93e398ec2606ab993d6c144c8ca1177419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金跟踪：2026Q1，货基缩久期、加杠杆.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "fetch_failed"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7c361be1a33ea7d8f45c61feb8637a4a7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7c361be1a33ea7d8f45c61feb8637a4a7419228206421351",
+      "source": "ima_kb",
+      "title": "全球资金流动周报第8期：全球货币基金流入创年内高位,中国股基流出规模边际收窄.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "fetch_failed"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_f33dba66bb1032dd1e6eceaddcc0cd557419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_f33dba66bb1032dd1e6eceaddcc0cd557419228206421351",
+      "source": "ima_kb",
+      "title": "基金公司货币基金管理能力重于管理规模.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "fetch_failed"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_57aa9f46ff95abe646e170278d234e627419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_57aa9f46ff95abe646e170278d234e627419228206421351",
+      "source": "ima_kb",
+      "title": "保证金货币基金互联网化发展.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "fetch_failed"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_da76852942fe35d1e8ce7fb8b25a20fa7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_da76852942fe35d1e8ce7fb8b25a20fa7419228206421351",
+      "source": "ima_kb",
+      "title": "功能定位鲜明的宝类货币基金不断出现.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "no_access"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b378c6cb87b66465df064098748ea4617419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b378c6cb87b66465df064098748ea4617419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2024Q3季报点评：相对存款收益回升，或将助力规模修复.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "no_access"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_d2131e7e86472b275f3d02f0c69976d87419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_d2131e7e86472b275f3d02f0c69976d87419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2024Q2季报点评：收益优势渐弱，规模压力渐增.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "no_access"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_1004885254a33d7af5c67fd71f1232a17419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_1004885254a33d7af5c67fd71f1232a17419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2024Q1季报点评：存款转货基.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "no_access"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_5e6e4ea815dbde9a5ded1b8c85ad4b547419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_5e6e4ea815dbde9a5ded1b8c85ad4b547419228206421351",
+      "source": "ima_kb",
+      "title": "2024Q1货币基金点评：一季度货基杠杆久期双降.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "no_access"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_4549d4e05a925c60c1dfd381976d44617419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_4549d4e05a925c60c1dfd381976d44617419228206421351",
+      "source": "ima_kb",
+      "title": "银行体系、货币基金资金融出意愿下降.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_d07febe5da5b27e9933d211250dff40e7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_d07febe5da5b27e9933d211250dff40e7419228206421351",
+      "source": "ima_kb",
+      "title": "四季度货币基金点评：四季度货币基金怎么看？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_9c2de914715bada345fbf6b0d067cdc57419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_9c2de914715bada345fbf6b0d067cdc57419228206421351",
+      "source": "ima_kb",
+      "title": "2023年二季度货币基金分析：二季度货币基金久期继续增加，收益率继续小幅回升.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3a43fe938c016548386e0cd5e7c19e0c7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3a43fe938c016548386e0cd5e7c19e0c7419228206421351",
+      "source": "ima_kb",
+      "title": "公募基金月度数据点评(2023年4月)：居民存款或重新转移至债券、货币基金.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_36fb41fd54baeda4c02f92607715590b7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_36fb41fd54baeda4c02f92607715590b7419228206421351",
+      "source": "ima_kb",
+      "title": "2023年一季度货币基金分析：一季度货币基金久期和杠杆率均有提升，收益率明显改善.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_469f3374d9467e079855c6e62fe65a5d7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_469f3374d9467e079855c6e62fe65a5d7419228206421351",
+      "source": "ima_kb",
+      "title": "一季度货币基金点评：货币基金规模扩张、收益提升.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b1da9833ee5123965df01771faf3a3857419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b1da9833ee5123965df01771faf3a3857419228206421351",
+      "source": "ima_kb",
+      "title": "全球资产配置热点聚焦系列之二十一：美国债务违约担忧加剧，或对“避风港”货币基金造成冲击.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_cf43e6348c91ea7b29de2c0af4d8e9197419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_cf43e6348c91ea7b29de2c0af4d8e9197419228206421351",
+      "source": "ima_kb",
+      "title": "基金市场动态周报：货币基金收益率重返“2时代”.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_16e178c266c9a01add8d726abee649087419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_16e178c266c9a01add8d726abee649087419228206421351",
+      "source": "ima_kb",
+      "title": "国务院总理李强会见国际货币基金组织总裁.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_9376ff8ab902ee07afb43c6cf88d57a47419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_9376ff8ab902ee07afb43c6cf88d57a47419228206421351",
+      "source": "ima_kb",
+      "title": "非货币基金赎回情绪较强，预计 2 月将有所改善.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3876cc133156b432f1cd0834d2c26d767419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3876cc133156b432f1cd0834d2c26d767419228206421351",
+      "source": "ima_kb",
+      "title": "基金市场周报：重要货基监管新规落地，如何构建货币基金优选策略？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3960bfb7928a5aea4e1b6c978bdcfac57419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3960bfb7928a5aea4e1b6c978bdcfac57419228206421351",
+      "source": "ima_kb",
+      "title": "基金周报：重要货币基金监管新规发布，全面注册制规则发布实施.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_305a479868272eef0f84cb69b39aab8f7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_305a479868272eef0f84cb69b39aab8f7419228206421351",
+      "source": "ima_kb",
+      "title": "四季度货币基金点评：降杠杆、降久期，规模收缩.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_62810c101d3f095121f437cb500d109d7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_62810c101d3f095121f437cb500d109d7419228206421351",
+      "source": "ima_kb",
+      "title": "2022年四季度货币基金分析：四季度货币基金规模下滑，负偏离压力上升.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_0335954a2a4137b59c6fe628a298e1157419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_0335954a2a4137b59c6fe628a298e1157419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金专题：近期货币基金情况如何？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_d7b3cd6e39d12e1393482e4734cff41a7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_d7b3cd6e39d12e1393482e4734cff41a7419228206421351",
+      "source": "ima_kb",
+      "title": "9成以上货币基金7日年化收益率进入“1时代”.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_a5e3a993b5a515dcd49a88140f3b05697419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_a5e3a993b5a515dcd49a88140f3b05697419228206421351",
+      "source": "ima_kb",
+      "title": "债券周报：中美利率倒挂：美元/港币货币基金正当时.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_e89c1e69070b2d44c3002204cbcd542d7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_e89c1e69070b2d44c3002204cbcd542d7419228206421351",
+      "source": "ima_kb",
+      "title": "利率专题：二季度货币基金市场有何变化？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b36db49e7039f5a37d2d600ea173402b7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b36db49e7039f5a37d2d600ea173402b7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金专题：二季度货基情况如何？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_2411e241a0ce273764bd3a32f3ab8c147419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_2411e241a0ce273764bd3a32f3ab8c147419228206421351",
+      "source": "ima_kb",
+      "title": "固定收益专题报告：2022年一季度货币基金分析：规模继续扩大.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_19227b2c208c7e0ca3bf1745d96036e27419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_19227b2c208c7e0ca3bf1745d96036e27419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金持仓点评系列：货币基金规模继续提升，稳杠杆降久期.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_90c809e411334ea44a4f3a7906fa814a7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_90c809e411334ea44a4f3a7906fa814a7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2021年四季报点评：货基规模增长加快.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_02a02a227a99427ebbb57d8cf61b36a97419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_02a02a227a99427ebbb57d8cf61b36a97419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2021年三季报点评：降准后货基表现如何？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_46e1a1c0786c012e43b0ca67310700ee7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_46e1a1c0786c012e43b0ca67310700ee7419228206421351",
+      "source": "ima_kb",
+      "title": "基于非银存款的分析观察：股市资金和货币基金是怎样影响M2的？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_140909104a384743c2bee3b1ecc81d4f7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_140909104a384743c2bee3b1ecc81d4f7419228206421351",
+      "source": "ima_kb",
+      "title": "不可忽视的细节：货币基金如何选？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_8a3a80a8f0473742cda28c290285a5127419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_8a3a80a8f0473742cda28c290285a5127419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2021年二季报点评：货基规模回归小幅增长.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_ca747841c4529a1a675cf1029a1146e87419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_ca747841c4529a1a675cf1029a1146e87419228206421351",
+      "source": "ima_kb",
+      "title": "公募基金月报新能源主题基金一马当先，首家万亿级非货币基金销售机构诞生.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_5ec2117635787653dcee292c4ddaf40d7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_5ec2117635787653dcee292c4ddaf40d7419228206421351",
+      "source": "ima_kb",
+      "title": "公募基金周报：7月FOF新发规模创新高，市场迎首家破万亿非货币基金销售机构.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_17d4cc7ae9e74ce67d3c27e0888026dc7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_17d4cc7ae9e74ce67d3c27e0888026dc7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金规模猛增原因探析：风险偏好下移是主要原因.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_0825c65db2dce2d70cffaa3e19dabb6f7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_0825c65db2dce2d70cffaa3e19dabb6f7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2021年一季报点评：货基规模为何大幅增长？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_0a29245ddf2415af002c539a21d1c9ba7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_0a29245ddf2415af002c539a21d1c9ba7419228206421351",
+      "source": "ima_kb",
+      "title": "债券市场与大类资产周度跟踪：货币基金规模上升对资金面的影响有多大？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_a1fb75bc16f4c22bfa599df11fba118c7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_a1fb75bc16f4c22bfa599df11fba118c7419228206421351",
+      "source": "ima_kb",
+      "title": "ETF周报：市场避险情绪上升，货币基金资金流入大.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7b84e1a7e70a4eb191534b265c2bd8417419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7b84e1a7e70a4eb191534b265c2bd8417419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2020年四季报点评：信用事件冲击下货基表现如何？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3ee953d1a81e94cbd6b4d16f5d0860fd7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_3ee953d1a81e94cbd6b4d16f5d0860fd7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2020年三季报点评：经济复苏之下货基表现如何？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_1faa3d62a0882cc739bccf4773a5c8447419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_1faa3d62a0882cc739bccf4773a5c8447419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2020年二季报点评：流动性冲击过后货基表现如何？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_70598fd39ca3affd11874ec09c705d857419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_70598fd39ca3affd11874ec09c705d857419228206421351",
+      "source": "ima_kb",
+      "title": "基金研究周报：货币基金规模减少，银行、地产份额增加.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_6a6e734b9f2de1fa4b5c70d8115ef33f7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_6a6e734b9f2de1fa4b5c70d8115ef33f7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金1季报点评及产品优选：久期下降，偏离度上升.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_744c01f5b0619ef67a3ba50ae00d9d567419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_744c01f5b0619ef67a3ba50ae00d9d567419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2020年一季报点评：疫情之下货基有何变化？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_74882fb089e52f297e240edb30d405fc7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_74882fb089e52f297e240edb30d405fc7419228206421351",
+      "source": "ima_kb",
+      "title": "公募基金周报：货币基金收益率继续下滑，七日年化中位数跌破2%.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_5532da4687abf9779bc4ccefd46b515d7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_5532da4687abf9779bc4ccefd46b515d7419228206421351",
+      "source": "ima_kb",
+      "title": "疫世界资产观系列六：美国货币基金抛售潮会带垮美票据市场吗？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_6267aefe7d72d668c522a1db625ec6017419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_6267aefe7d72d668c522a1db625ec6017419228206421351",
+      "source": "ima_kb",
+      "title": "基金专题：货币基金的多因子分析和优选.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_f5f0da973d9dcf7dda2b37f21f13e7337419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_f5f0da973d9dcf7dda2b37f21f13e7337419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2019年四季报点评：浮动净值型货基表现如何？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_fae91021c3602cb671bb92005e15f91e7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_fae91021c3602cb671bb92005e15f91e7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金跟踪：2025Q4，货基“稳中求变”.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7493c0fd47ab7ccbbde62644f21ec7017419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7493c0fd47ab7ccbbde62644f21ec7017419228206421351",
+      "source": "ima_kb",
+      "title": "国际货币基金组织今日早评.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_afb4d30515b210774b6fba6efe2cbae07419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_afb4d30515b210774b6fba6efe2cbae07419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金跟踪：25Q3，货基扩规模、拉久期.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_08eb092ec95881d5c392cec37e65f83f7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_08eb092ec95881d5c392cec37e65f83f7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2025Q3季报点评：规模增，收益降，货基仍有相对价值.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_1e371d975774ec33d23eb0c2689f57f77419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_1e371d975774ec33d23eb0c2689f57f77419228206421351",
+      "source": "ima_kb",
+      "title": "以美国货币基金监管改革为例：利率监管收紧，债市怎么办？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_bc5c28f02e51e96f075c2dc3d6f607d87419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_bc5c28f02e51e96f075c2dc3d6f607d87419228206421351",
+      "source": "ima_kb",
+      "title": "海外| 低利率，美国货币基金怎么做？.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_8665c9674062c942fdfe92f9df146e5e7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_8665c9674062c942fdfe92f9df146e5e7419228206421351",
+      "source": "ima_kb",
+      "title": "固定收益点评：收益下行的挑战：货币基金2025Q2季报点评.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_81c64b3dd3327e3ae485c9c1296429107419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_81c64b3dd3327e3ae485c9c1296429107419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2025Q2季报点评：收益下行的挑战.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_34874fb0578d3c564d772ee1dba1bf077419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_34874fb0578d3c564d772ee1dba1bf077419228206421351",
+      "source": "ima_kb",
+      "title": "2025年二季度货币基金分析：收益率微降态势延续，规模攀升再创新高.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_abd1f842dd495378c218c2d2b4e6c71d7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_abd1f842dd495378c218c2d2b4e6c71d7419228206421351",
+      "source": "ima_kb",
+      "title": "美元货币基金在避险资产中优势显著.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_87bc0e1fc74cd830e8179ed3f6f652b47419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_87bc0e1fc74cd830e8179ed3f6f652b47419228206421351",
+      "source": "ima_kb",
+      "title": "业内首只中证A500增强策略ETF成立，近期货币基金密集限购.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7bfd9db28a549b734b29213d30afe50f7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_7bfd9db28a549b734b29213d30afe50f7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2025Q1季报点评：规模收缩，被动防守.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b7ab7e5ccc58f5d0e037e81818ef118d7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_b7ab7e5ccc58f5d0e037e81818ef118d7419228206421351",
+      "source": "ima_kb",
+      "title": "货币基金2024Q4季报点评：从货基季报看同存自律机制影响.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_76a66a4101b1050fbaaad3ca384be18f7419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_76a66a4101b1050fbaaad3ca384be18f7419228206421351",
+      "source": "ima_kb",
+      "title": "春节期间资金管理首选美元货币基金.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_4fef3c4659dc8f4f14e8ec060bae8ca27419228206421351": {
+      "id": "kb:pdf_21029587bbfd3216117dc86f4e9abb7c_4fef3c4659dc8f4f14e8ec060bae8ca27419228206421351",
+      "source": "ima_kb",
+      "title": "香港货币基金投资十问十答.pdf",
+      "kb_id": "6eLX-ExYw6cUO91F8RM3qoSQ5f9N1zE_qGbR0SUioy0=",
+      "kb_name": "最全研报知识库（持续更新）",
+      "media_type": 1,
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "note:7500359085854765": {
+      "id": "note:7500359085854765",
+      "source": "ima_note",
+      "title": "财商学习笔记·货币基金",
+      "note_id": "7500359085854765",
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "ingested",
+      "ingested": "2026-09-01",
+      "terms": [
+        "复利",
+        "应急备用金",
+        "久期",
+        "货币基金"
+      ],
+      "lessons": [
+        "l2_05",
+        "l1_08"
+      ],
+      "digest_md": "> 财商学习笔记·货币基金货币基金是现金管理工具，投向短久期存款与同业存单，适合存放应急备用金。七日年化收益率是重要参考，但收益率与风险要一起看。定投货币基金是新手起步的好习惯，复利需要长期坚持。",
+      "excerpt": "财商学习笔记·货币基金货币基金是现金管理工具，投向短久期存款与同业存单，适合存放应急备用金。七日年化收益率是重要参考，但收益率与风险要一起看。定投货币基金是新手起步的好习惯，复利需要长期坚持。",
+      "chars": 96,
+      "reviews": [
+        "2026-09-01"
+      ],
+      "manual_lessons": [
+        "l2_05"
+      ]
+    },
+    "note:7460202001482279": {
+      "id": "note:7460202001482279",
+      "source": "ima_note",
+      "title": "工银瑞信基金黑名单数据库（icbc-quant-adviso...",
+      "note_id": "7460202001482279",
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "note:7442601309405136": {
+      "id": "note:7442601309405136",
+      "source": "ima_note",
+      "title": "公募基金全平台自媒体推广方案大纲",
+      "note_id": "7442601309405136",
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "note:7442596272038874": {
+      "id": "note:7442596272038874",
+      "source": "ima_note",
+      "title": "6个投资组合持仓记录（2026-03-24）",
+      "note_id": "7442596272038874",
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    },
+    "note:7448299443353151": {
+      "id": "note:7448299443353151",
+      "source": "ima_note",
+      "title": "全球财经日报",
+      "note_id": "7448299443353151",
+      "query": "货币基金",
+      "discovered": "2026-09-01",
+      "status": "candidate"
+    }
+  },
+  "sync_state": {
+    "ima验证": {
+      "notes": {
+        "plan": {
+          "note_id": "7500359622752676",
+          "hash": "1af725b6c0af87667a2322bd0b7654d8",
+          "title": "财商私教·00 学习计划",
+          "last": "2026-09-01"
+        },
+        "calendar": {
+          "note_id": "7500359626948508",
+          "hash": "e01f68673d11bdc99319bcb528d4f2c0",
+          "title": "财商私教·00 学习日历",
+          "last": "2026-09-01"
+        },
+        "knowledge": {
+          "note_id": "7500359631142131",
+          "hash": "de6eebd7984a0862c6e1613440cd2053",
+          "title": "财商私教·06 新知识清单",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_01": {
+          "note_id": "7500359849246261",
+          "hash": "2712563058c151386654f5599a95f440",
+          "title": "l1_01 什么是财商",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_02": {
+          "note_id": "7500359849243104",
+          "hash": "7cc03018ba05d8d47344317a51852476",
+          "title": "l1_02 收入、支出与现金流——看懂钱的流动",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_03": {
+          "note_id": "7500359853417770",
+          "hash": "e45e7d3c4432d032ab21a3cf9e6e24c4",
+          "title": "l1_03 资产与负债——让你的钱为你工作",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_04": {
+          "note_id": "7500359857604681",
+          "hash": "8d19a9008775537a7103286dc8b7a270",
+          "title": "l1_04 复利的力量——时间是最好的朋友",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_05": {
+          "note_id": "7500359857614570",
+          "hash": "e5cd22b8f9f038b352d09bfd4276aa2a",
+          "title": "l1_05 金钱的时间价值——今天的一百块和明年的一百块不一样",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_06": {
+          "note_id": "7500359861829364",
+          "hash": "6af9a4f798b8e4fa1937d327d65b9000",
+          "title": "l1_06 通货膨胀——看不见的财富侵蚀者",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_07": {
+          "note_id": "7500359870188159",
+          "hash": "877e5135a823cd1fb1b41f45cdb0a7b3",
+          "title": "l1_07 记账与预算——掌控现金流的第一步",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_08": {
+          "note_id": "7500359874411592",
+          "hash": "41d4ed28565b645e04c6b59fe0770ec9",
+          "title": "l1_08 应急备用金——财务安全的防火墙",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_09": {
+          "note_id": "7500359878578908",
+          "hash": "c3151b162fe494e0c55f682e82409dcc",
+          "title": "l1_09 生命周期视角——不同人生阶段的财务任务",
+          "last": "2026-09-01"
+        },
+        "lesson:l1_10": {
+          "note_id": "7500359878582124",
+          "hash": "19e1a041f70135d0313d502d53ac4b8e",
+          "title": "l1_10 目标设定——把愿望变成可执行的财务计划",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_01": {
+          "note_id": "7500359886972684",
+          "hash": "bcbe936c1d57710b6289a80953239dc7",
+          "title": "l2_01 为什么要投资——从储蓄到投资的跨越",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_02": {
+          "note_id": "7500359891164535",
+          "hash": "0b1f74bd501e66cf8c0c7f40a2b6b639",
+          "title": "l2_02 风险与收益的基本定律——没有例外的一号法则",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_03": {
+          "note_id": "7500359895362313",
+          "hash": "567eb5fa65b09fbd4a158f520c5fd08b",
+          "title": "l2_03 存款——最熟悉的工具也有门道",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_04": {
+          "note_id": "7500359895354095",
+          "hash": "9cc9e225d0b0038127ca303a2db8d6af",
+          "title": "l2_04 国债——最稳的\"国家借条\"",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_05": {
+          "note_id": "7500359899551215",
+          "hash": "27bdfd437ffab6ec24a260ad73590c56",
+          "title": "l2_05 货币基金——零钱的集合管理所",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_06": {
+          "note_id": "7500359903770656",
+          "hash": "2c167f1a7659d4452449fb1940fbb9eb",
+          "title": "l2_06 债券与债券基金——稳定器的另一副面孔",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_07": {
+          "note_id": "7500359907940859",
+          "hash": "411b52da1e0dd0888198d74567164e2d",
+          "title": "l2_07 银行理财——净值化时代的新读法",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_08": {
+          "note_id": "7500359907940267",
+          "hash": "5ca3bb67747bca2490d6d64d3332ffb7",
+          "title": "l2_08 股票——成为公司股东的凭证",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_09": {
+          "note_id": "7500359912138918",
+          "hash": "e8275666155dc474f87580d535c07d94",
+          "title": "l2_09 公募基金——把钱交给专业机构之后",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_10": {
+          "note_id": "7500359916333335",
+          "hash": "3ab366b52756fef666046e6275bafad9",
+          "title": "l2_10 指数与指数基金——买下整个市场",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_11": {
+          "note_id": "7500359920527442",
+          "hash": "0a1043e86e36573b3c50d13dff529cab",
+          "title": "l2_11 ETF——场内交易的指数化积木",
+          "last": "2026-09-01"
+        },
+        "lesson:l2_12": {
+          "note_id": "7500359920547621",
+          "hash": "119f6131682d5a89a59fd15bcc9bbf14",
+          "title": "l2_12 保险——家庭财务的防护网",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_01": {
+          "note_id": "7500359924740827",
+          "hash": "74cd02efb685f75704ac411bcbfe93eb",
+          "title": "l3_01 开户与渠道——从哪里开始投资",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_02": {
+          "note_id": "7500359933100674",
+          "hash": "1bb48e21f5910a077767fd1ff26b114e",
+          "title": "l3_02 申购、赎回与费用——被忽视的收益杀手",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_03": {
+          "note_id": "7500359933109539",
+          "hash": "53b12e1fe949c91dc2034435b0e54ebc",
+          "title": "l3_03 定投——普通人友好的入场方式",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_04": {
+          "note_id": "7500359937299718",
+          "hash": "6200f1050593a50f47485dfcb6256b3c",
+          "title": "l3_04 读懂基金档案——净值、持仓与规模里的信号",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_05": {
+          "note_id": "7500359937294551",
+          "hash": "ead3199118203b5e8461e494deb53b0e",
+          "title": "l3_05 评价指标入门——夏普比率、最大回撤与阿尔法",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_06": {
+          "note_id": "7500359941493057",
+          "hash": "b75916f05f542256a52c22539f5b45d7",
+          "title": "l3_06 PE、PB 与股息率——给公司估值的入门尺子",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_07": {
+          "note_id": "7500359945712257",
+          "hash": "e4f9ffb88a65476e86c53d6e643e7d20",
+          "title": "l3_07 资产配置——决定长期回报的关键变量",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_08": {
+          "note_id": "7500359945688159",
+          "hash": "6c2d789150548d235aad78d19eba98ee",
+          "title": "l3_08 相关性与分散——鸡蛋别放一个篮子的科学版",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_09": {
+          "note_id": "7500359949882749",
+          "hash": "46450825f1e50babf595e83fbac60703",
+          "title": "l3_09 再平衡——用纪律实现\"高抛低吸\"",
+          "last": "2026-09-01"
+        },
+        "lesson:l3_10": {
+          "note_id": "7500359954073889",
+          "hash": "477340e793b767aeba5ddfab75c1e80b",
+          "title": "l3_10 长期主义——为什么拿得住比选得准更重要",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_01": {
+          "note_id": "7500359954081329",
+          "hash": "5535eb8055f763e9200f24d7b346aa18",
+          "title": "l4_01 家庭资产负债表与收支表——先盘点再规划",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_02": {
+          "note_id": "7500359958297782",
+          "hash": "ad8a87dadb98e4afd271a8aadaa24439",
+          "title": "l4_02 保险配置实务——从认知到保单落地",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_03": {
+          "note_id": "7500359962463068",
+          "hash": "2f722f604290fb66fa14763d0a3873f5",
+          "title": "l4_03 子女教育金——刚性时点支出的长期战役",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_04": {
+          "note_id": "7500359966658363",
+          "hash": "11e266fb870e3c4c9429df3c834330b8",
+          "title": "l4_04 养老三支柱与个人养老金——国家给的税收红包要接住",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_05": {
+          "note_id": "7500359970859208",
+          "hash": "dd2ce0b6232a403e29c4a9cbadebf599",
+          "title": "l4_05 房贷与杠杆——双刃剑的使用说明书",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_06": {
+          "note_id": "7500359975072812",
+          "hash": "f0af29b96fe76cc8eb62ff7ace84edb1",
+          "title": "l4_06 行为金融学（上）——损失厌恶与处置效应",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_07": {
+          "note_id": "7500359975073217",
+          "hash": "2cd04970fcc739b5793c6cc9fae88f02",
+          "title": "l4_07 行为金融学（下）——锚定、羊群与过度自信",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_08": {
+          "note_id": "7500359979246584",
+          "hash": "43c5150f6c7e37f022e4426bd446e4b6",
+          "title": "l4_08 可转债——攻守兼备的混合品种",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_09": {
+          "note_id": "7500359979248720",
+          "hash": "f43dd65650923e7364e785e90c1dff08",
+          "title": "l4_09 REITs——用几百元当\"包租公\"",
+          "last": "2026-09-01"
+        },
+        "lesson:l4_10": {
+          "note_id": "7500359983461835",
+          "hash": "1922beddf392cad55529ead4e5628162",
+          "title": "l4_10 全球视野——QDII 与汇率因素",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_01": {
+          "note_id": "7500359987635183",
+          "hash": "2fa2fe14ffc2ea7ffa24fd91cb39f35a",
+          "title": "l5_01 认清自己的风险承受能力——适当性制度全解",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_02": {
+          "note_id": "7500359987655631",
+          "hash": "91332a0010f49c9d156e8e7f18b85f37",
+          "title": "l5_02 非法集资的六大特征与识别框架",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_03": {
+          "note_id": "7500359991824428",
+          "hash": "b45dc600c16f589fcd4bd7e2e7ef8822",
+          "title": "l5_03 新型骗局图谱——荐股群、杀猪盘与 AI 变体",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_04": {
+          "note_id": "7500359996016954",
+          "hash": "b4a8b9c82b8e9619d63f687947cc4228",
+          "title": "l5_04 如何核验一条投资消息——SIFT 四步法",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_05": {
+          "note_id": "7500359996022330",
+          "hash": "eb14040399088eeec002d4c8dd7a1baa",
+          "title": "l5_05 场外配资与其他灰色陷阱——绝对禁区清单",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_06": {
+          "note_id": "7500360000211652",
+          "hash": "716cff0f9088d8c837f285f1a10992f0",
+          "title": "l5_06 投资者权利救济——投诉、调解、仲裁与诉讼",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_07": {
+          "note_id": "7500360000214819",
+          "hash": "997ff1e269089846f5b3fd80e00eb4db",
+          "title": "l5_07 财商传承——让家人也成为防线",
+          "last": "2026-09-01"
+        },
+        "lesson:l5_08": {
+          "note_id": "7500360004433991",
+          "hash": "bdd462eef5c7511fc6e806581cb175ef",
+          "title": "l5_08 结课——财商的终极形态是一种生活方式",
+          "last": "2026-09-01"
+        },
+        "report": {
+          "note_id": "7500362101561017",
+          "hash": "b7a65383c3526455e163086857d5221e",
+          "title": "财商私教·07 学习报告",
+          "last": "2026-09-01"
+        }
+      }
+    }
+  }
+}

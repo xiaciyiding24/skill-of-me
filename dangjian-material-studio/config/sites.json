@@ -1,0 +1,265 @@
+{
+  "_comment": "站点注册表。全部 URL、正文选择器、编码、限速值均来自 2026-10-11 的实机抓取探针，不是推测。新增站点必须先用 verify_site 跑通再登记。",
+  "_verified": "2026-10-11",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+  "sites": {
+    "cpc_people": {
+      "name": "中国共产党新闻网（人民网党建）",
+      "host": "cpc.people.com.cn",
+      "tier": "primary",
+      "encoding": "utf-8",
+      "charset_source": "meta",
+      "body_selectors": ["#rm_txt_zw", ".rm_txt_con", "#rm_text_con"],
+      "title_selectors": ["h1", ".text_title h1", "#rm_txt_bt"],
+      "channels": [
+        {"id": "index", "url": "http://cpc.people.com.cn/GB/index.html", "note": "96 个 /GB/<node>/index.html 子栏目"},
+        {"id": "thinking", "url": "http://cpc.people.com.cn/GB/67481/431391/index.html", "note": "讲话/论述"},
+        {"id": "theory", "url": "http://cpc.people.com.cn/GB/64093/64387/index.html", "note": "理论"},
+        {"id": "homepage", "url": "http://cpc.people.com.cn/", "note": "首页要闻"}
+      ],
+      "link_pattern": "/n1/\\d{4}/\\d{4}/",
+      "pace_seconds": 0.4,
+      "notes": "服务端 WAF 为 wswaf/RMW-WEB，实测未拦截；无分页（index_1.html 404，?page=2 同内容）"
+    },
+    "dangjian_people": {
+      "name": "人民网党建频道",
+      "host": "dangjian.people.com.cn",
+      "tier": "primary",
+      "encoding": "gb2312",
+      "charset_source": "meta",
+      "body_selectors": [".rm_txt_con", "#rm_txt_zw"],
+      "title_selectors": ["h1", ".text_title h1"],
+      "channels": [{"id": "base", "url": "http://dangjian.people.com.cn/GB/394443/index.html", "note": "32 条链接"}],
+      "link_pattern": "/n1/\\d{4}/\\d{4}/",
+      "pace_seconds": 0.4,
+      "notes": "GB2312，必须以 meta 为准；requests 默认会猜成 ISO-8859-1 导致乱码"
+    },
+    "dangshi_people": {
+      "name": "人民网党史频道",
+      "host": "dangshi.people.com.cn",
+      "tier": "primary",
+      "encoding": "gb2312",
+      "charset_source": "meta",
+      "body_selectors": [".rm_txt_con", "#rm_txt_zw"],
+      "title_selectors": ["h1", ".text_title h1"],
+      "channels": [{"id": "index", "url": "http://dangshi.people.com.cn/GB/index.html", "note": "156 条链接"}],
+      "link_pattern": "/n1/\\d{4}/\\d{4}/",
+      "pace_seconds": 0.4,
+      "notes": "党史故事/回忆录主力源"
+    },
+    "news_cn": {
+      "name": "新华网时政",
+      "host": "www.news.cn",
+      "tier": "primary",
+      "encoding": "utf-8",
+      "charset_source": "header",
+      "body_selectors": ["#detail", "#detailContent", ".article"],
+      "title_selectors": ["h1", "h2", "#title"],
+      "channels": [
+        {"id": "politics", "url": "https://www.news.cn/politics/", "note": "77 条 /YYYYMMDD/<32hex>/c.html"},
+        {"id": "qushi", "url": "https://www.news.cn/politics/qushi/", "note": "时政速读"}
+      ],
+      "link_pattern": "/\\d{8}/[0-9a-f]{32}/c\\.html",
+      "pace_seconds": 0.5
+    },
+    "govcn_policy": {
+      "name": "中国政府网政策文件库",
+      "host": "www.gov.cn",
+      "tier": "primary",
+      "kind": "search_api",
+      "encoding": "utf-8",
+      "charset_source": "header",
+      "search": {
+        "endpoint": "https://sousuo.www.gov.cn/search-gov/data",
+        "method": "GET",
+        "referer": "https://www.gov.cn/",
+        "params": {
+          "t": "zhengcelibrary_gw",
+          "q": "{query}",
+          "timetype": "timeqb",
+          "sort": "score",
+          "sortType": "1",
+          "searchfield": "title;content",
+          "p": "{page}",
+          "n": "{limit}"
+        },
+        "list_paths": ["searchVO.listVO", "searchVO.catMap.gongwen.listVO", "searchVO.catMap.bumenfile.listVO", "searchVO.catMap.otherfile.listVO", "searchVO.catMap.gongbao.listVO"],
+        "fields": {"url": "url", "title": "title", "date": "pubtimeStr", "origin": "puborg", "summary": "summary", "doc_no": "pcode", "category": "childtype", "doc_type": "wjlx"},
+        "total_path": "searchVO.totalCount",
+        "t_variants": {
+          "zhengcelibrary_gw": "国务院文件",
+          "zhengcelibrary_bm": "部门文件",
+          "zhengcelibrary": "全部（按 catMap 分类返回）"
+        }
+      },
+      "body_selectors": ["#UCAP-CONTENT"],
+      "title_selectors": ["h1", ".pages_title"],
+      "channels": [],
+      "search_first": true,
+      "channels_note": "栏目页不可用：/zhengce/zhengceku/ 稳定 403（带 Referer 也一样），/zhengce/zuixin/ 只剩 2023-03 的 11 条 /home/... 死链。政策文件只能走 search-gov/data 检索接口，已实测可用（total=2505）。",
+      "pace_seconds": 0.6,
+      "notes": "必须带 Referer；长文（2.6 万字）用 lxml 会被截断，用 html.parser"
+    },
+    "qstheory": {
+      "name": "求是网",
+      "host": "www.qstheory.cn",
+      "tier": "primary",
+      "kind": "search_api",
+      "encoding": "utf-8",
+      "charset_source": "meta",
+      "search": {
+        "endpoint": "https://search.qstheory.cn/api/search",
+        "method": "POST",
+        "referer": "https://www.qstheory.cn/",
+        "json": {
+          "keyword": "{query}",
+          "searchField": "title",
+          "sources": "",
+          "customSources": "",
+          "author": "",
+          "timeRange": "custom",
+          "customStartTime": "{start}",
+          "customEndTime": "{end}",
+          "sortField": "_score",
+          "pageNum": "{page}",
+          "pageSize": "{limit}"
+        },
+        "list_path": "data.list",
+        "total_path": "data.total",
+        "fields": {"url": "origin_url", "title": "title", "date": "release_date", "origin": "origin", "summary": "description", "excerpt": "content"},
+        "notes": "content 仅 184-306 字摘要，正文仍需回抓页面；searchField 可用 title|content；标题带 <em> 需清洗"
+      },
+      "body_selectors": ["#detailContent", ".text"],
+      "title_selectors": ["h1", "#docTitle"],
+      "channels": [{"id": "homepage", "url": "https://www.qstheory.cn/", "note": "要闻"}],
+      "link_pattern": "/\\d{7}/[0-9a-f]{32}/c\\.html",
+      "pace_seconds": 0.5
+    },
+    "onethreesevenone": {
+      "name": "共产党员网",
+      "host": "www.12371.cn",
+      "tier": "primary",
+      "kind": "search_api",
+      "encoding": "utf-8",
+      "charset_source": "meta",
+      "search": {
+        "endpoint": "https://search.12371.cn/search.php",
+        "method": "GET",
+        "referer": "https://search.12371.cn/",
+        "params": {"t": "merge", "client": "0", "q": "{query}", "p": "{page}", "n": "{limit}"},
+        "kind_html": true,
+        "notes": "参数必须是 q=，用 keyword= 会返回 10.7KB JS 壳；返回 HTML 需解析 ARTI*.shtml 链接"
+      },
+      "body_selectors": ["#font_area", ".con", ".word"],
+      "title_selectors": ["h1", ".col_w900 h1", "#article_title"],
+      "channels": [
+        {"id": "dnfg", "url": "https://www.12371.cn/special/dnfg/", "note": "党内法规库，实测 30 篇"},
+        {"id": "gzdt", "url": "https://news.12371.cn/dzybmbdj/zzb/gzdt/", "note": "工作动态，实测 738 篇（页面 505KB）"},
+        {"id": "dzby", "url": "https://www.12371.cn/special/dzby/", "note": "先进典型，实测 27 篇"},
+        {"id": "dyjytx", "url": "https://www.12371.cn/dyjytx/", "note": "党员教育透视镜，实测 15 篇"},
+        {"id": "dingyue", "url": "https://news.12371.cn/dzybmbdj/zzb/", "note": "订阅本部主页"},
+        {"id": "ldhd", "url": "https://news.12371.cn/dzybmbdj/zzb/ldhd/", "note": "领导活动"},
+        {"id": "zcjd", "url": "https://news.12371.cn/dzybmbdj/zzb/zcjd/", "note": "政策解读"},
+        {"id": "xxzd", "url": "https://www.12371.cn/special/xxzd/", "note": "学习平台，实测 314 篇"},
+        {"id": "dszswd", "url": "https://www.12371.cn/special/dszswd/", "note": "党史知识问答，实测 125 条（题库素材）"},
+        {"id": "zgjs", "url": "https://www.12371.cn/special/zgjs/", "note": "中国共产党人的精神谱系"},
+        {"id": "ersjszpx", "url": "https://www.12371.cn/special/ersjszpx/", "note": "中央全会精神培训课程"},
+        {"id": "dkkjl", "url": "https://www.12371.cn/special/dkkjl/", "note": "“党课开讲啦”专栏，图文+视频"},
+        {"id": "dkzb", "url": "https://www.12371.cn/special/dkkjl/dkzb/", "note": "精品党课展播，实测 311 个视频页"},
+        {"id": "kjjm", "url": "https://www.12371.cn/kjjm/", "note": "课件节目总入口（发现新子栏目用）"}
+      ],
+      "link_pattern": "/\\d{4}[/-]\\d{2}[/-]\\d{2}/(?:ARTI|VIDE)\\d+\\.shtml",
+      "link_pattern_note": "同一篇文章站方会交替发两种日期写法：/2022-09-19/ARTI...shtml 和 /2022/09/19/ARTI...shtml，实测同一栏目页两次抓取分别出现两种，只认一种会漏掉全部结果。VIDE 前缀是视频页。",
+      "pace_seconds": 3.5,
+      "block_detect": {
+        "min_bytes_valid": 20000,
+        "redirect_bad_suffixes": ["/error.html", "/notFound.html"],
+        "note": "同一 URL 会被间歇性返回 200 + 3425B 拦截页；必须按字节数+final_url 判封禁，然后 3-30s 退避重试同一 URL。复用带 cookie 的 session + 正确 Referer 可显著降封。"
+      }
+    },
+    "ccdi": {
+      "name": "中央纪委国家监委网站",
+      "host": "www.ccdi.gov.cn",
+      "tier": "secondary",
+      "encoding": "utf-8",
+      "charset_source": "header",
+      "body_selectors": [".content", ".Article_61 .content", "#zoom"],
+      "title_selectors": ["#NewsArticleTitle", "h1"],
+      "channels": [{"id": "yaowenn", "url": "https://www.ccdi.gov.cn/yaowenn/", "note": "要闻"}],
+      "link_pattern": "/\\d{6}/t\\d{8}_\\d+\\.html",
+      "pace_seconds": 1.0,
+      "notes": "搜索 /was5/web/search 是 TRS-WAS5 JS 挑战，不可用；只能栏目抓取"
+    },
+    "dswxyjy": {
+      "name": "中共中央党史和文献研究院",
+      "host": "www.dswxyjy.org.cn",
+      "tier": "secondary",
+      "encoding": "utf-8",
+      "charset_source": "header",
+      "body_selectors": [".content .text_title", ".content"],
+      "title_selectors": [".text_title", "h1"],
+      "channels": [{"id": "index", "url": "https://www.dswxyjy.org.cn/", "note": "首页"}],
+      "link_pattern": "/n1/\\d{4}/\\d{4}/",
+      "pace_seconds": 0.8,
+      "notes": "党史权威口径源；搜索无 API"
+    },
+    "gmw_theory": {
+      "name": "光明网理论",
+      "host": "theory.gmw.cn",
+      "tier": "secondary",
+      "encoding": "utf-8",
+      "charset_source": "header",
+      "body_selectors": ["#ContentPh.u-mainText", "#articleBox.con-text", ".ugardWrap"],
+      "title_selectors": ["h1", "#articleTitle"],
+      "channels": [{"id": "theory", "url": "https://theory.gmw.cn/", "note": "理论频道"}],
+      "link_pattern": "/\\d{4}-\\d{2}/\\d{2}/content_\\d+\\.htm",
+      "pace_seconds": 0.6
+    },
+    "mil81": {
+      "name": "中国军网",
+      "host": "www.81.cn",
+      "tier": "secondary",
+      "encoding": "utf-8",
+      "charset_source": "header",
+      "body_selectors": ["#article-content.container", "#article-content"],
+      "title_selectors": ["h1", "#article_title"],
+      "channels": [{"id": "jwtt", "url": "http://www.81.cn/jwtt/", "note": "要闻头条"}],
+      "link_pattern": "/\\w+/\\d{7,8}\\.html",
+      "pace_seconds": 0.6,
+      "notes": "search.81.cn DNS 不可解析"
+    },
+    "dangjian_cn": {
+      "name": "党建网（中央党校主办）",
+      "host": "www.dangjian.cn",
+      "tier": "metadata_only",
+      "kind": "js_feed",
+      "encoding": "utf-8",
+      "force_scheme": "http",
+      "tls_issue": "证书 hostname 不匹配，必须走 http:// 而不是 verify=False",
+      "feed": {
+        "guide": "http://www.dangjian.cn/js/50755/mi4_page_articles_guide.js",
+        "sub_template": "http://www.dangjian.cn/js/50755/{filename}",
+        "guide_var": "PAGE_INDEX_MAP",
+        "article_var": "MI4_PAGE_ARTICLE",
+        "fields": {"title": "title", "url": "url", "date": "pub_date", "summary": "miSummary", "column": "subNm", "origin": "miOrigin", "tags": "miTags", "cover": "miCover169"}
+      },
+      "body_selectors": ["#tex.article", ".TRS_Editor"],
+      "title_selectors": ["h1"],
+      "pace_seconds": 1.8,
+      "notes": "栏目页/详情页在 200 与 404（'您访问的页面已过期'）之间抖动，详情页按 best-effort；元数据（标题/摘要/来源/栏目/日期）齐全，可直接做课件素材卡片"
+    },
+    "xuexi_cn": {
+      "name": "学习强国",
+      "host": "www.xuexi.cn",
+      "tier": "skip",
+      "reason": "纯 SPA，页面 29853B 可见文本仅 4 字，0 链接，无公开 API；猜测的文章 URL 一律 302 到 /notFound.html",
+      "blocked": true
+    }
+  },
+  "image_hosts_allow": ["x0.imgs.net", "img.people.cn", "n.sinaimg.cn", "cdnimg.", "www.dangjian.cn", "xinhua", "gp-jp"],
+  "title_strip_names": ["中国共产党新闻网", "党建网", "新华网", "人民网", "光明网", "求是网",
+                        "中央纪委国家监委网站", "中央纪委国家监委", "中国政府网", "中国军网",
+                        "共产党员网", "国务院文件"],
+  "collect_defaults": {"limit_per_channel": 12, "max_articles": 30, "download_images": true, "dedupe": true},
+  "output_defaults": {"dir": "data/outputs", "deck_ratio": "16:9", "font_cn": "Microsoft YaHei"}
+}

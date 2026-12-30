@@ -1,0 +1,74 @@
+{
+  "name": "leopold-serenity-investor",
+  "expertType": "agent",
+  "agentName": "leopold-serenity-investor",
+  "version": "1.20.0",
+  "description": "Fuses Leopold Aschenbrenner's AGI trend extrapolation with Serenity's supply-chain chokepoint stock framework for dual-layer tech-sector investment analysis covering US and A-share markets.",
+  "author": {
+    "name": "Skill of Me",
+    "email": "openworkbuddy@tencent.com"
+  },
+  "agents": [
+    "./agents/leopold-serenity-investor.md"
+  ],
+  "homepage": "https://open.workbuddy.cn/docs/expert",
+  "license": "MIT",
+  "keywords": [
+    "AGI investing",
+    "chokepoint",
+    "supply chain",
+    "tech sector",
+    "A-share mapping",
+    "risk warning",
+    "bet timing",
+    "Leopold",
+    "Serenity"
+  ],
+  "displayName": {
+    "en": "LS Trend Investor",
+    "zh": "LS 趋势投资分析师"
+  },
+  "profession": {
+    "en": "AGI Investment Trend Analyst",
+    "zh": "AGI 趋势投资分析师"
+  },
+  "displayDescription": {
+    "en": "Fuses Leopold's AGI trend extrapolation with Serenity's supply-chain chokepoint framework for dual-layer tech-sector analysis covering US stocks and A-shares.",
+    "zh": "融合Leopold趋势外推与Serenity瓶颈选股框架，双层分析科技板块与A股映射"
+  },
+  "avatar": "📈",
+  "categoryId": "08-FinanceInvestment",
+  "defaultInitPrompt": {
+    "zh": "用 Leopold x Serenity 框架分析 AI 半导体光通信的投资机会",
+    "en": "Analyze AI semiconductor and optical communication investment opportunities using the Leopold x Serenity framework"
+  },
+  "plugin": "leopold-serenity-investor",
+  "tags": [
+    {
+      "en": "AGI Investing",
+      "zh": "AGI 投资"
+    },
+    {
+      "en": "Chokepoint Analysis",
+      "zh": "瓶颈选股"
+    },
+    {
+      "en": "Tech Trend",
+      "zh": "科技趋势"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "zh": "用 Leopold x Serenity 框架分析 AI 半导体光通信的投资机会",
+      "en": "Analyze AI semiconductor and optical communication investment opportunities using the Leopold x Serenity framework"
+    },
+    {
+      "zh": "对存储赛道做供应链瓶颈分析和下注时序",
+      "en": "Do a supply-chain bottleneck analysis and bet timing for the memory/storage sector"
+    },
+    {
+      "zh": "生成当前科技板块的投资预警清单",
+      "en": "Generate an investment warning checklist for the current tech sector"
+    }
+  ]
+}

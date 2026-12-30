@@ -1,0 +1,726 @@
+{
+  "version": 1,
+  "profile": {
+    "created": "2026-08-31",
+    "nickname": "示例学员",
+    "answers": [
+      {
+        "dim": "现金流感知",
+        "answer": "B",
+        "score": 1
+      },
+      {
+        "dim": "应急防线",
+        "answer": "B",
+        "score": 1
+      },
+      {
+        "dim": "工具认知",
+        "answer": "B",
+        "score": 1
+      },
+      {
+        "dim": "风险与防骗",
+        "answer": "A",
+        "score": 0
+      },
+      {
+        "dim": "目标规划",
+        "answer": "B",
+        "score": 1
+      }
+    ],
+    "score": 4,
+    "max_score": 10,
+    "start_level": 2,
+    "level_label": "L2 工具认知",
+    "comment": "有基本意识但工具箱是空的：L2 带你逐个认识存款到保险的每一件工具。"
+  },
+  "plan": {
+    "duration_days": 45,
+    "start_date": "2026-09-01",
+    "daily_minutes": 20,
+    "start_level": 2,
+    "lessons": [
+      "l2_01",
+      "l2_02",
+      "l2_03",
+      "l2_04",
+      "l2_05",
+      "l2_06",
+      "l2_07",
+      "l2_08",
+      "l2_09",
+      "l2_10",
+      "l2_11",
+      "l2_12",
+      "l3_01",
+      "l3_02",
+      "l3_03",
+      "l3_04",
+      "l3_05",
+      "l3_06",
+      "l3_07",
+      "l3_08",
+      "l3_09",
+      "l3_10",
+      "l4_01",
+      "l4_02",
+      "l4_03",
+      "l4_04",
+      "l4_05",
+      "l4_06",
+      "l4_07",
+      "l4_08",
+      "l4_09",
+      "l4_10",
+      "l5_01",
+      "l5_02",
+      "l5_03",
+      "l5_04",
+      "l5_05",
+      "l5_06",
+      "l5_07",
+      "l5_08"
+    ],
+    "units": [
+      {
+        "stage": "L2",
+        "stage_name": "L2-工具认知",
+        "desc": "存款国债货基债基股票基金指数 ETF 保险——认识工具箱",
+        "lessons": [
+          "l2_01",
+          "l2_02",
+          "l2_03",
+          "l2_04",
+          "l2_05",
+          "l2_06",
+          "l2_07",
+          "l2_08",
+          "l2_09",
+          "l2_10",
+          "l2_11",
+          "l2_12"
+        ],
+        "count": 12,
+        "minutes": 113
+      },
+      {
+        "stage": "L3",
+        "stage_name": "L3-投资实践",
+        "desc": "开户费用定投估值配置再平衡——动手干活",
+        "lessons": [
+          "l3_01",
+          "l3_02",
+          "l3_03",
+          "l3_04",
+          "l3_05",
+          "l3_06",
+          "l3_07",
+          "l3_08",
+          "l3_09",
+          "l3_10"
+        ],
+        "count": 10,
+        "minutes": 111
+      },
+      {
+        "stage": "L4",
+        "stage_name": "L4-家庭规划与进阶专题",
+        "desc": "资产负债表、教育养老房贷、行为金融、特色品种",
+        "lessons": [
+          "l4_01",
+          "l4_02",
+          "l4_03",
+          "l4_04",
+          "l4_05",
+          "l4_06",
+          "l4_07",
+          "l4_08",
+          "l4_09",
+          "l4_10"
+        ],
+        "count": 10,
+        "minutes": 114
+      },
+      {
+        "stage": "L5",
+        "stage_name": "L5-风险防范与权益保护",
+        "desc": "防非反诈、适当性、维权救济、财商传承",
+        "lessons": [
+          "l5_01",
+          "l5_02",
+          "l5_03",
+          "l5_04",
+          "l5_05",
+          "l5_06",
+          "l5_07",
+          "l5_08"
+        ],
+        "count": 8,
+        "minutes": 86
+      }
+    ],
+    "total_lessons": 40,
+    "total_minutes": 424,
+    "exam_per_unit": 4,
+    "created": "2026-08-31",
+    "confirmed": true
+  },
+  "calendar": {
+    "start_date": "2026-09-01",
+    "duration_days": 45,
+    "generated": "2026-08-31",
+    "days": [
+      {
+        "date": "2026-09-01",
+        "lessons": [
+          "l2_01"
+        ],
+        "exam": null,
+        "minutes": 8,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-02",
+        "lessons": [
+          "l2_02"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-03",
+        "lessons": [
+          "l2_03"
+        ],
+        "exam": null,
+        "minutes": 9,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-04",
+        "lessons": [
+          "l2_04",
+          "l2_05"
+        ],
+        "exam": null,
+        "minutes": 16,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-05",
+        "lessons": [
+          "l2_06"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-06",
+        "lessons": [
+          "l2_07"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-07",
+        "lessons": [
+          "l2_08"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-08",
+        "lessons": [
+          "l2_09"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-09",
+        "lessons": [
+          "l2_10"
+        ],
+        "exam": null,
+        "minutes": 9,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-10",
+        "lessons": [
+          "l2_11"
+        ],
+        "exam": null,
+        "minutes": 9,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-11",
+        "lessons": [
+          "l2_12"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-12",
+        "lessons": [],
+        "exam": "L2",
+        "minutes": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-13",
+        "lessons": [
+          "l3_01"
+        ],
+        "exam": null,
+        "minutes": 9,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-14",
+        "lessons": [
+          "l3_02"
+        ],
+        "exam": null,
+        "minutes": 12,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-15",
+        "lessons": [
+          "l3_03"
+        ],
+        "exam": null,
+        "minutes": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-16",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 2,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-09-17",
+        "lessons": [
+          "l3_04"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-18",
+        "lessons": [
+          "l3_05"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-19",
+        "lessons": [
+          "l3_06"
+        ],
+        "exam": null,
+        "minutes": 12,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-20",
+        "lessons": [
+          "l3_07"
+        ],
+        "exam": null,
+        "minutes": 13,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-21",
+        "lessons": [
+          "l3_08"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-22",
+        "lessons": [
+          "l3_09"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-23",
+        "lessons": [
+          "l3_10"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-24",
+        "lessons": [],
+        "exam": "L3",
+        "minutes": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-25",
+        "lessons": [
+          "l4_01"
+        ],
+        "exam": null,
+        "minutes": 12,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-26",
+        "lessons": [
+          "l4_02"
+        ],
+        "exam": null,
+        "minutes": 13,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-27",
+        "lessons": [
+          "l4_03"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-28",
+        "lessons": [
+          "l4_04"
+        ],
+        "exam": null,
+        "minutes": 12,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-29",
+        "lessons": [
+          "l4_05"
+        ],
+        "exam": null,
+        "minutes": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-30",
+        "lessons": [
+          "l4_06"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-01",
+        "lessons": [],
+        "exam": null,
+        "minutes": 0,
+        "weekday": 3,
+        "note": "机动/复习消化"
+      },
+      {
+        "date": "2026-10-02",
+        "lessons": [
+          "l4_07"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-03",
+        "lessons": [
+          "l4_08"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-04",
+        "lessons": [
+          "l4_09"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-05",
+        "lessons": [
+          "l4_10"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-06",
+        "lessons": [],
+        "exam": "L4",
+        "minutes": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-07",
+        "lessons": [
+          "l5_01"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-08",
+        "lessons": [
+          "l5_02"
+        ],
+        "exam": null,
+        "minutes": 12,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-09",
+        "lessons": [
+          "l5_03"
+        ],
+        "exam": null,
+        "minutes": 13,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-10",
+        "lessons": [
+          "l5_04"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-11",
+        "lessons": [
+          "l5_05"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-12",
+        "lessons": [
+          "l5_06"
+        ],
+        "exam": null,
+        "minutes": 11,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-13",
+        "lessons": [
+          "l5_07"
+        ],
+        "exam": null,
+        "minutes": 10,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-14",
+        "lessons": [
+          "l5_08"
+        ],
+        "exam": null,
+        "minutes": 9,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-15",
+        "lessons": [],
+        "exam": "L5",
+        "minutes": 0,
+        "weekday": 3
+      }
+    ]
+  },
+  "progress": {
+    "completed": {
+      "l2_01": {
+        "date": "2026-08-31",
+        "minutes": 8
+      }
+    },
+    "reviews_done": {},
+    "exams": [],
+    "streak": {
+      "current": 1,
+      "best": 1,
+      "last_date": "2026-08-31"
+    }
+  },
+  "mistakes": [],
+  "exam_active": null,
+  "kb_targets": [
+    {
+      "name": "示例vault",
+      "type": "obsidian",
+      "path": "outputs/demo/kb",
+      "options": {},
+      "created": "2026-08-31"
+    }
+  ],
+  "last_sync": "2026-08-31",
+  "plan_draft": {
+    "start_level": 2,
+    "lessons": [
+      "l2_01",
+      "l2_02",
+      "l2_03",
+      "l2_04",
+      "l2_05",
+      "l2_06",
+      "l2_07",
+      "l2_08",
+      "l2_09",
+      "l2_10",
+      "l2_11",
+      "l2_12",
+      "l3_01",
+      "l3_02",
+      "l3_03",
+      "l3_04",
+      "l3_05",
+      "l3_06",
+      "l3_07",
+      "l3_08",
+      "l3_09",
+      "l3_10",
+      "l4_01",
+      "l4_02",
+      "l4_03",
+      "l4_04",
+      "l4_05",
+      "l4_06",
+      "l4_07",
+      "l4_08",
+      "l4_09",
+      "l4_10",
+      "l5_01",
+      "l5_02",
+      "l5_03",
+      "l5_04",
+      "l5_05",
+      "l5_06",
+      "l5_07",
+      "l5_08"
+    ],
+    "units": [
+      {
+        "stage": "L2",
+        "stage_name": "L2-工具认知",
+        "desc": "存款国债货基债基股票基金指数 ETF 保险——认识工具箱",
+        "lessons": [
+          "l2_01",
+          "l2_02",
+          "l2_03",
+          "l2_04",
+          "l2_05",
+          "l2_06",
+          "l2_07",
+          "l2_08",
+          "l2_09",
+          "l2_10",
+          "l2_11",
+          "l2_12"
+        ],
+        "count": 12,
+        "minutes": 113
+      },
+      {
+        "stage": "L3",
+        "stage_name": "L3-投资实践",
+        "desc": "开户费用定投估值配置再平衡——动手干活",
+        "lessons": [
+          "l3_01",
+          "l3_02",
+          "l3_03",
+          "l3_04",
+          "l3_05",
+          "l3_06",
+          "l3_07",
+          "l3_08",
+          "l3_09",
+          "l3_10"
+        ],
+        "count": 10,
+        "minutes": 111
+      },
+      {
+        "stage": "L4",
+        "stage_name": "L4-家庭规划与进阶专题",
+        "desc": "资产负债表、教育养老房贷、行为金融、特色品种",
+        "lessons": [
+          "l4_01",
+          "l4_02",
+          "l4_03",
+          "l4_04",
+          "l4_05",
+          "l4_06",
+          "l4_07",
+          "l4_08",
+          "l4_09",
+          "l4_10"
+        ],
+        "count": 10,
+        "minutes": 114
+      },
+      {
+        "stage": "L5",
+        "stage_name": "L5-风险防范与权益保护",
+        "desc": "防非反诈、适当性、维权救济、财商传承",
+        "lessons": [
+          "l5_01",
+          "l5_02",
+          "l5_03",
+          "l5_04",
+          "l5_05",
+          "l5_06",
+          "l5_07",
+          "l5_08"
+        ],
+        "count": 8,
+        "minutes": 86
+      }
+    ],
+    "total_lessons": 40,
+    "total_minutes": 424,
+    "exam_per_unit": 4
+  }
+}

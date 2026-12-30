@@ -1,0 +1,17 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+	excludesFile = D:\\claude 开发\\skill of me\\cnfs-gitdata\\ignore-rules
+[user]
+	name = xiaciyiding24
+	email = xiaciyiding24@users.noreply.github.com
+[remote "origin"]
+	url = https://github.com/xiaciyiding24/cn-financial-scraper.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main

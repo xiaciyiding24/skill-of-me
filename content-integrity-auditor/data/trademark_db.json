@@ -1,0 +1,807 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "updated": "2026-07-27",
+    "note": "精选常用商标词清单。完整数据请以官方商标局为准（中国商标局 https://sbj.cnipa.gov.cn/ ；USPTO https://tmsearch.uspto.gov/ ）。"
+  },
+  "trademarks": [
+    {
+      "word": "iPhone",
+      "owner": "Apple Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW", "HK"],
+      "classes": [9, 38],
+      "risk": "high",
+      "note": "商标+产品名双重保护；未授权使用构成侵权。"
+    },
+    {
+      "word": "iPad",
+      "owner": "Apple Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW", "HK"],
+      "classes": [9],
+      "risk": "high"
+    },
+    {
+      "word": "MacBook",
+      "owner": "Apple Inc.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9],
+      "risk": "high"
+    },
+    {
+      "word": "Apple",
+      "owner": "Apple Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW", "HK"],
+      "classes": [9, 35, 38, 41, 42],
+      "risk": "high",
+      "note": "高发侵权词。"
+    },
+    {
+      "word": "Huawei",
+      "owner": "华为技术有限公司",
+      "regions": ["CN", "EU", "US", "KR", "JP", "TW"],
+      "classes": [9, 38],
+      "risk": "high"
+    },
+    {
+      "word": "华为",
+      "owner": "华为技术有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [9, 38],
+      "risk": "high"
+    },
+    {
+      "word": "鸿蒙",
+      "owner": "华为技术有限公司",
+      "regions": ["CN"],
+      "classes": [9, 42],
+      "risk": "medium",
+      "note": "华为 OS 产品名。"
+    },
+    {
+      "word": "抖音",
+      "owner": "北京微播视界科技有限公司",
+      "regions": ["CN"],
+      "classes": [9, 35, 38, 41, 42],
+      "risk": "high"
+    },
+    {
+      "word": "TikTok",
+      "owner": "ByteDance Ltd.",
+      "regions": ["US", "EU", "JP", "KR", "TW"],
+      "classes": [9, 38, 41],
+      "risk": "high"
+    },
+    {
+      "word": "微信",
+      "owner": "腾讯科技（深圳）有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [9, 35, 38, 42],
+      "risk": "high"
+    },
+    {
+      "word": "WeChat",
+      "owner": "Tencent Holdings",
+      "regions": ["EU", "US", "JP", "KR"],
+      "classes": [9, 38],
+      "risk": "high"
+    },
+    {
+      "word": "QQ",
+      "owner": "腾讯科技（深圳）有限公司",
+      "regions": ["CN", "EU"],
+      "classes": [9, 38],
+      "risk": "high"
+    },
+    {
+      "word": "淘宝",
+      "owner": "阿里巴巴集团控股有限公司",
+      "regions": ["CN"],
+      "classes": [35, 38],
+      "risk": "high"
+    },
+    {
+      "word": "天猫",
+      "owner": "阿里巴巴集团控股有限公司",
+      "regions": ["CN"],
+      "classes": [35, 38],
+      "risk": "high"
+    },
+    {
+      "word": "京东",
+      "owner": "北京京东叁佰陆拾度电子商务有限公司",
+      "regions": ["CN"],
+      "classes": [35, 38],
+      "risk": "high"
+    },
+    {
+      "word": "拼多多",
+      "owner": "上海寻梦信息技术有限公司",
+      "regions": ["CN"],
+      "classes": [35, 38],
+      "risk": "high"
+    },
+    {
+      "word": "百度",
+      "owner": "百度在线网络技术（北京）有限公司",
+      "regions": ["CN"],
+      "classes": [9, 35, 38, 42],
+      "risk": "high"
+    },
+    {
+      "word": "Bing",
+      "owner": "Microsoft Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 42],
+      "risk": "high"
+    },
+    {
+      "word": "Windows",
+      "owner": "Microsoft Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 42],
+      "risk": "high"
+    },
+    {
+      "word": "Office",
+      "owner": "Microsoft Corporation",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 42],
+      "risk": "high"
+    },
+    {
+      "word": "Tesla",
+      "owner": "Tesla, Inc.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [12, 9],
+      "risk": "high"
+    },
+    {
+      "word": "比亚迪",
+      "owner": "比亚迪股份有限公司",
+      "regions": ["CN", "EU", "JP", "KR"],
+      "classes": [12],
+      "risk": "medium"
+    },
+    {
+      "word": "Coca-Cola",
+      "owner": "The Coca-Cola Company",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [32],
+      "risk": "high"
+    },
+    {
+      "word": "可口可乐",
+      "owner": "The Coca-Cola Company",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [32],
+      "risk": "high"
+    },
+    {
+      "word": "Pepsi",
+      "owner": "PepsiCo Inc.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [32],
+      "risk": "high"
+    },
+    {
+      "word": "Nintendo",
+      "owner": "Nintendo Co., Ltd.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28],
+      "risk": "high"
+    },
+    {
+      "word": "Pokémon",
+      "owner": "The Pokémon Company",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 28, 41],
+      "risk": "high",
+      "note": "角色 IP；含图片/形象/视频/游戏多类保护。"
+    },
+    {
+      "word": "Hello Kitty",
+      "owner": "Sanrio Co., Ltd.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Disney",
+      "owner": "The Walt Disney Company",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28, 35, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Marvel",
+      "owner": "Marvel Characters, Inc.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28, 41],
+      "risk": "high"
+    },
+    {
+      "word": "NBA",
+      "owner": "NBA Properties, Inc.",
+      "regions": ["CN", "US", "EU"],
+      "classes": [25, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Nike",
+      "owner": "Nike, Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [25, 28, 9],
+      "risk": "high",
+      "note": "全球最大运动品牌；含 Swoosh Logo 图形商标和 \"Just Do It\" 文字商标保护"
+    },
+    {
+      "word": "Adidas",
+      "owner": "adidas AG",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [25, 28, 18],
+      "risk": "high",
+      "note": "三道杠图形和三条纹商标均受保护"
+    },
+    {
+      "word": "Puma",
+      "owner": "Puma SE",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [25, 28],
+      "risk": "high"
+    },
+    {
+      "word": "Lululemon",
+      "owner": "Lululemon Athletica Inc.",
+      "regions": ["CN", "US", "EU", "CA"],
+      "classes": [25, 35],
+      "risk": "high"
+    },
+    {
+      "word": "Google",
+      "owner": "Google LLC",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [9, 35, 38, 42],
+      "risk": "high",
+      "note": "含 Android/Chrome/Gmail/YouTube/Pixel 等子品牌"
+    },
+    {
+      "word": "Meta",
+      "owner": "Meta Platforms, Inc.",
+      "regions": ["US", "EU", "JP", "KR"],
+      "classes": [9, 35, 38, 41, 42],
+      "risk": "high"
+    },
+    {
+      "word": "Amazon",
+      "owner": "Amazon Technologies, Inc.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 35, 38, 39, 42],
+      "risk": "high",
+      "note": "含 AWS/Alexa/Prime 等子品牌"
+    },
+    {
+      "word": "Netflix",
+      "owner": "Netflix, Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 38, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Samsung",
+      "owner": "Samsung Electronics Co., Ltd.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [9, 11, 7],
+      "risk": "high",
+      "note": "含 Galaxy 子品牌"
+    },
+    {
+      "word": "Sony",
+      "owner": "Sony Group Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 28, 41],
+      "risk": "high",
+      "note": "含 PlayStation/Walkman/Bravia 等子品牌"
+    },
+    {
+      "word": "BMW",
+      "owner": "Bayerische Motoren Werke AG",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [12, 36],
+      "risk": "high",
+      "note": "含蓝天白云 Logo 和双肾格栅图形商标"
+    },
+    {
+      "word": "Mercedes-Benz",
+      "owner": "Mercedes-Benz Group AG",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [12, 36],
+      "risk": "high"
+    },
+    {
+      "word": "奔驰",
+      "owner": "Mercedes-Benz Group AG",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [12],
+      "risk": "high"
+    },
+    {
+      "word": "TOYOTA",
+      "owner": "Toyota Motor Corporation",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [12],
+      "risk": "high"
+    },
+    {
+      "word": "Honda",
+      "owner": "Honda Motor Co., Ltd.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [12],
+      "risk": "high"
+    },
+    {
+      "word": "Ferrari",
+      "owner": "Ferrari S.p.A.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [12, 25, 28],
+      "risk": "high"
+    },
+    {
+      "word": "LV",
+      "owner": "Louis Vuitton Malletier",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [18, 25, 14],
+      "risk": "high",
+      "note": "含 Monogram 图案著作权和商标双重保护"
+    },
+    {
+      "word": "Gucci",
+      "owner": "Guccio Gucci S.p.A.",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [18, 25, 9, 14],
+      "risk": "high"
+    },
+    {
+      "word": "Hermès",
+      "owner": "Hermès International",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [18, 25, 14],
+      "risk": "high"
+    },
+    {
+      "word": "Chanel",
+      "owner": "Chanel SARL",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [18, 25, 3, 14],
+      "risk": "high",
+      "note": "含双 C Logo 和 No.5 香水商标"
+    },
+    {
+      "word": "Rolex",
+      "owner": "Rolex SA",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [14],
+      "risk": "high"
+    },
+    {
+      "word": "Cartier",
+      "owner": "Cartier International AG",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [14, 18],
+      "risk": "high"
+    },
+    {
+      "word": "Starbucks",
+      "owner": "Starbucks Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [30, 43, 21],
+      "risk": "high",
+      "note": "含绿色美人鱼 Logo 商标"
+    },
+    {
+      "word": "McDonald's",
+      "owner": "McDonald's Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [29, 30, 43],
+      "risk": "high",
+      "note": "含金色拱门图形商标和 Big Mac/McDonald's 文字商标"
+    },
+    {
+      "word": "KFC",
+      "owner": "Kentucky Fried Chicken International Holdings LLC",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [29, 43],
+      "risk": "high"
+    },
+    {
+      "word": "海底捞",
+      "owner": "四川海底捞餐饮股份有限公司",
+      "regions": ["CN", "US", "EU", "TW", "HK"],
+      "classes": [43, 30],
+      "risk": "high"
+    },
+    {
+      "word": "NIKE",
+      "owner": "Nike, Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [25, 28],
+      "risk": "high"
+    },
+    {
+      "word": "李宁",
+      "owner": "李宁（中国）体育用品有限公司",
+      "regions": ["CN", "HK"],
+      "classes": [25, 28, 18],
+      "risk": "medium",
+      "note": "中国本土运动品牌"
+    },
+    {
+      "word": "安踏",
+      "owner": "安踏（中国）有限公司",
+      "regions": ["CN", "HK"],
+      "classes": [25, 28],
+      "risk": "medium"
+    },
+    {
+      "word": "格力",
+      "owner": "珠海格力电器股份有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [11, 7],
+      "risk": "high"
+    },
+    {
+      "word": "美的",
+      "owner": "美的集团股份有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [11, 7],
+      "risk": "high"
+    },
+    {
+      "word": "海尔",
+      "owner": "海尔集团公司",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [11, 7],
+      "risk": "high"
+    },
+    {
+      "word": "贵州茅台",
+      "owner": "中国贵州茅台酒厂（集团）有限责任公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [33],
+      "risk": "high",
+      "note": "中国驰名商标；含飞天图案商标"
+    },
+    {
+      "word": "五粮液",
+      "owner": "宜宾五粮液集团有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [33],
+      "risk": "high"
+    },
+    {
+      "word": "小红书",
+      "owner": "行吟信息科技（上海）有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [9, 35, 38, 41],
+      "risk": "high",
+      "note": "社交电商平台"
+    },
+    {
+      "word": "B站",
+      "owner": "上海宽娱数码科技有限公司",
+      "regions": ["CN"],
+      "classes": [9, 38, 41],
+      "risk": "medium"
+    },
+    {
+      "word": "Bilibili",
+      "owner": "Bilibili Inc.",
+      "regions": ["CN", "HK", "TW", "US"],
+      "classes": [9, 38, 41],
+      "risk": "high"
+    },
+    {
+      "word": "知乎",
+      "owner": "北京智者天下科技有限公司",
+      "regions": ["CN"],
+      "classes": [9, 38, 41],
+      "risk": "medium"
+    },
+    {
+      "word": "大疆",
+      "owner": "深圳市大疆创新科技有限公司",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [12, 9],
+      "risk": "high"
+    },
+    {
+      "word": "DJI",
+      "owner": "SZ DJI Technology Co., Ltd.",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [12, 9],
+      "risk": "high"
+    },
+    {
+      "word": "字节跳动",
+      "owner": "北京字节跳动科技有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [9, 35, 38, 41, 42],
+      "risk": "high",
+      "note": "抖音/TikTok/今日头条/飞书 母公司"
+    },
+    {
+      "word": "腾讯",
+      "owner": "腾讯科技（深圳）有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [9, 35, 38, 41, 42],
+      "risk": "high",
+      "note": "微信/QQ/王者荣耀 母公司"
+    },
+    {
+      "word": "阿里巴巴",
+      "owner": "阿里巴巴集团控股有限公司",
+      "regions": ["CN", "HK", "TW", "US"],
+      "classes": [9, 35, 38, 42],
+      "risk": "high",
+      "note": "淘宝/天猫/支付宝/闲鱼/钉钉 母公司"
+    },
+    {
+      "word": "Intel",
+      "owner": "Intel Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [9, 42],
+      "risk": "high",
+      "note": "含 Intel Inside 标语和音效商标"
+    },
+    {
+      "word": "AMD",
+      "owner": "Advanced Micro Devices, Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 42],
+      "risk": "high"
+    },
+    {
+      "word": "NVIDIA",
+      "owner": "NVIDIA Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [9, 42],
+      "risk": "high",
+      "note": "含 GeForce/CUDA/Tegra 等子品牌"
+    },
+    {
+      "word": "PlayStation",
+      "owner": "Sony Interactive Entertainment Inc.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [9, 28, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Xbox",
+      "owner": "Microsoft Corporation",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 28, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Nintendo Switch",
+      "owner": "Nintendo Co., Ltd.",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28],
+      "risk": "high"
+    },
+    {
+      "word": "Steam",
+      "owner": "Valve Corporation",
+      "regions": ["US", "EU", "CN"],
+      "classes": [9, 41, 42],
+      "risk": "high"
+    },
+    {
+      "word": "Minecraft",
+      "owner": "Microsoft Corporation / Mojang AB",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 28, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Fortnite",
+      "owner": "Epic Games, Inc.",
+      "regions": ["US", "EU", "JP", "KR"],
+      "classes": [9, 41],
+      "risk": "high"
+    },
+    {
+      "word": "原神",
+      "owner": "上海米哈游网络科技股份有限公司",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 41],
+      "risk": "high"
+    },
+    {
+      "word": "王者荣耀",
+      "owner": "腾讯科技（深圳）有限公司",
+      "regions": ["CN"],
+      "classes": [9, 41],
+      "risk": "high"
+    },
+    {
+      "word": "Lego",
+      "owner": "LEGO Juris A/S",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [28, 9, 41],
+      "risk": "high",
+      "note": "含积木凸粒图形和 Minifigure 立体商标"
+    },
+    {
+      "word": "IKEA",
+      "owner": "Inter IKEA Systems B.V.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [20, 35, 43],
+      "risk": "high"
+    },
+    {
+      "word": "Zara",
+      "owner": "Industria de Diseño Textil, S.A. (Inditex)",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [25, 18, 35],
+      "risk": "high"
+    },
+    {
+      "word": "Uniqlo",
+      "owner": "Fast Retailing Co., Ltd.",
+      "regions": ["CN", "US", "EU", "JP", "KR", "TW"],
+      "classes": [25],
+      "risk": "high"
+    },
+    {
+      "word": "优衣库",
+      "owner": "迅销（中国）商贸有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [25],
+      "risk": "high"
+    },
+    {
+      "word": "VISA",
+      "owner": "Visa International Service Association",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 35, 36],
+      "risk": "high"
+    },
+    {
+      "word": "Mastercard",
+      "owner": "Mastercard International Incorporated",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 36],
+      "risk": "high"
+    },
+    {
+      "word": "支付宝",
+      "owner": "支付宝（中国）网络技术有限公司",
+      "regions": ["CN", "HK", "TW"],
+      "classes": [9, 36, 42],
+      "risk": "high"
+    },
+    {
+      "word": "小米",
+      "owner": "小米科技有限责任公司",
+      "regions": ["CN", "HK", "TW", "EU", "IN"],
+      "classes": [9, 7, 11, 35],
+      "risk": "high",
+      "note": "含 MI Logo 和红米(Redmi)子品牌"
+    },
+    {
+      "word": "OPPO",
+      "owner": "OPPO广东移动通信有限公司",
+      "regions": ["CN", "EU", "IN", "SEA"],
+      "classes": [9],
+      "risk": "high"
+    },
+    {
+      "word": "vivo",
+      "owner": "维沃移动通信有限公司",
+      "regions": ["CN", "IN", "SEA"],
+      "classes": [9],
+      "risk": "high"
+    },
+    {
+      "word": "Spotify",
+      "owner": "Spotify AB",
+      "regions": ["US", "EU", "JP", "KR"],
+      "classes": [9, 38, 41],
+      "risk": "high"
+    },
+    {
+      "word": "OpenAI",
+      "owner": "OpenAI, Inc.",
+      "regions": ["US", "EU", "JP"],
+      "classes": [9, 42],
+      "risk": "high",
+      "note": "含 ChatGPT/DALL-E/GPT-4 等产品商标"
+    },
+    {
+      "word": "ChatGPT",
+      "owner": "OpenAI, Inc.",
+      "regions": ["US", "EU", "JP", "CN"],
+      "classes": [9, 42],
+      "risk": "high"
+    },
+    {
+      "word": "GitHub",
+      "owner": "GitHub, Inc. (Microsoft)",
+      "regions": ["US", "EU", "CN"],
+      "classes": [9, 42],
+      "risk": "high"
+    },
+    {
+      "word": "GitLab",
+      "owner": "GitLab B.V.",
+      "regions": ["US", "EU"],
+      "classes": [9, 42],
+      "risk": "high"
+    },
+    {
+      "word": "Star Wars",
+      "owner": "Lucasfilm Ltd. (Disney)",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28, 41, 25],
+      "risk": "high",
+      "note": "含所有角色名称/光剑/Jedi 等商标保护"
+    },
+    {
+      "word": "Marvel",
+      "owner": "Marvel Characters, Inc. (Disney)",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28, 41, 16],
+      "risk": "high",
+      "note": "含 Iron Man/Spider-Man/Avengers 等角色商标"
+    },
+    {
+      "word": "Pixar",
+      "owner": "Pixar (Disney)",
+      "regions": ["CN", "US", "EU", "JP"],
+      "classes": [9, 28, 41],
+      "risk": "high"
+    },
+    {
+      "word": "日本动漫角色",
+      "owner": "各日本版权方（集英社/讲谈社/小学馆/东映等）",
+      "regions": ["JP", "CN", "US", "EU"],
+      "classes": [9, 16, 25, 28, 41],
+      "risk": "high",
+      "note": "提示：海贼王/火影/龙珠/鬼灭之刃/进击的巨人 等均为高度保护的 IP，需个别确认权利人",
+      "trigger_keywords": ["海贼王", "火影忍者", "龙珠", "哆啦A梦", "名侦探柯南", "蜡笔小新", "樱桃小丸子", "灌篮高手", "EVA", "进击的巨人", "鬼灭之刃", "咒术回战", "间谍过家家"]
+    },
+    {
+      "word": "联合国",
+      "owner": "United Nations",
+      "regions": ["GLOBAL"],
+      "classes": [41, 36],
+      "risk": "high",
+      "note": "UN 标志/名称/徽章受国际公约保护，未经授权不得使用"
+    },
+    {
+      "word": "FIFA",
+      "owner": "Fédération Internationale de Football Association",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 25, 28, 35, 41],
+      "risk": "high",
+      "note": "含世界杯 World Cup 等相关商标"
+    },
+    {
+      "word": "奥林匹克",
+      "owner": "International Olympic Committee (IOC)",
+      "regions": ["CN", "US", "EU", "JP", "KR"],
+      "classes": [9, 14, 16, 25, 28, 35, 38, 41],
+      "risk": "high",
+      "note": "五环标志/奥运/Olympic 等均受特殊法律保护（《奥林匹克标志保护条例》）"
+    }
+  ],
+  "search_endpoints": {
+    "CN": "https://sbj.cnipa.gov.cn/",
+    "US": "https://tmsearch.uspto.gov/",
+    "EU": "https://euipo.europa.eu/eSearch/",
+    "JP": "https://www.j-platpat.inpit.go.jp/",
+    "KR": "https://www.kipris.or.kr/",
+    "TW": "https://www.tipo.gov.tw/",
+    "HK": "https://www.ipd.gov.hk/"
+  }
+}

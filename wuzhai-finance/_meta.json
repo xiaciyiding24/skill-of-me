@@ -1,0 +1,63 @@
+{
+  "name": "wuzhai-finance",
+  "version": "2.9.0",
+  "description": "巫师财经风格金融分析 - 资本博弈视角的降维解读。核心方法：投行尽调 × 幼儿园化表达 × 故事化叙事 × 资本永不眠 × 旧神叙事。基于公开视频/播客/公众号内容蒸馏，非本人授权。覆盖B站444.3万粉(4,442,885，2026-11-08 API实测)、西瓜视频~5M粉、微信公众号等多平台公开内容。v2.9.0 新增参数化分析档位（速览/标准/深研）、证据台账与边界守卫。现已支持 WorkBuddy 专家工具格式。",
+  "author": "community",
+  "license": "MIT",
+  "tags": [
+    "投资分析",
+    "资本博弈",
+    "商业分析",
+    "产业研究",
+    "金融科普",
+    "叙事框架",
+    "投行尽调",
+    "财经内容",
+    "旧神叙事",
+    "多平台策略"
+  ],
+  "icon": "chart",
+  "slug": "wuzhai-finance",
+  "category": "finance",
+  "ownerId": "community",
+  "createdAt": "2026-06-12",
+  "updatedAt": "2026-12-11",
+  "features": [
+    "资本博弈五阶段分析模型（蛰伏->起势->巅峰->裂痕->重构）",
+    "旧神叙事框架（创世神/旧神/新神/神战/神陨 三幕结构）",
+    "投行式尽调框架（6步信息采集：基本面/行业格局/资本运作/关键人物/舆论场/历史类比）",
+    "降维解读引擎（金融术语幼儿园化翻译）",
+    "收入/估值/行业规模测算方法论（多源交叉推算+误差说明）",
+    "话术风格复现（基于公开视频/公众号蒸馏的句式库+旧神叙事话术）",
+    "叙事结构生成（起承转合+关键节点+升华收尾）",
+    "多场景适配（商战/明星资本/产业简史/公司深研/宏观解读/年度盘点/消费赛道）",
+    "多平台内容策略（B站/西瓜/公众号/抖音/视频号适配指引）",
+    "巫师TUBE B2B商业模式参考（金融机构新媒体服务）",
+    "WorkBuddy 专家工具格式支持（.codebuddy-plugin + agents；头像已按上传合规移除）",
+    "参数化分析档位（v2.9.0 新增：速览/标准/深研，显式参数表与档位选择规则）",
+    "证据台账 Evidence Ledger（v2.9.0 新增：核心事实×信源等级×独立信源数×口径日期×交叉验证结论）",
+    "边界守卫 Scope Guard（v2.9.0 新增：五类越界请求识别 + 边界说明 + 降级回应模板）"
+  ],
+  "modules": {
+    "main": "SKILL.md",
+    "agent": "agents/wuzhai-finance.md",
+    "references": [
+      "references/works-index.md",
+      "references/speech-templates.md",
+      "references/analysis-framework.md",
+      "references/platform-strategy.md",
+      "references/capital-glossary.md",
+      "references/creator-bio.md"
+    ],
+    "tests": [
+      "tests/test_frontmatter.py",
+      "tests/test_content_consistency.py",
+      "tests/test_structure.py",
+      "tests/test_references.py"
+    ]
+  },
+  "research_cutoff": {
+    "persona_publications": "2026-11-08",
+    "note": "基于公开视频/播客/公众号内容蒸馏，非本人授权。覆盖B站(mid=472747194,444.3万粉(4,442,885，2026-11-08 API实测)/129投稿(09-29口径)/2.1亿+播放(09-29口径))、西瓜视频(~5M粉)、微信公众号等多平台。投稿/播放/获赞为2026-09-29口径（11-08复核时上游API限频未获取新值）。历史内容不代表创作者当前立场。"
+  }
+}

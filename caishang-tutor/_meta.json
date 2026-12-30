@@ -1,0 +1,19 @@
+{
+  "_name": "caishang-tutor",
+  "version": "3.1.0",
+  "date": "2026-10-31",
+  "author": "meng24",
+  "description": "投资者教育专员学练系统 v3.0.0：纯投资者保护与投资者教育，五阶50课原创投教课程体系 + 5题测评定级 + 逐日学习日历（艾宾浩斯复习）+ 十类知识库同步（Obsidian/Markdown/Notion/ima/语雀/思源/flomo/SQLite/JSON/CSV）+ ima知识库双向学习 + 资料平台快学引导 + Word离线资料 + 单元考试错题本结业证书 + 8:30每日闹钟智能推送（新用户友好引导/课程播报/复习提醒/逾期共情）+ 流畅播报话术模板 + 投保强化专题（适当性披露阅读R1-R5/C1-C5/防骗自查6特征4查2问/维权保护全链路/信息披露阅读指南/官方信息源导航）+ auto_trigger触发词（WorkBuddy专家市场路由）。v3.0.0 重大定位调整：从'财商教练'升级为'投资者教育专员'；删除指数基金选基方法论/资产配置建议/行情预测/买卖时点判断等内容；强化投资者权益、风险认识、信息披露阅读、维权渠道、纠纷调解等纯投教/投保内容；不荐任何具体标的、不输出投资策略、不预测市场。",
+  "entry": "SKILL.md",
+  "course_source": "原创《投教系统知识库》五阶50课（2026-08-27建库，2026-09-26重命名为投教方向）",
+  "changelog": {
+    "3.1.0": "WorkBuddy 技能包规范合规升级：SKILL.md frontmatter 补齐必填字段 author，新增 examples_zh/examples_en 各3例（市场详情页【试试这样用】展示）；description 重构为'用途+触发词+能力+合规边界'结构；references 引用统一为 @references/ 规范；正文骨架对齐规范示例；版本统一 3.1.0（修复 v3.0.1 版本漂移）；开发者章节移至 README；新增 test_v310 规范回归与 build_skill_package.py 打包脚本（zip 内含 SKILL.md+references+scripts+templates+README，教学工作流与五阶50课投教体系不变）。",
+    "3.0.0": "重大定位调整：从'财商教练'升级为'投资者教育专员'。plugin.json 重写（投教/投保导向，emoji 头像 🛡️，displayName 改为 InvestorEdu·Xiaoman，tags 从'财商教育/基金投资/投资者保护'改为'投资者教育/投资者保护/权益认知'，quickPrompts 重写为'了解权利/识别骗局/投诉维权'，keywords 增加投教/维权/披露等）。agents/caishang-tutor.md 重写（明确 v3.0.0 不再提供产品选择/资产配置/行情预测，新增 6 项强约束合规边界）。SKILL.md 重写（v3.0.0 定位变化对比表、官方信息源导航章节、auto_trigger 关键词替换为投教/权益/维权/披露/防骗/调解）。references 调整：删除 index-fund-guide.md（产品选择方法论）；新增 disclosure-reading.md（信息披露阅读指南）；risk-level-suitability.md 从'风险等级匹配'改为'适当性披露阅读'。README.md 重写。删除 avatars/ 目录（平台禁止二进制上传）。build_expert_package.py 同步。",
+    "2.2.0": "8:30闹钟系统+播报优化+新用户引导+投教强化内容保持：① daily_brief.py 新增三种兜底场景（新用户欢迎引导/有测评无计划/有日历无今日课程）；② templates/coach-scripts.md 新增5场景8:30闹钟话术模板（新用户/有课/复习日/考试日/逾期）+ 考试通过/结业/连续打卡/防骗/周报/进度查询等全套话术；③ SKILL.md 新增 auto_trigger.keywords/patterns（workbuddy专家市场路由）+ 流程六8:30闹钟智能判断规范 + 输出规范第7条播报规范；④ agents/caishang-tutor.md 新增 CronPlaybook 章节（闹钟建立/触发后执行/失败排查/周报推送）；⑤ _meta.json/plugin.json/README.md 版本同步到2.2.0；⑥ test_v210.py 版本断言更新；⑦ 投教强化内容（四篇references）保持完整，新用户欢迎引导包含防坑提醒",
+    "2.1.0": "投教强化专题：新增 references 四篇——公募基金 R1-R5 产品风险等级与 C1-C5 投资者风险承受能力及适当性匹配矩阵（含超风险购买程序、销售适当性四环节）、指数基金分类/运作原理/筛选指标/定投应用、非法集资六大特征与常见骗局图谱及一页式防骗自查清单、投资者保护全链路（法规框架/信息披露/12386 等维权渠道阶梯/纠纷调解/侵权情形/投诉材料清单）；SKILL.md 新增强化知识引用章节，支撑 WorkBuddy 专家包内容强化",
+    "2.0.0": "ima双向学习轮：新增 ima_client（官方OpenAPI零依赖客户端，幂等写入/分块/限频节流）与 kb_learn（从ima知识库/笔记发现→摄取→术语课程匹配→新知识清单→复习标记）；kbsync 新增 ima/语雀/思源/flomo 四适配器 + knowledge 内容项 + 联网目标失败隔离；daily_brief 接入 ima 拓展资料；report/supervise 新知识统计与同步提醒",
+    "1.1.0": "测试优化升级：修复 7 处潜伏缺陷（MOC完成标记死代码/错题本重复条目/连续天数中断不虚报/证书均分口径/测评画像覆盖保护/复习打卡守卫/简报反诈条款）；健壮性（状态原子写入/state损坏容错/11 脚本字节码防护）；新增回归测试与交付守卫，全量 87 例",
+    "1.0.0": "首发：六步闭环学练系统"
+  },
+  "test_command": "python runtests.py"
+}

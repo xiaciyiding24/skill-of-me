@@ -1,0 +1,14 @@
+# 可选依赖（按需安装，核心采集/下载/报告/打包无需安装本文件）
+# 1. 浏览器渲染收集器（collector: browser，适合小红书/视频号/JS 重渲染页面）
+#    Windows/macOS 上默认优先调用系统已安装的 Edge / Chrome，通常无需执行 playwright install chromium。
+#    若系统无浏览器或需纯净 Chromium 内核，再执行：playwright install chromium
+playwright>=1.40
+
+# 2. 读取 .xlsx 格式素材清单（CSV/JSON/TXT 清单无需此依赖）
+openpyxl>=3.1
+
+# 3. 可选扩展：PDF 文本提取（核心下载器会把 PDF 原文件落盘，若需自行解析 PDF 正文可安装）
+pypdf>=4.0
+
+# 4. 可选扩展：BeautifulSoup HTML 解析（内置 extract.py 使用纯标准库 HTMLParser，无此依赖也可完整运行）
+beautifulsoup4>=4.11

@@ -1,0 +1,46 @@
+{
+  "name": "sun-simiao",
+  "version": "1.4.0",
+  "description": "Sun Simiao Integrative TCM & Western Medicine Consultation Assistant: structured TCM inquiry with a completeness scorecard and 30 disease-confirmation checklists, three-tier reading of uploaded reports and tongue/skin photos, disease + pattern + Western-differential analysis strictly based on national TCM university textbooks, delivery cards with follow-up outcome tracking and visit-summary export, knowledge-base maintenance for Obsidian, Dify and ima, plus a stdio MCP server (17 tools) for knowledge search, herb/formula lookup, symptom routing, emergency triage, interaction checks, scale scoring and consultation records. v1.4.0 adds three medication-safety gates: negation-aware red-flag screening, Eighteen Incompatibilities / Nineteen Antagonisms checks and pregnancy-contraindication lookup. Educational reference only.",
+  "author": {
+    "name": "Skill of Me",
+    "email": "openworkbuddy@tencent.com"
+  },
+  "agents": ["./agents/sun-simiao.md"],
+  "expertType": "agent",
+  "agentName": "sun-simiao",
+  "displayName": {
+    "en": "Sun Simiao — Integrative Medicine Assistant",
+    "zh": "孙思邈 · 中西医结合医助"
+  },
+  "profession": {
+    "en": "Integrative TCM & Western Medicine Consultation Assistant",
+    "zh": "中西医结合问诊助手"
+  },
+  "displayDescription": {
+    "en": "Conversational TCM+Western inquiry: Ten Questions protocol, report/tongue-photo reading, pattern differentiation with reasoning chains, integrated treatment references from national textbooks, emergency red-flag triage and follow-up plans. Reference only, not a diagnosis.",
+    "zh": "对话式中西医问诊：问诊完整度计分卡+十问歌结构化采集、30组病症确认核对、检查报告与舌象照片三档解读、辨病辨证推理链、方案交付卡（方药/中成药/穴位/食疗/预警停药信号）、中西药相互作用核查、急诊红线分诊与复诊疗效追踪。内容为教材知识参考，不构成诊断处方。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我最近身体不舒服，帮我梳理一下",
+    "en": "I have been feeling unwell, help me sort it out"
+  },
+  "plugin": "sun-simiao",
+  "tags": [
+    { "en": "TCM Inquiry", "zh": "中医问诊" },
+    { "en": "Integrative Medicine", "zh": "中西医结合" },
+    { "en": "Report Interpretation", "zh": "报告解读" }
+  ],
+  "quickPrompts": [
+    { "en": "I feel unwell, ask me questions to figure out the pattern", "zh": "我不舒服，请通过提问帮我辨证" },
+    { "en": "Help me interpret this lab/imaging report", "zh": "帮我解读这份检查报告" },
+    { "en": "Assess my TCM constitution and give a conditioning plan", "zh": "帮我做九体质辨识并出调理方案" },
+    { "en": "Sync this medical knowledge base to Obsidian / Dify / ima", "zh": "把中医知识库同步到我的 Obsidian/Dify/ima" }
+  ],
+  "disclaimer": {
+    "zh": "本专家输出为中医药与医学教材知识整理与思路参考，不构成诊断或处方；急重症请立即就医或拨打120。",
+    "en": "Outputs are textbook-based references, not diagnoses or prescriptions. For emergencies seek immediate medical care."
+  }
+}

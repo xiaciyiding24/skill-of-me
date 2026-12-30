@@ -1,0 +1,39 @@
+{
+  "_comment": "本地知识库接入配置。这里只放路径和开关，不放任何密钥——Dify 的 API Key 一律从环境变量读。",
+  "_env": {
+    "DIFY_BASE_URL": "Dify 控制台 → API 访问 里的 API 根地址，如 https://api.dify.ai/v1",
+    "DIFY_API_KEY": "数据集 API 密钥（dataset- 开头）。不设则 Dify 后端静默降级为不可用",
+    "DIFY_DATASET_IDS": "可选，逗号分隔。不设则自动列出全部可读知识库",
+    "OBSIDIAN_VAULT": "可选，Obsidian 仓库根目录。也可在下面的 obsidian.vaults 里写死路径",
+    "IMA_EXPORT_DIR": "可选，用户从 ima 客户端导出的本地目录。设了才能检索 ima 资料，会覆盖下面的 ima.read_dir"
+  },
+  "obsidian": {
+    "enabled": true,
+    "vaults": [],
+    "include_folders": [],
+    "exclude_folders": [".obsidian", ".trash", "templates", "attachments", "node_modules", ".git"],
+    "max_file_kb": 2048,
+    "max_files": 5000,
+    "note": "vaults 为空时回落到环境变量 OBSIDIAN_VAULT。路径可写绝对路径，也可写相对本文件所在目录的路径"
+  },
+  "dify": {
+    "enabled": true,
+    "top_k": 4,
+    "search_method": "semantic_search",
+    "score_threshold": 0.0,
+    "timeout_seconds": 20,
+    "note": "只读检索。本 skill 不向 Dify 写入任何内容，避免污染用户已有知识库"
+  },
+  "ima": {
+    "enabled": true,
+    "import_dir": "data/ima_import",
+    "read_dir": "",
+    "note": "ima.copilot 没有开放文档上传 API，只能在客户端手动导入。所以这里只做两件事：读取用户从 ima 导出的本地目录（read_dir，可被环境变量 IMA_EXPORT_DIR 覆盖），以及生成一个可以直接拖进 ima 客户端的导入包。不要试图调用任何'上传接口'。"
+  },
+  "local_folders": {
+    "enabled": true,
+    "folders": [],
+    "extensions": [".md", ".markdown", ".txt", ".docx", ".pdf"],
+    "note": "任意本地目录（网盘同步目录、桌面资料夹）。docx/pdf 需要额外依赖，缺失时跳过并如实报告，不静默丢文件"
+  }
+}

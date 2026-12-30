@@ -1,0 +1,51 @@
+# --- 独立托管的技能：各自已有 GitHub 仓库，不纳入合集 ---
+# 规则不要加尾部斜杠，否则 git add 会把嵌套仓库登记为 gitlink 绕过忽略
+/announcement-skill
+/app-home-monitor
+/digital-human-handbook
+/fund-xray
+/geo-content-publisher
+/gold-advisor
+/heshen-chief-secretary
+/mid-leader-assistant
+/pr-geo-monitor
+/report-analyst
+/skill-ssq-predictor
+/stock-researcher
+/stock-valuation-screener
+/tencent-meeting-CRM
+/tencent-meeting-followup
+/viral-content-radar
+/wechat-analyzer
+/workbuddy-handbook
+# stock-researcher 的上传暂存副本，内容已含于独立仓库
+/stock-researcher-upload
+
+# --- 依赖与缓存 ---
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# --- 压缩包与临时目录 ---
+*.zip
+*.tar.gz
+*.7z
+_tmp/
+
+# --- 密钥：保留 .example 模板 ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- 系统文件 ---
+.DS_Store
+Thumbs.db
+desktop.ini

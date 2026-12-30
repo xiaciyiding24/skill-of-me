@@ -1,0 +1,347 @@
+{
+  "schemaVersion": "mimosa-finding-ledger-batch/v1",
+  "batchId": "stop-20261129T140756887Z-13348-ce9214417bce",
+  "runId": "20261129T140756887Z-13348-ce9214417bce",
+  "runStatus": "inconclusive",
+  "coverage": {
+    "status": "partial",
+    "reasons": [
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affectsCompletion": false
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "spawnSync D:\\node22\\node.exe ETIMEDOUT",
+        "affectsCompletion": true
+      }
+    ]
+  },
+  "source": {
+    "component": "zcode-hook",
+    "operationId": "Stop"
+  },
+  "revision": null,
+  "diffHash": "6306b8460316f807c49ff4be18fe0ed2bef6a5e915a136ad8bef19da552b2ab4",
+  "rulesVersion": "unavailable",
+  "sessionHash": "35c7076620adac425593d57825d503acdcc1d276c95ace559a7bf848e65ca046",
+  "reportRef": ".mimosa/reports/task-review-sess_5b37ebda-4ef0-4b3f-97f8-60c4938fa86e-20261129T140756887Z-13348-ce9214417bce.json",
+  "events": [
+    {
+      "eventId": "hook-b4195ece38bde4b2ab30e60458172fbb",
+      "findingId": "mimosa-0cda7cf83fc31ed321d62a59",
+      "type": "finding_observed",
+      "at": "2026-11-29T13:30:17.659Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 111,
+      "endLine": 111,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8"
+      },
+      "sequence": 0
+    },
+    {
+      "eventId": "hook-d8553f67ea2d9975f643682ba98a71fc",
+      "findingId": "mimosa-ec06f40fa4583e1dff119aa9",
+      "type": "finding_observed",
+      "at": "2026-11-29T13:30:17.659Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 128,
+      "endLine": 128,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402"
+      },
+      "sequence": 1
+    },
+    {
+      "eventId": "hook-dd8871a63d8b1b4437170e4976cbd317",
+      "findingId": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "type": "finding_observed",
+      "at": "2026-11-29T13:30:28.834Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 10,
+      "endLine": 10,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d"
+      },
+      "sequence": 2
+    },
+    {
+      "eventId": "hook-5d8b1bfd01bebfb7dce13cec7cdfd851",
+      "findingId": "mimosa-0cda7cf83fc31ed321d62a59",
+      "type": "finding_observed",
+      "at": "2026-11-29T13:30:45.592Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 4,
+      "endLine": 4,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8"
+      },
+      "sequence": 3
+    },
+    {
+      "eventId": "hook-059ab8bdc8d955b7b54f092094933df9",
+      "findingId": "mimosa-ec06f40fa4583e1dff119aa9",
+      "type": "finding_observed",
+      "at": "2026-11-29T13:35:29.559Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 1,
+      "endLine": 1,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402"
+      },
+      "sequence": 4
+    },
+    {
+      "eventId": "hook-41a2842ff8c3cd8d9b831bd7fd1573d8",
+      "findingId": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "type": "finding_observed",
+      "at": "2026-11-29T13:51:39.950Z",
+      "identity": {
+        "projectRelativeFile": "tests/test_drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 38,
+      "endLine": 38,
+      "reasonCode": "advisory",
+      "reportedToAgent": true,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402"
+      },
+      "sequence": 5
+    },
+    {
+      "eventId": "hook-2f253fddcc05f838af770da8ed468db3",
+      "findingId": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "type": "finding_observed",
+      "at": "2026-11-29T14:07:56.887Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 568,
+      "endLine": 568,
+      "reasonCode": "observe",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d"
+      },
+      "sequence": 6
+    },
+    {
+      "eventId": "hook-4a4e470f3a4a9c2c3c2734f62b5149c8",
+      "findingId": "mimosa-0cda7cf83fc31ed321d62a59",
+      "type": "finding_observed",
+      "at": "2026-11-29T14:07:56.887Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 609,
+      "endLine": 609,
+      "reasonCode": "observe",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8"
+      },
+      "sequence": 7
+    },
+    {
+      "eventId": "hook-b50153db513dc37125009d7e677377ba",
+      "findingId": "mimosa-ec06f40fa4583e1dff119aa9",
+      "type": "finding_observed",
+      "at": "2026-11-29T14:07:56.887Z",
+      "identity": {
+        "projectRelativeFile": "core/drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 626,
+      "endLine": 626,
+      "reasonCode": "observe",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402"
+      },
+      "sequence": 8
+    },
+    {
+      "eventId": "hook-a958cfef8b4e4c9b0aaec6434157dd61",
+      "findingId": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "type": "finding_observed",
+      "at": "2026-11-29T14:07:56.887Z",
+      "identity": {
+        "projectRelativeFile": "tests/test_drills.py",
+        "ruleId": "security",
+        "codeEvidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "confidence": "stable"
+      },
+      "scope": "direct",
+      "line": 38,
+      "endLine": 38,
+      "reasonCode": "observe",
+      "reportedToAgent": false,
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "evidenceHash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402"
+      },
+      "sequence": 9
+    }
+  ],
+  "observedFindingIds": [
+    "mimosa-0c44a54ca21c5d19ae1ffd4b",
+    "mimosa-0cda7cf83fc31ed321d62a59",
+    "mimosa-ec06f40fa4583e1dff119aa9",
+    "mimosa-145cc1026e6c38e67a023551",
+    "mimosa-930bcaa5b2d3ce147e54ed99",
+    "mimosa-d13f6e7207cf78c0c24d857e"
+  ],
+  "verifiedFiles": [
+    {
+      "file": "core/drills.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "core/quiz.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "core/grading.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "core/review.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "cli.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "core/dashboard.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "core/calendar.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "core/kbexport.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "mcp_server.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "tests/test_drills.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "tests/test_v13_features.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    },
+    {
+      "file": "scripts/smoke.py",
+      "direct": "complete",
+      "projectContext": "partial"
+    }
+  ],
+  "recordedAt": "2026-11-29T14:07:57.448Z"
+}

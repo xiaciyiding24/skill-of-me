@@ -1,0 +1,24 @@
+{
+  "_name": "licai-guardian",
+  "version": "2.6.0",
+  "date": "2026-12-23",
+  "author": "meng24",
+  "display_name": "小白理财防坑顾问",
+  "display_name_en": "Licai Guardian",
+  "description": "小白理财防坑顾问：在购买理财产品之前做独立查验，防止被银行/券商客户经理话术误导。支持全部金融产品品类（11 类）；核心能力：语音/对话防忽悠（27 条话术红旗，红线 15 / 误导 12）、买前产品体检（基金 5 类红旗 + 7 类黄旗 / 银行理财登记编码核验）、基金经理背调、六题风险画像（R1-R5）、真实收益测算（保险 IRR / A/C 份额费率临界 / 持仓体检）、SQLite 查验档案与 11 类知识库互联、20 个离线工具的 MCP 服务。v2.6 将语言一致性设为最高优先级输出约束。",
+  "description_en": "Licai Guardian — independent pre-purchase checks for financial products sold in China. Covers all 11 product categories with: voice/text anti-fraud analysis (27 sales-talk red flags: 15 red / 12 misleading), pre-purchase product checks (funds: 5 red flags + 7 yellow flags; bank wealth-management registration-code format check), fund manager background research, a six-question risk profile (R1-R5), real-return calculators (insurance IRR, A/C share-class fee break-even, portfolio check), a SQLite archive with re-check comparison, 11 knowledge-base targets, and a stdio MCP server with 20 offline tools. v2.6 makes language consistency the top-priority output rule.",
+  "entry": "SKILL.md",
+  "data_sources": [
+    "fund.eastmoney.com (pingzhongdata / F10 / rankhandler / manager)",
+    "chinawealth.com.cn (人工核验指引)",
+    "amac.org.cn / iachina.cn / sac.net.cn / cninfo.com.cn (人工核验入口)"
+  ],
+  "knowledge_targets": [
+    "本地: markdown / obsidian / sqlite / json / csv",
+    "联网: ima(腾讯) / dify / notion / yuque / siyuan / flomo"
+  ],
+  "interfaces": [
+    "CLI: scripts/*.py（每个模块可 --help 独立运行）",
+    "MCP: scripts/mcp_server.py（stdio 行分隔 JSON-RPC，工具数由 --list-tools 反查）"
+  ]
+}

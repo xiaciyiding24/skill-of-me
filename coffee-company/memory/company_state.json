@@ -1,0 +1,32 @@
+{
+  "company": {
+    "name": "示例家庭农场",
+    "founded": "2026-01",
+    "region": "山东",
+    "land_area_mu": 8.0,
+    "lat": 36.65,
+    "lon": 117.12
+  },
+  "products": [
+    "水稻",
+    "番茄",
+    "蛋鸡"
+  ],
+  "quarterly_goal": {
+    "quarter": "2026-Q4",
+    "revenue_target_cny": 50000,
+    "revenue_target_usd": 6900,
+    "okr": "种养结合循环农业跑通"
+  },
+  "budget": {
+    "monthly_cny": 15000,
+    "monthly_usd": 2070,
+    "spent_this_month_cny": 0,
+    "pending_purchase": []
+  },
+  "fixed_assets": [],
+  "headcount_authorized": 2,
+  "lease": {},
+  "version": 3,
+  "last_updated": "2026-10-21T00:00:00"
+}

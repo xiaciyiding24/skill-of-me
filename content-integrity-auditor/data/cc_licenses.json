@@ -1,0 +1,106 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "updated": "2026-07-27",
+    "note": "Creative Commons 与开源协议速查。含文字/图像/视频/软件常用协议。"
+  },
+  "cc_licenses": [
+    {
+      "code": "CC0",
+      "name": "CC0 1.0 Universal (Public Domain Dedication)",
+      "scope": ["text", "image", "video", "music", "database"],
+      "permissions": ["商用", "修改", "分发", "无署名"],
+      "restrictions": [],
+      "notice": "权利人放弃一切著作权；最宽松；可自由使用。",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "code": "CC-BY",
+      "name": "CC BY 4.0",
+      "scope": ["text", "image", "video", "music", "database"],
+      "permissions": ["商用", "修改", "分发"],
+      "restrictions": ["必须署名"],
+      "notice": "使用必须注明原作者与许可类型。",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "CC-BY-SA",
+      "name": "CC BY-SA 4.0",
+      "scope": ["text", "image", "video", "music", "database"],
+      "permissions": ["商用", "修改", "分发"],
+      "restrictions": ["必须署名", "相同方式共享"],
+      "notice": "衍生作品必须使用相同协议。",
+      "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "code": "CC-BY-NC",
+      "name": "CC BY-NC 4.0",
+      "scope": ["text", "image", "video", "music"],
+      "permissions": ["修改", "分发"],
+      "restrictions": ["必须署名", "禁止商业使用"],
+      "notice": "不得用于任何商业目的；电商/广告/付费内容均受限。",
+      "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+    },
+    {
+      "code": "CC-BY-ND",
+      "name": "CC BY-ND 4.0",
+      "scope": ["text", "image", "video"],
+      "permissions": ["分发"],
+      "restrictions": ["必须署名", "禁止修改"],
+      "notice": "不得修改；可二次分发原版。",
+      "url": "https://creativecommons.org/licenses/by-nd/4.0/"
+    },
+    {
+      "code": "CC-BY-NC-SA",
+      "name": "CC BY-NC-SA 4.0",
+      "scope": ["text", "image", "video", "music"],
+      "permissions": ["修改", "分发"],
+      "restrictions": ["必须署名", "禁止商业使用", "相同方式共享"],
+      "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    {
+      "code": "CC-BY-NC-ND",
+      "name": "CC BY-NC-ND 4.0",
+      "scope": ["text", "image", "video"],
+      "permissions": ["分发"],
+      "restrictions": ["必须署名", "禁止商业使用", "禁止修改"],
+      "notice": "最严格的 CC 协议。",
+      "url": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    }
+  ],
+  "oss_licenses": [
+    {
+      "code": "MIT",
+      "permissions": ["商用", "修改", "分发"],
+      "restrictions": ["保留版权声明"],
+      "url": "https://opensource.org/licenses/MIT"
+    },
+    {
+      "code": "Apache-2.0",
+      "permissions": ["商用", "修改", "分发"],
+      "restrictions": ["保留版权声明", "声明修改"],
+      "url": "https://www.apache.org/licenses/LICENSE-2.0"
+    },
+    {
+      "code": "GPL-3.0",
+      "permissions": ["商用", "修改", "分发"],
+      "restrictions": ["保留版权声明", "相同方式共享（强传染）"],
+      "url": "https://www.gnu.org/licenses/gpl-3.0"
+    },
+    {
+      "code": "BSD-3-Clause",
+      "permissions": ["商用", "修改", "分发"],
+      "restrictions": ["保留版权声明"],
+      "url": "https://opensource.org/licenses/BSD-3-Clause"
+    },
+    {
+      "code": "OFL-1.1",
+      "name": "SIL Open Font License",
+      "scope": ["font"],
+      "permissions": ["商用", "修改", "分发", "嵌入"],
+      "restrictions": ["字体本身不可单独销售"],
+      "url": "https://openfontlicense.org/open-font-license-official-text/",
+      "notice": "字体专用开源协议；商用免费最常见。"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "updated": "2026-07-27",
+    "note": "主流图像/设计素材库授权信息。含商业图库、免费图库、AI 图库。"
+  },
+  "sources": [
+    {
+      "name": "视觉中国",
+      "vendor": "视觉(中国)文化发展股份有限公司",
+      "vendor_en": "Visual China Group",
+      "region": "CN",
+      "type": "commercial_stock",
+      "license_type": "per_image",
+      "free_use": false,
+      "api_available": true,
+      "purchase_url": "https://www.vcg.com/",
+      "reverse_search": "https://www.vcg.com/ai-search",
+      "notes": "国内最大商业图库；非授权使用风险高，曾发起多起维权诉讼。"
+    },
+    {
+      "name": "站酷海洛",
+      "vendor": "站酷网 + 视觉中国合资",
+      "vendor_en": "ZCOOL HiLo",
+      "region": "CN",
+      "type": "commercial_stock",
+      "license_type": "per_image",
+      "free_use": false,
+      "api_available": true,
+      "purchase_url": "https://www.hellorf.com/",
+      "notes": "含编辑类图片，需单独购买编辑类授权；编辑类不可用于商业。"
+    },
+    {
+      "name": "包图网",
+      "vendor": "包图网络科技",
+      "vendor_en": "BaoTu",
+      "region": "CN",
+      "type": "commercial_stock",
+      "license_type": "subscription_or_per_image",
+      "free_use": false,
+      "purchase_url": "https://ibaotu.com/",
+      "notes": "主打模板/海报素材。"
+    },
+    {
+      "name": "千图网",
+      "vendor": "上海品图网络",
+      "vendor_en": "QianTu",
+      "region": "CN",
+      "type": "commercial_stock",
+      "license_type": "subscription",
+      "free_use": false,
+      "purchase_url": "https://www.58pic.com/",
+      "notes": "模板/海报素材库。"
+    },
+    {
+      "name": "摄图网",
+      "vendor": "摄图网络",
+      "vendor_en": "SheTu",
+      "region": "CN",
+      "type": "commercial_stock",
+      "license_type": "subscription",
+      "free_use": false,
+      "purchase_url": "https://www.699pic.com/",
+      "notes": "摄影图/视频素材。"
+    },
+    {
+      "name": "Unsplash",
+      "vendor": "Unsplash Inc.",
+      "vendor_en": "Unsplash",
+      "region": "GLOBAL",
+      "type": "free_stock",
+      "license_type": "Unsplash_License",
+      "free_use": true,
+      "commercial_use": true,
+      "purchase_url": "https://unsplash.com/",
+      "license_url": "https://unsplash.com/license",
+      "notes": "Unsplash License：免费商用、可修改、无需署名（但鼓励）。不可单独转售。"
+    },
+    {
+      "name": "Pexels",
+      "vendor": "Pexels GmbH",
+      "vendor_en": "Pexels",
+      "region": "GLOBAL",
+      "type": "free_stock",
+      "license_type": "Pexels_License",
+      "free_use": true,
+      "commercial_use": true,
+      "purchase_url": "https://www.pexels.com/",
+      "license_url": "https://www.pexels.com/license/",
+      "notes": "免费商用；不可单独转售；不得暗示模特/品牌背书。"
+    },
+    {
+      "name": "Pixabay",
+      "vendor": "Vibrant Media",
+      "vendor_en": "Pixabay",
+      "region": "GLOBAL",
+      "type": "free_stock",
+      "license_type": "Pixabay_Content_License",
+      "free_use": true,
+      "commercial_use": true,
+      "purchase_url": "https://pixabay.com/",
+      "license_url": "https://pixabay.com/service/license/",
+      "notes": "免费商用；含视频/音频/插画；不可单独转售。"
+    },
+    {
+      "name": "Wikimedia Commons",
+      "vendor": "Wikimedia Foundation",
+      "vendor_en": "Wikimedia",
+      "region": "GLOBAL",
+      "type": "free_community",
+      "license_type": "varies_per_image",
+      "free_use": true,
+      "commercial_use": "depends_on_license",
+      "purchase_url": "https://commons.wikimedia.org/",
+      "license_url": "https://commons.wikimedia.org/wiki/Commons:Licensing",
+      "notes": "每张图片独立标注协议；常见 CC-BY/CC-BY-SA/GFDL/Public Domain；商用前必查具体协议。"
+    },
+    {
+      "name": "Flickr (CC 部分)",
+      "vendor": "SmugMug",
+      "vendor_en": "Flickr",
+      "region": "GLOBAL",
+      "type": "free_community",
+      "license_type": "varies_per_image",
+      "free_use": true,
+      "commercial_use": "depends_on_license",
+      "purchase_url": "https://www.flickr.com/",
+      "notes": "默认 All Rights Reserved；筛选 CC 协议后可商用。"
+    },
+    {
+      "name": "Midjourney",
+      "vendor": "Midjourney Inc.",
+      "vendor_en": "Midjourney",
+      "region": "GLOBAL",
+      "type": "ai_generator",
+      "license_type": "subscription",
+      "free_use": false,
+      "commercial_use": "with_subscription",
+      "purchase_url": "https://www.midjourney.com/",
+      "notes": "AI 生成；订阅用户商用；平台输出含隐形水印，需配合 AI 标识。"
+    },
+    {
+      "name": "Stable Diffusion",
+      "vendor": "Stability AI",
+      "vendor_en": "Stability AI",
+      "region": "GLOBAL",
+      "type": "ai_generator",
+      "license_type": "varies_per_model",
+      "free_use": "depends_on_model",
+      "commercial_use": "depends_on_model",
+      "purchase_url": "https://stability.ai/",
+      "notes": "SD 1.5/2.x CreativeML Open RAIL-M；SD3 商业协议；衍生模型协议各异。"
+    },
+    {
+      "name": "OpenAI DALL-E",
+      "vendor": "OpenAI",
+      "vendor_en": "OpenAI",
+      "region": "GLOBAL",
+      "type": "ai_generator",
+      "license_type": "api_terms",
+      "free_use": false,
+      "commercial_use": "true_with_api",
+      "purchase_url": "https://openai.com/dall-e-3",
+      "notes": "API 用户商用；ChatGPT Plus 用户商用受限；C2PA 元数据标识 AI。"
+    },
+    {
+      "name": "Adobe Firefly",
+      "vendor": "Adobe",
+      "vendor_en": "Adobe",
+      "region": "GLOBAL",
+      "type": "ai_generator",
+      "license_type": "subscription",
+      "free_use": "limited",
+      "commercial_use": "with_subscription",
+      "purchase_url": "https://www.adobe.com/products/firefly.html",
+      "notes": "训练数据来源 Adobe Stock，商用相对清晰；含 Content Credentials。"
+    },
+    {
+      "name": "国产文心一格/通义万相/可灵",
+      "vendor": "百度/阿里/快手",
+      "vendor_en": "ERNIE/Tongyi/Kling",
+      "region": "CN",
+      "type": "ai_generator",
+      "license_type": "varies",
+      "free_use": "true_limited",
+      "commercial_use": "depends_on_terms",
+      "purchase_url": "https://yige.baidu.com/",
+      "notes": "国产 AI 生图；商用条款随版本变化，需查具体协议。"
+    },
+    {
+      "name": "Iconfont",
+      "vendor": "阿里妈妈",
+      "vendor_en": "Iconfont",
+      "region": "CN",
+      "type": "icon_library",
+      "license_type": "varies_per_icon",
+      "free_use": true,
+      "commercial_use": "depends_on_license",
+      "purchase_url": "https://www.iconfont.cn/",
+      "notes": "图标库，每图标单独标注协议，商用前必查。"
+    }
+  ],
+  "red_flag_phrases": [
+    "All Rights Reserved", "未经授权", "禁止商用", "未经许可"
+  ],
+  "safe_phrases": [
+    "CC0", "Public Domain", "Unsplash License", "Pexels License",
+    "免费商用", "可商用", "OFL"
+  ]
+}

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chief-of-staff"
+version = "1.4.0"
+description = "幕僚长·首席秘书与超级智囊：案头晨报/接旨分诊/四段复命、公文/PPT/党建/分析/文学史哲/翻译/情绪价值/信息搜集/团队管理/正式邮件/财务报税审计/招投标/发票报销/会议预定与纪要/工作分析与交办/置业投资玩乐顾问/知识库/定时日志/文档解读；纯标准库 + MCP Server(189 工具)"
+requires-python = ">=3.9"
+# 零依赖：只用 Python 3.9+ 标准库；第三方仅在函数内 try import 并降级。
+dependencies = []
+license = { text = "MIT" }
+authors = [{ name = "Skill of Me", email = "openworkbuddy@tencent.com" }]
+keywords = [
+  "secretary", "official-writing", "ppt", "party-building", "analysis-report",
+  "literature", "history", "philosophy", "translation", "emotional-support",
+  "team-management", "email", "finance", "tax", "audit", "tender", "invoice",
+  "meeting", "minutes", "work-analysis", "delegation", "real-estate",
+  "investment", "lifestyle", "knowledge-base", "scheduler", "journal", "mcp",
+]
+
+[project.scripts]
+chief_of_staff = "chief_of_staff.__main__:main"
+
+[tool.setuptools]
+package-dir = { "chief_of_staff" = "." }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["chief_of_staff*", "chief_of_staff.scripts*"]
+
+[tool.setuptools.package-data]
+"chief_of_staff" = [
+  "SKILL.md", "README.md", "CHANGELOG.md", "agents/*.md",
+  "references/*.md", ".codebuddy-plugin/*.json", ".env.example", "_meta.json",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+addopts = "-q"

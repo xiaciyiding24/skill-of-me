@@ -1,0 +1,324 @@
+{
+  "ownerId": "community",
+  "version": "17.2.1",
+  "researchCapabilityVersion": "17.2.1",
+  "totalMcpTools": 29,
+  "v14Changelog": [
+    "新增 research_batch 批量研究：多标的并行、对比表、数据质量门槛",
+    "新增 diff_reports / diff_research_reports：两份简报差异与实质性变化判定",
+    "修复证据观测时间与数据截止缺失时被当前时间顶替",
+    "修复弃权预测仍展示 50%/45% 占位概率",
+    "修复缓存清理只清内存、不删除磁盘缓存文件",
+    "MCP 工具 24→26；CLI 新增 batch / diff 子命令与 analyze --min-quality"
+  ],
+  "v12Changelog": [
+    "新增 ResearchHub 统一研究编排与证据链（research_contracts/data/analysis/hub）",
+    "新增 CSV/TSV/JSON/JSONL/XLSX/PDF/TXT/MD 与受限 URL 摄入",
+    "新增新闻去重/来源可信度/事件抽取/冲突合成与公告接入",
+    "新增股票/基金/期货多资产因子、基差、期限结构、持仓与折溢价分析",
+    "新增经验分布概率预测、Brier 样本外校准、情景与弃权机制",
+    "新增 research_hub_cli.py 与 MCP research_brief/analyze_local_dataset（工具 20→22）",
+    "新增 50 个 v12 离线测试，全量 895 测试通过"
+  ],
+  "v12Summary": "Research Intelligence Hub: unified data ingestion, news events, multi-asset analysis, probabilistic forecasts with OOS calibration, evidence chain, CLI and MCP research tools.",
+  "createdAt": "2026-05-24",
+  "updatedAt": "2026-12-30",
+  "display_name": "全球智能投研",
+  "display_name_en": "Global Stock Researcher",
+  "description": "全球智能投研工具 v17.2.1：覆盖 A 股、港股、美股、基金、ETF、期货、黄金、债券等 12 个全球市场，提供全资产量化分析、历史案例概率预测、组合级研究与可导出报告。多源数据自动降级（腾讯/东方财富/新浪/雪球/同花顺/期货所 + akshare/yfinance 可选），每条结果标注来源与时效，数据不可用时明说不可用；预测给经验分布、分位数、方向概率与区间并按历史命中样本校准；支持批量研究、简报差异与组合级研究（加权聚合/集中度/风险标记）；支持行情/观点/预测分享发布与本地权限管理；报告可导出 Word/PPT/PDF；MCP Server 29 工具、知识库 12 适配器；纯 Python 标准库核心零依赖。预测评分≠盈利保证，不构成投资建议。",
+  "description_zh": "全球智能投研工具 v17.2.1：覆盖 A 股、港股、美股、基金、ETF、期货、黄金、债券等 12 个全球市场，提供全资产量化分析、历史案例概率预测、组合级研究与可导出报告。多源数据自动降级（腾讯/东方财富/新浪/雪球/同花顺/期货所 + akshare/yfinance 可选），每条结果标注来源与时效，数据不可用时明说不可用；预测给经验分布、分位数、方向概率与区间并按历史命中样本校准；支持批量研究、简报差异与组合级研究（加权聚合/集中度/风险标记）；支持行情/观点/预测分享发布与本地权限管理；报告可导出 Word/PPT/PDF；MCP Server 29 工具、知识库 12 适配器；纯 Python 标准库核心零依赖。预测评分≠盈利保证，不构成投资建议。",
+  "description_en": "Global Stock Researcher v17.2.1: quantitative analysis and probabilistic case-based forecasting for A-shares, Hong Kong and US stocks, funds, ETFs, indices, futures, gold and bonds across 12 global markets, plus portfolio-level research (weight-aware aggregation, HHI concentration, risk flags). Multi-source data with automatic failover (Tencent/Eastmoney/Sina/Xueqiu/Tonghuashun/futures exchanges, optional akshare/yfinance); every result carries source and freshness, and unavailable feeds say unavailable. Forecasts provide empirical distributions, quantiles, direction probability and intervals, calibrated out-of-sample; supports batch research, report diffing and portfolio research. managed sharing of market data, views and forecasts with local role/visibility controls. Reports export to Word/PPT/PDF; 29 MCP tools and 12 knowledge-base adapters; pure-stdlib core with zero dependencies. Scores are not profit guarantees and nothing here is investment advice.",
+  "maintenance": {
+    "lastUpdate": "2026-12-30",
+    "changelog": [
+      {
+        "date": "2026-12-30",
+        "version": "17.2.1",
+        "summary": "性能与瘦身补丁（能力与 API 不变）：①网络失败快速降级——新增 data_errors.is_retryable_error 统一判定，DNS 解析失败/拒连/TLS 错误/4xx/响应超限不再重试退避，只对超时、5xx/408/425/429、连接重置与响应不完整保留指数退避；接线 data_market._retry_request、data_errors.handle_request、EastMoneyClient._get_json、research_data._http_get、DataSourceManager._fetch_with_retry 与 pkg/crawl_utils.safe_request（自带同口径判定以保持独立可用）。实测离线时 build_topdown(hk) 累计退避 127.9s→11.6s、predict_multi_horizon(prices=[]) 4.8s→0s，全量测试 40.1s→32.3s（-19%）；②删除三个零引用死模块：report_stock_report_generator.py(36KB，仅一个 legacy 用例引用，腾讯字段映射覆盖已由 test_market_data_cn_fields 承担)、quantitative_engine.py(13KB，零入边且顶层硬 import numpy，与零依赖承诺冲突)、evolution_backtest_engine.py(6.4KB，零代码引用)，同步更新 README/build_expert_package/agents 描述与 _meta 清单，回测示例改指 quantitative_backtest；③清理出包源码里 123 个未使用 import（56 个文件，带跨文件再导出保护）；④新增 tests/test_v1721_fail_fast.py（35 例：分类表 + 各降级点不退避 + 瞬时错误仍退避）；⑤_meta.json 压缩 v16 及以前的冗长 changelog（-13.9KB），测试计数改为实测值；⑥修好出包闸门盲区——clean.py 的根目录预检刻意忽略 .git/.cache 等目录，导致它只报 .gitignore/LICENSE 三个问题，而平台上传根目录时会连 .git 一起扫描并按 .git/COMMIT_EDITMSG（无扩展名）直接拒收；新增 _platform_blocked_dirs()，--dry-run 与 --verify-source 现在会点名这些目录、文件数与示例，并明确指向 --zip + --upload-text 产物；⑦堵住 --out-dir 致命陷阱——prepare_text_upload / restore_text_bundle 原先无条件 rmtree(<out-dir>/<name>)，当 --out-dir 指到源码树的父目录时该路径正好是源码树本身，会连 .git 一起删掉整个项目；新增 _reset_output_dir() 护栏，与源码树重合或内含 .git/ 时拒绝执行，正常旧产物照删。技能包约 2.74MB→2.65MB（上限 3MB，余量约 392KB→480KB），出包文件数 106→103。"
+      },
+      {
+        "date": "2026-12-30",
+        "version": "17.2.0",
+        "summary": "统一股票/基金/期货分析预测与分享管理：①新增 asset_profiles 资产画像，预测结果补齐资产类型、数据起点、交易日时间范围、90%区间口径、置信度解释、假设与免责声明；②基金分析增加最低样本门禁、费率/经理任期/持仓集中度/规模因子，场外基金净值滞后与盘中估值降置信；期货对达到或超过主力合约剩余期限的预测主动弃权；③新增 research_sharing 分享库，统一行情/观点/预测/证据结构，支持草稿、发布、更新、撤回、删除、private/unlisted/public、owner/editor/viewer、版本历史、乐观锁、原子持久化与审计；④CLI 新增 share 子命令，MCP 新增 publish_research_share/manage_research_share（27→29）；⑤ResearchReport schema 升级 17.2，版本链与文档契约同步。分享权限为本地声明式身份，不提供真实账号认证。"
+      },
+      {
+        "date": "2026-12-29",
+        "version": "17.1.0",
+        "summary": "v17.1 综合分析诚实化与预测能力强化：①案例引擎修复死条件化——自身历史案例按点时体制标注(_detect_regime)，验证与部署同一检测器，实盘加 embargo，n_eff 按重叠窗折扣，强制展宽前后覆盖率分别报告(interval_coverage_raw)；②prediction_v1100 样本<60 弃权(不再输出50%占位)，区间以预期收益μ为中心；③research_analysis 去缺失顶替(ROE/毛利率/期货到期日只按实到分量评分)，weighted_score 增覆盖惩罚(单因子置信封顶0.45)，情景概率改来自分布方向概率；④research_hub 综合质量取贡献短板(非最高档)，新增跨周期方向分歧标记并降置信；⑤fusion 价格历史<30 弃权(abstain/quality 字段，不输出占位 prob_up=50)，去 debt_ratio/ret 默认顶替；⑥预测闭环修复——tracker 命中按事件阈值(与案例 probability_up 同口径)+source_model 过滤，runner._to_fusion_format 显式模型→维度映射(修 no-op)，新增 CLI evolve 子命令暴露 run_self_evolution(修复 EvolutionRunner 漏导入 PredictionTracker)；⑦ML 去泄漏——scaler 仅 fit 训练折、时序CV加 purge、历史窗不注入当前资金流、最新预测含最新 bar；⑧形态匹配候选窗排除与 query 重叠+非极大抑制去重。新增回归测试，全量通过。"
+      },
+      {
+        "date": "2026-12-26",
+        "version": "17.0.0",
+        "summary": "瘦身重构：把 v16 平铺的 <族>_<名>.py 原子模块按职责合并回单文件（agents/value_investing/index_analysis/sector_analysis/sentiment/advisor/analysis/fusion/core 共 9 族，55 个旧模块并入 9 个文件），函数与类逐节点等价，仅去掉重复 import 与同名同体助手；tracker/evolution/policy 三族保留原文件。新增旧名代理（meta_path finder），v16 及以前的扁平模块名仍可导入且 mock.patch 打桩依旧生效；顶层 __getattr__ 改为表驱动懒加载，导出面不变。删除无调用方的死代码 import_engine.py 与 recommendation.py。修正 MCP 工具数断言 26→27、版本链统一 17.0.0。源目录文件数由 200 降至 150（低于平台上限 200）。能力与 API 保持不变。 2026-12-26 补丁：情景模拟种子改用 crc32（跨进程确定，修复随机 hash 导致的用例抖动）；LiveDataProvider 行情回退链新增 _better_quote——回退失败不再抹掉已有过期观测，基金/期货/历史/YFinance 取数全程受 use_network 约束；SKILL.md 精简并补充代码速查/退出码/案例库构造示例、agents/stock-researcher.md 统一 P05–P95(90%) 口径，plugin displayDescription.zh 修正为 40-50 字；新增 tests/test_v1700_doc_contracts.py 文档契约测试。实测优化补丁：①诚实降级——ForecastDistribution.to_dict() 弃权隐藏概率/分位数，PriceSeries/FuturesCurve/data_cutoff/history.as_of 不再回落 now()，空序列与非正价格区分报错，报告摘要与 Markdown 在 insufficient 时不显示中性/+0.0 且警告去重；②港美股链路——research_data 与 stock_predict 接入腾讯 qt.gtimg.cn/fqkline（美股自动补 .OQ/.N 后缀）与新浪美股日 K 兜底，拒绝断档序列，修正港股 PE/换手(N/A) 与 stock_predict 缺失 K 线防伪评分及 --simple 标签/免责声明；③批/组合与 CLI——batch/portfolio 的 insufficient 标的排除在评分均值与 HHI 之外并触发退出码 3/4，补全 research_portfolio Path 导入与持仓解析（hk:00700、拒绝部分权重、中文风险提示），DatasetLoader.to_price_series 合并部分 mapping，cases 支持 --mapping，file 支持 --min-quality 与 insufficient 退出码 5，analyze rc=5 输出 status 为 insufficient/quality_gate_failed，--format both 无 --out 输出单 JSON 信封；④无关新闻过滤——data_news 过滤模糊数字误匹配；新增 tests/test_v1701_regression_fixes.py（24 项回归测试）。"
+      },
+      {
+        "date": "2026-12-23",
+        "version": "16.0.0",
+        "summary": "案例预测与协同升级：多因子历史案例匹配、稳健缩放、时间衰减、purge/embargo 样本外验证、Brier/MAE/覆盖率与分折稳定性；行情观测时间与来源置信度贯穿质量门禁。"
+      },
+      {
+        "date": "2026-11-06",
+        "version": "15.0.0",
+        "summary": "研究闭环：批量研究 research_batch、报告差异 diff_reports、estimated/derived/actual 质量门槛；诚实性修复（证据时间不用当前时间顶替、弃权不展示占位概率）；MCP 24→26。"
+      },
+      {
+        "date": "2026-10-26",
+        "version": "13.0.0",
+        "summary": "真实数据 + 概率预测 + 可导出报告：不可用源标 unavailable 并逐级降级、kNN 邻域分位融合、经验分布方向概率、report_ir 中间表示与 Word/PPT/PDF 导出；语音/外部 MCP/全局 opener 开关化。"
+      },
+      {
+        "date": "2026-09-26",
+        "version": "11.0.0",
+        "summary": "量化锋刃：多源数据层（新浪/雪球/同花顺/期货所 4 适配器、ETag 缓存、时效分级、交叉验证、异常值检测）、AI 模板 7→11 类、predict_multi_horizon 多周期预测；MCP 14→20。"
+      },
+      {
+        "date": "2026-09-21",
+        "version": "10.0.0",
+        "summary": "AI 深度解读 + 多源金融数据 MCP 桥接：ai_analysis_engine（7 类模板）、data_multi_source 路由器、mcp_server（14 工具）。"
+      },
+      {
+        "date": "2026-09-01",
+        "version": "9.8.0",
+        "summary": "知识库全覆盖：knowledge_sync 4→12 适配器（RAGFlow/FastGPT/MaxKB/语雀/飞书/Notion/思源/Logseq），零依赖 multipart 上传与语义检索，凭证全走环境变量。"
+      },
+      {
+        "date": "2026-09-01",
+        "version": "9.7.0",
+        "summary": "知识库双向交互：KnowledgeNote 统一载体 + Ima/Dify/Obsidian/本地四适配器，分析存档与回读离线量化。"
+      },
+      {
+        "date": "2026-08-30",
+        "version": "9.6.0",
+        "summary": "两条标红限制固化为代码：国内直连代理守卫 data/proxy_guard、评分≠盈利保证文案入 constants；修复 source_manager 缓存键 unhashable；交付守卫测试与字节码防护。"
+      },
+      {
+        "date": "2026-08-24",
+        "version": "9.5.0",
+        "summary": "大佬策略参考面板：新增索罗斯/费雪/达利欧/马克斯/格林布拉特/利弗莫尔 6 位 Agent 与 MasterCouncil 圆桌共识；行情+K线并行拉取、批量并发预测等性能优化。"
+      },
+      {
+        "date": "2026-08-22",
+        "version": "9.4.0",
+        "summary": "quantitative/advanced_stats 17 个纯函数（滚动指标/回撤剖析/Kelly/正态性/业绩归因）+ voice_interface 语音交互双入口。"
+      },
+      {
+        "date": "2026-08-17",
+        "version": "9.3.0",
+        "summary": "量化预测增强：HistoricalPatternPredictor 形态匹配预测、基金 forecast_nav 与十维评分字段扩充、期货置信区间/波动率预测/仓位建议/展期收益。"
+      },
+      {
+        "date": "2026-08-15",
+        "version": "9.2.0",
+        "summary": "定期报告解读 research/financial_report：报告期解析、YoY/QoQ、规则化亮点与风险、盈利质量。"
+      },
+      {
+        "date": "2026-08-15",
+        "version": "9.1.0",
+        "summary": "质量与可用性：修复 screen_sectors 板块评分编造占位值，改为复用真实平均涨跌幅与主力净流入。"
+      },
+      {
+        "date": "2026-08-13",
+        "version": "9.0.0",
+        "summary": "深度板块 + 深度指数 + 体制感知预测三大支柱：RPS/宽度/离散度/主题/轮动周期、市场体制与波动率体制/结构/内含/指数估值分位、RegimeOverlay/SignalConsensus/情景引擎/概率校准、TopDownReport 自上而下全景。"
+      },
+      {
+        "date": "2026-08-10",
+        "version": "8.0.0",
+        "summary": "全面升级：数据准确性修复（PE/PB 真实历史分位、财务时效、资金流真实化、DCF 债务利息断链）、akshare 可选源、纯 stdlib 组合优化（MVO/最大 Sharpe/风险平价/VaR-ES）、蒙特卡洛跳跃扩散与肥尾 t。"
+      },
+      {
+        "date": "2026-08-01",
+        "version": "7.4.0",
+        "summary": "统一量化体检 QuantMetrics（收益/波动/Sharpe/Sortino/Calmar/回撤/VaR/CVaR/胜率/Beta/Alpha）。"
+      },
+      {
+        "date": "2026-08-01",
+        "version": "7.3.0",
+        "summary": "数据质量修复：腾讯行情字段映射、基金/ETF 资产类型识别、runtests Windows 兼容、版本元数据统一。"
+      },
+      {
+        "date": "2026-08-01",
+        "version": "7.2.0",
+        "summary": "数据准确性与可靠性：PE/PB 真实历史分位、财务派生字段四级质量标记、strict 严格模式、日期区间参数。"
+      },
+      {
+        "date": "2026-07-28",
+        "version": "7.0.0",
+        "summary": "全球量化投研升级：12 个全球市场数据接入、七维评分（新增黄金因子）、全球指数/板块多周期趋势预测、政策解读分析独立模块。"
+      },
+      {
+        "date": "2026-07-27",
+        "version": "6.0.0",
+        "summary": "全球版：港股 + 美股支持、市场分类器、六维评分、6 个新技术指标、统一筛选引擎、多源舆情监控。"
+      },
+      {
+        "date": "2026-07-26",
+        "version": "5.0.0",
+        "summary": "零依赖精简版：纯 stdlib 重构，移除外部依赖。"
+      }
+    ],
+    "dataSource": [
+      "腾讯财经（A股/港股/美股实时行情+历史K线）",
+      "东方财富（财务数据/估值/F10/全球指数/商品期货）",
+      "东方财富 push2 API（全球指数实时行情+K线历史）",
+      "新浪财经（A股/港股/美股实时行情+K线，v11.0）",
+      "雪球（A股实时行情+情绪，v11.0）",
+      "同花顺（A股实时行情+资金流，v11.0）",
+      "上期所/大商所/郑商所（期货快照+历史K线，v11.0）",
+      "东方财富股吧/雪球（论坛舆情爬取）",
+      "东方财富基金（基金净值/持仓/公告）",
+      "金融六日外部 MCP（v11.0 占位，环境变量配置）"
+    ]
+  },
+  "entrypoints": {
+    "zero_dep": "scripts/stock_predict.py",
+    "knowledge_sync": "stock_researcher/knowledge_sync.py",
+    "fund_analysis": "pkg/fund_analyzer.py",
+    "value_investing": "stock_researcher/value_investing.py",
+    "screening": "stock_researcher/screening.py",
+    "sentiment": "stock_researcher/sentiment.py",
+    "index_forecast": "stock_researcher/index_analysis.py",
+    "sector_forecast": "stock_researcher/sector_analysis.py",
+    "policy_analysis": "stock_researcher/policy_policy_analyzer.py",
+    "fund_sentiment": "stock_researcher/funds.py",
+    "multi_horizon_predictor": "stock_researcher/prediction_v1100.py",
+    "case_forecasting": "stock_researcher/research_case_forecasting.py",
+    "external_mcp_bridge": "stock_researcher/mcp_external_bridge.py",
+    "mcp_server": "mcp_server.py",
+    "export": "stock_researcher/research_export.py（Word/PPT/PDF/Markdown/JSON/文本）",
+    "research_batch": "stock_researcher/research_batch.py（批量研究 + 报告差异）",
+    "research_portfolio": "stock_researcher/research_portfolio.py（组合级研究）",
+    "asset_profiles": "stock_researcher/asset_profiles.py（统一资产画像与预测口径）",
+    "research_sharing": "stock_researcher/research_sharing.py（分享发布/版本/本地权限）",
+    "research_hub_cli": "scripts/research_hub_cli.py",
+    "strategy_backtest": "stock_researcher/quantitative_backtest.py"
+  },
+  "modules": {
+    "stockResearcher": "stock_researcher/",
+    "agents": "stock_researcher/agents.py（v17 合并：大师策略 + 圆桌共识）",
+    "valueInvesting": "stock_researcher/value_investing.py（v17 合并：WACC/DCF/护城河/财务健康/管理层/行业/决策）",
+    "fundAnalyzer": "pkg/fund_analyzer.py",
+    "crawlUtils": "pkg/crawl_utils.py",
+    "fusion": "stock_researcher/fusion.py（v17 合并：信号采集/共识/体制叠加/多周期预测）",
+    "policy": "stock_researcher/policy_policy_analyzer.py + policy_macro_policy.py",
+    "funds": "stock_researcher/funds.py",
+    "quantitative": "stock_researcher/quantitative_*.py（纯标准库体检/形态/统计为主，GARCH/因子/配对交易/ML 为可选 numpy 增强，缺失即降级）",
+    "knowledge": "stock_researcher/knowledge_sync.py（12 适配器：IMA/Dify/Obsidian/本地/RAGFlow/FastGPT/MaxKB/语雀/飞书/Notion/思源/Logseq）",
+    "screening": "stock_researcher/screening.py",
+    "sentiment": "stock_researcher/sentiment.py（v17 合并：关键词/论坛/新闻影响/港美股新闻/统一引擎）",
+    "indexAnalysis": "stock_researcher/index_analysis.py（v17 合并：体制/波动率/结构/内含/估值/预测/全球趋势）",
+    "sectorAnalysis": "stock_researcher/sector_analysis.py（v17 合并：RPS/宽度/离散度/主题/轮动/预测）",
+    "core": "stock_researcher/core.py（v17 合并：技术/估值/三维预测原语）+ core_analyzer.py（统一调度）",
+    "analysis": "stock_researcher/analysis.py（v17 合并：五维/多资产推演/自上而下）",
+    "advisor": "stock_researcher/advisor.py（v17 合并：用户画像/行为/组合洞察）",
+    "assetProfiles": "stock_researcher/asset_profiles.py（股票/基金/期货统一预测契约）",
+    "researchSharing": "stock_researcher/research_sharing.py（分享发布/版本/可见性/角色/审计）",
+    "tracker": "stock_researcher/tracker_portfolio.py + tracker_alerts.py + tracker_monitor.py",
+    "evolution": "stock_researcher/evolution_*.py（预测跟踪/校准/权重进化）",
+    "multiSource": "stock_researcher/data_multi_source.py（v11.0 多源数据层：12 适配器+交叉验证+异常检测+ETag缓存）",
+    "aiEngine": "stock_researcher/ai_analysis_engine.py（v11.0 AI 引擎：11 类模板）",
+    "predictionV1100": "stock_researcher/prediction_v1100.py（v11.0 多周期预测器）",
+    "externalMCPBridge": "stock_researcher/mcp_external_bridge.py（v11.0 外部 MCP 桥接）",
+    "reportIR": "stock_researcher/report_ir.py（v13 格式中立报告中间表示）",
+    "exporters": "stock_researcher/export_docx.py + export_pptx.py + export_pdf.py（v13 纯标准库渲染 + 可选第三方引擎）",
+    "voiceCommand": "stock_researcher/voice_command.py（v13 纯文本口语解析，随包交付）",
+    "voiceInterface": "stock_researcher/voice_interface.py（v9.4 语音 SAPI 会话——只在源码树，上架包不含）"
+  },
+  "features": [
+    "统一股票/基金/期货预测契约：交易日时间范围、90%区间、置信度解释、弃权与免责声明",
+    "分享发布与管理：行情/观点/预测/证据、版本历史、private/unlisted/public、owner/editor/viewer、审计",
+    "全球多市场预测(A股/港股/美股/日/韩/英/德/法/澳/印/台/加，零依赖CLI)",
+    "全球指数/商品期货(COMEX黄金/WTI原油/COMEX白银/沪金/沪银)",
+    "七维评分引擎(v7.0: 趋势22%+动量18%+量价12%+波动8%+概率18%+环境面12%+黄金10%)",
+    "全球指数多周期趋势预测(1M/3M/6M，五维评分: 技术/估值/政策/宏观/全球联动)",
+    "板块多周期趋势预测+轮动排名(跨市场，四维评分: 动量/资金/政策/宏观)",
+    "政策解读分析引擎(6类政策: 货币/财政/产业/监管/贸易/地缘)",
+    "黄金/商品期货专用因子(美元指数+VIX避险+金价动量+境内外价差)",
+    "12项技术指标(MA/RSI/MACD/KDJ/Boll/WR/CCI/MFI/ATR/ADX/OBV)",
+    "蒙特卡洛概率模拟(5日/10日，动量增强μ调整)",
+    "价值投资框架(护城河/DCF/财务健康/管理层/行业/决策，6模块)",
+    "基金v4十维评分+短期预判(1/3/5交易日)+基金舆情分析",
+    "港股基金深度分析(恒生ETF/港股通基金)",
+    "投资筛选引擎(6套预设策略: Graham/GARP/股息/动量/质量/反转)",
+    "多源舆情监控(论坛/新闻/资金流+中英文关键词+多渠道通知)",
+    "策略回测(quantitative_backtest：RSI/MACD 策略、手续费、夏普比率，纯标准库)",
+    "大师风格Agent(巴菲特/格雷厄姆/林奇/技术/情绪 + v9.5 索罗斯/费雪/达利欧/马克斯/格林布拉特/利弗莫尔圆桌共识)",
+    "知识库双向交互(v9.8: 12 适配器覆盖主流知识库——IMA/Dify/Obsidian/本地/RAGFlow/FastGPT/MaxKB/语雀/飞书/Notion/思源/Logseq，分析存档+回读离线量化，凭证走环境变量)",
+    "量化引擎(GARCH/10因子/配对交易/ML，可选numpy)",
+    "统一量化体检 QuantMetrics(收益/波动/Sharpe/Sortino/Calmar/回撤/VaR/CVaR/胜率/Beta/Alpha，纯标准库)",
+    "全球风险偏好评估(VIX+标普+日经+恒生+DAX)",
+    "v13.0 报告导出：Word/PPT/PDF/Markdown/JSON/纯文本，纯标准库渲染 + 可选 python-docx/python-pptx/reportlab",
+    "v13.0 数据真实性：不可用源标 unavailable 并逐级降级、来源与时效随数据标注、第三方调用墙钟超时",
+    "v13.0 概率预测：经验分布分位数 + 方向概率（Φ(μ/σ)，上限 0.85）+ 70% 双侧区间 + 可选历史命中校准",
+    "v13.0 期货口径：按交易所规则算到期日、按持仓量/成交量确认主力合约",
+    "v13.0 安全：语音/外部 MCP/全局 opener 三处风险动作全部显式开关化，上架包剔除语音与外部 MCP 模块",
+    "v14.0 批量研究：多标的并行分析、对比表、方向/质量分布、失败清单与数据质量门槛",
+    "v14.0 报告差异：评分/方向/置信度/质量/周期概率/因子/风险变化，实质性变化判定",
+    "v14.0 诚实性：证据时间与数据截止不再用当前时间顶替，弃权不展示占位概率",
+    "v14.0 缓存：cache_clear 先取键再清内存，磁盘缓存文件真正删除",
+    "v16.0 案例预测：多因子历史案例匹配 + purge/embargo 样本外验证 + 分折稳定性 + 条件化复核计划",
+    "v16.0 数据完整性：观测/抓取时间分离、来源置信度、冲突与交叉验证进入主链路",
+    "v16.0 跟踪分析：真实日期结算、持仓快照、行为事件与组合风险指标",
+    "v17.0 瘦身重构：9 族 55 模块合并为 9 文件，旧名代理保持旧导入路径与打桩兼容，删除死代码，源目录文件数 200→152（能力与 API 不变）",
+    "v17.2.1 失败快速降级：DNS/拒连/TLS/4xx 不再重试退避，只对瞬时网络故障退避，多源降级链路离线时不再累计上百秒等待",
+    "v17.2.1 瘦身：删除 3 个零引用死模块与 160+ 个未使用 import，技能包 106→103 文件"
+  ],
+  "tests": {
+    "total": 1384,
+    "passed": 1361,
+    "skipped": 23,
+    "v11_new_tests": 110,
+    "files": [
+      "__init__.py",
+      "conftest.py",
+      "test_legacy_fund_quant_value.py",
+      "test_legacy_v4_v73.py",
+      "test_legacy_v76_v77.py",
+      "test_legacy_v80_suite.py",
+      "test_legacy_v91_v92.py",
+      "test_legacy_v93_v95.py",
+      "test_legacy_v97_v98.py",
+      "test_v1000_ai_engine.py",
+      "test_v1000_multi_source.py",
+      "test_v1100_ai_templates.py",
+      "test_v1100_data_sources.py",
+      "test_v1100_external_mcp.py",
+      "test_v1100_mcp_tools.py",
+      "test_v1100_predict.py",
+      "test_v1200_cli.py",
+      "test_v1200_research_analysis.py",
+      "test_v1200_research_data.py",
+      "test_v1200_research_hub.py",
+      "test_v1300_data_layer.py",
+      "test_v1300_export_docx.py",
+      "test_v1300_export_pdf.py",
+      "test_v1300_export_pptx.py",
+      "test_v1300_mcp_stdio.py",
+      "test_v1300_prediction_hardening.py",
+      "test_v1300_research_export.py",
+      "test_v1300_security_switches.py",
+      "test_v1300_version_chain.py",
+      "test_v1400_research_loop.py",
+      "test_v1500_research_portfolio.py",
+      "test_v1600_case_forecasting.py",
+      "test_v1600_data_integrity.py",
+      "test_v1600_tracking_analytics.py",
+      "test_v1700_doc_contracts.py",
+      "test_v1701_regression_fixes.py",
+      "test_v1710_portfolio_ai.py",
+      "test_v1720_sharing_and_asset_profiles.py",
+      "test_v1721_fail_fast.py",
+      "test_v1721_upload_safety.py",
+      "test_v71_analysis.py",
+      "test_v80_data_accuracy.py",
+      "test_v90_suite.py",
+      "test_v960_guardrails.py"
+    ],
+    "v13_new_tests": 239,
+    "v14_new_tests": 32,
+    "v16_new_tests": 52,
+    "v17_2_new_tests": 23,
+    "v17_2_1_new_tests": 38,
+    "v17_2_1_removed_tests": 1
+  }
+}

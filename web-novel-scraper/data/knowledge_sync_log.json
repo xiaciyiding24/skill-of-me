@@ -1,0 +1,35 @@
+[
+  {
+    "timestamp": "2026-11-30 12:46:31",
+    "action": "push",
+    "adapter": "local",
+    "title": "《测试小说》- 测试作者",
+    "result": {
+      "file": "C:\\Users\\11736\\AppData\\Local\\Temp\\pytest-of-11736\\pytest-52\\test_sync_novel_to_local0\\knowledge_base\\《测试小说》- 测试作者_8776bc179302.md",
+      "key": "《测试小说》- 测试作者_8776bc179302"
+    },
+    "error": ""
+  },
+  {
+    "timestamp": "2026-11-30 12:46:31",
+    "action": "push_chapter",
+    "adapter": "local",
+    "title": "《测试小说》第1章 第一章 开始",
+    "result": {
+      "file": "C:\\Users\\11736\\AppData\\Local\\Temp\\pytest-of-11736\\pytest-52\\test_sync_chapter0\\knowledge_base\\《测试小说》第1章 第一章 开始_794a1adfeace.md",
+      "key": "《测试小说》第1章 第一章 开始_794a1adfeace"
+    },
+    "error": ""
+  },
+  {
+    "timestamp": "2026-11-30 12:46:31",
+    "action": "push",
+    "adapter": "local",
+    "title": "《测试小说》- 测试作者",
+    "result": {
+      "file": "C:\\Users\\11736\\AppData\\Local\\Temp\\pytest-of-11736\\pytest-52\\test_sync_novel_no_chapters0\\knowledge_base\\《测试小说》- 测试作者_8776bc179302.md",
+      "key": "《测试小说》- 测试作者_8776bc179302"
+    },
+    "error": ""
+  }
+]

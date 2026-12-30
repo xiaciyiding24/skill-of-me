@@ -1,0 +1,14 @@
+# 核心逻辑零依赖：只用 Python 3.10+ 标准库（json/pathlib/statistics/...）。
+# 下面两个都是**可选**的增强，缺了不报错，功能自动回落：
+#
+#   python-docx  →  Word 学习材料（.docx）。缺省时 docs/report 回落 md/html，
+#                  并在返回里说明原因（core/render.py 的 DocumentError 分支）。
+#   pyyaml       → smoke 用严格 YAML 解析复核导出页的 frontmatter。
+#                  缺省时该项降级为结构自检，不算失败。
+#   matplotlib   → 学习看板 PNG（cli.py dashboard）。缺省时数据照常返回，
+#                  只注明画不了图（core/dashboard.py 的 RenderError 分支）。
+#
+# 装不上也不影响出题、判分、复习排期这三件核心事。
+python-docx>=1.1.0
+pyyaml>=6.0
+matplotlib>=3.7

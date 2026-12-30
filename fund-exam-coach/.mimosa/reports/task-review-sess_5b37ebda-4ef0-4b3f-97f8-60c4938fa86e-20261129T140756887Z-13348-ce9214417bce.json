@@ -1,0 +1,1007 @@
+{
+  "schema_version": "mimosa-task-review/v2",
+  "run_id": "20261129T140756887Z-13348-ce9214417bce",
+  "run_status": "inconclusive",
+  "errors": [
+    {
+      "stage": "supply-chain-check",
+      "target": ".",
+      "reason": "spawnSync D:\\node22\\node.exe ETIMEDOUT"
+    }
+  ],
+  "coverage": {
+    "schema_version": "mimosa-hook-coverage/v1",
+    "status": "partial",
+    "scope": "hook_observed_diff",
+    "baseline": {
+      "complete": false,
+      "captured_files": 13,
+      "candidate_limit": 5000,
+      "truncated": false,
+      "enumeration_error_count": 0,
+      "snapshot_error_count": 2,
+      "compensated_target_count": 13
+    },
+    "change_tracking": {
+      "touched_observed": 13,
+      "touched_retained": 13,
+      "truncated": false,
+      "bash_mutation": false,
+      "bash_discovered": 0,
+      "bash_discovery_limit": 80,
+      "bash_discovery_truncated": false
+    },
+    "candidates": {
+      "eligible_files": 13,
+      "selected_files": 13,
+      "limit": 20,
+      "truncated": false
+    },
+    "scanning": {
+      "required_files": 12,
+      "scanned_files": 12,
+      "skipped_files": 0,
+      "failed_files": 0,
+      "project_checks_required": 1,
+      "project_checks_completed": 0
+    },
+    "notification": {
+      "eligible_findings": 8,
+      "detailed_findings": 0,
+      "detail_limit": 3,
+      "truncated": true
+    },
+    "reason_counts": {
+      "baseline_partial": 1,
+      "project_check_failed": 1
+    },
+    "reasons": [
+      {
+        "code": "baseline_partial",
+        "stage": "baseline",
+        "target": ".",
+        "detail": "baseline capture had enumeration or snapshot errors",
+        "affects_completion": false
+      },
+      {
+        "code": "project_check_failed",
+        "stage": "supply-chain-check",
+        "target": ".",
+        "detail": "spawnSync D:\\node22\\node.exe ETIMEDOUT",
+        "affects_completion": true
+      }
+    ],
+    "reasons_truncated": false
+  },
+  "generated_at": "2026-11-29T14:07:56.887Z",
+  "session_id": "sess_5b37ebda-4ef0-4b3f-97f8-60c4938fa86e",
+  "target": ".",
+  "revision": null,
+  "rules_version": "unavailable",
+  "diff_hash": "6306b8460316f807c49ff4be18fe0ed2bef6a5e915a136ad8bef19da552b2ab4",
+  "diff": {
+    "algorithm": "sha256",
+    "changed_file_count": 13,
+    "changed_files": [
+      {
+        "file": "cli.py",
+        "ranges": [
+          {
+            "start": 38,
+            "end": 38
+          },
+          {
+            "start": 42,
+            "end": 42
+          },
+          {
+            "start": 370,
+            "end": 378
+          },
+          {
+            "start": 498,
+            "end": 533
+          },
+          {
+            "start": 643,
+            "end": 643
+          },
+          {
+            "start": 693,
+            "end": 693
+          },
+          {
+            "start": 696,
+            "end": 696
+          },
+          {
+            "start": 699,
+            "end": 700
+          },
+          {
+            "start": 704,
+            "end": 704
+          },
+          {
+            "start": 758,
+            "end": 806
+          },
+          {
+            "start": 811,
+            "end": 811
+          },
+          {
+            "start": 924,
+            "end": 926
+          },
+          {
+            "start": 1113,
+            "end": 1117
+          },
+          {
+            "start": 1137,
+            "end": 1137
+          },
+          {
+            "start": 1140,
+            "end": 1141
+          },
+          {
+            "start": 1144,
+            "end": 1147
+          },
+          {
+            "start": 1167,
+            "end": 1167
+          },
+          {
+            "start": 1211,
+            "end": 1212
+          },
+          {
+            "start": 1225,
+            "end": 1225
+          },
+          {
+            "start": 1228,
+            "end": 1231
+          },
+          {
+            "start": 1239,
+            "end": 1239
+          }
+        ],
+        "before_hash": "b7e8011b82391ddf79cf9dba7af38220a3f117b772335e28fafab3cecd4f9e47",
+        "after_hash": "66f15db192a02d47355f54ea36b55d6cb54754f9fefa21181001ac3c8446dbb6"
+      },
+      {
+        "file": "core/calendar.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 150
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "06093f73845e0a6730ede9daca72f2fc1fd3950b9dc4b296989531d7ca820ccd"
+      },
+      {
+        "file": "core/dashboard.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 207
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "819dc164251eef4f8b70218c67216950e2c7625f17fd0f8f7c5665f2c5c70f45"
+      },
+      {
+        "file": "core/drills.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 661
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "c78059d793e434f5e17581f0d79260bec3410cc8dfa70a378cec11952498645d"
+      },
+      {
+        "file": "core/grading.py",
+        "ranges": [
+          {
+            "start": 146,
+            "end": 150
+          },
+          {
+            "start": 184,
+            "end": 185
+          }
+        ],
+        "before_hash": "7ed271d02420bd466c9faf600582bfa9fbc79a534184582108f6a776d5a11698",
+        "after_hash": "4fb3db581126c2279e2a099ec13cc51bc90db16d2386953cdcfd7fb913443237"
+      },
+      {
+        "file": "core/kbexport.py",
+        "ranges": [
+          {
+            "start": 427,
+            "end": 506
+          },
+          {
+            "start": 512,
+            "end": 512
+          },
+          {
+            "start": 522,
+            "end": 523
+          },
+          {
+            "start": 525,
+            "end": 525
+          }
+        ],
+        "before_hash": "6f0204a8fdf169b9366bf5c2e9aa20eb6f971e9a05990d146bb448fe18d6f811",
+        "after_hash": "094987ead693c2cd4ecf7a9c37d81d18ce4ce7753610df448aa49a3cb1057946"
+      },
+      {
+        "file": "core/quiz.py",
+        "ranges": [
+          {
+            "start": 324,
+            "end": 324
+          }
+        ],
+        "before_hash": "910b3a4dd99323d75203b72dd6cc35c77c689838a7871759291350c68a497573",
+        "after_hash": "346e478de6d5fb748b7efd405044f5bbc5ae04321da7e81a6fe59c6daaa0dbb0"
+      },
+      {
+        "file": "core/review.py",
+        "ranges": [
+          {
+            "start": 26,
+            "end": 29
+          },
+          {
+            "start": 122,
+            "end": 128
+          },
+          {
+            "start": 237,
+            "end": 239
+          },
+          {
+            "start": 243,
+            "end": 248
+          },
+          {
+            "start": 253,
+            "end": 260
+          }
+        ],
+        "before_hash": "c4bd72becef03117d9571c3532bb83a970c5d3f7941144979621fe27306bcc5a",
+        "after_hash": "9e479c22faf04b0ef3eeb3e7ffed718083362d00d9abd86df4eed80de3f68ed7"
+      },
+      {
+        "file": "mcp_server.py",
+        "ranges": [
+          {
+            "start": 100,
+            "end": 110
+          },
+          {
+            "start": 133,
+            "end": 136
+          },
+          {
+            "start": 143,
+            "end": 151
+          },
+          {
+            "start": 168,
+            "end": 172
+          },
+          {
+            "start": 174,
+            "end": 174
+          },
+          {
+            "start": 246,
+            "end": 250
+          },
+          {
+            "start": 263,
+            "end": 264
+          },
+          {
+            "start": 267,
+            "end": 270
+          }
+        ],
+        "before_hash": "694c8267554df0bb81d6f06b2c144acc035fe7bb7796e063ad3d725710836592",
+        "after_hash": "8340510df3c1d1d6931527121b408b29e911937a9f39b3fe94823980761770d6"
+      },
+      {
+        "file": "requirements.txt",
+        "ranges": [
+          {
+            "start": 8,
+            "end": 9
+          },
+          {
+            "start": 14,
+            "end": 14
+          }
+        ],
+        "before_hash": "44433613fd15760114db57826f3aead5ec7e7d7add92831d300446352da6cfad",
+        "after_hash": "aa0e529215ff388844fcd9dcd8bafe41f945d7b80c1f5830e00c48fb3c2a3d5a"
+      },
+      {
+        "file": "scripts/smoke.py",
+        "ranges": [
+          {
+            "start": 528,
+            "end": 584
+          }
+        ],
+        "before_hash": "63277a31d981ccff73c807b6091ec1ef1cdc7b65c17afd1b783d4409e91f97f8",
+        "after_hash": "ad742f325e688603ff7c74f71d12ae3ca5f8cb89bd36230fa6e7c824479f58fd"
+      },
+      {
+        "file": "tests/test_drills.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 103
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "4501494a2ac0f13567ee60436529b3652883c13d5ff9ee41a78995f345678e04"
+      },
+      {
+        "file": "tests/test_v13_features.py",
+        "ranges": [
+          {
+            "start": 1,
+            "end": 172
+          }
+        ],
+        "before_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after_hash": "2b83d90170e703d4a3a34ca766630f77c6f10d35d1815ca4c982ed6b7d236955"
+      }
+    ]
+  },
+  "timing": {
+    "started_at": "2026-11-29T14:07:54.266Z",
+    "completed_at": "2026-11-29T14:07:56.887Z",
+    "duration_ms": 2621,
+    "measurement": "hook_wall_clock"
+  },
+  "tokens": {
+    "input": 0,
+    "output": 0,
+    "total": 0,
+    "model_calls": 0,
+    "measurement": "known-zero"
+  },
+  "telemetry": {
+    "schemaVersion": "mimosa-gate-telemetry/v1",
+    "profile": "gate",
+    "operation": "Stop",
+    "outcome": "partial/INCONCLUSIVE",
+    "latencyMs": 2621,
+    "peakMemoryBytes": 149794816,
+    "memoryMeasurement": "max-observed-process-rss",
+    "scannedFiles": 12,
+    "cache": {
+      "hits": 0,
+      "misses": 0,
+      "measurement": "not-applicable"
+    },
+    "denyCount": 0,
+    "tokens": {
+      "input": 0,
+      "output": 0,
+      "total": 0,
+      "modelCalls": 0,
+      "measurement": "known-zero"
+    }
+  },
+  "finding_count": 8,
+  "rewake_finding_count": 0,
+  "evidence_boundary": {
+    "scan": "candidate",
+    "static_fix_verification": "observed_static_only",
+    "runtime_verification": "not_performed"
+  },
+  "finding_events": [
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 111,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:17.659Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 111,
+      "rule_id": "security",
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:17.659Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 128,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:17.659Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 128,
+      "rule_id": "security",
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:17.659Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "file": "core/drills.py",
+      "line": 10,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:28.834Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "file": "core/drills.py",
+      "line": 10,
+      "rule_id": "security",
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:28.834Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 4,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:45.592Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 4,
+      "rule_id": "security",
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:30:45.592Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 1,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:35:29.559Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 1,
+      "rule_id": "security",
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:35:29.559Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "file": "tests/test_drills.py",
+      "line": 38,
+      "rule_id": "security",
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:51:39.950Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "file": "tests/test_drills.py",
+      "line": 38,
+      "rule_id": "security",
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "advisory",
+      "at": "2026-11-29T13:51:39.950Z",
+      "evidence": {
+        "kind": "source",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "file": "core/drills.py",
+      "line": 568,
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "file": "core/drills.py",
+      "line": 568,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 609,
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 609,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 626,
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 626,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "file": "tests/test_drills.py",
+      "line": 38,
+      "severity": "high",
+      "category": "弱随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    },
+    {
+      "finding_id": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "file": "tests/test_drills.py",
+      "line": 38,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "status": "candidate",
+      "decision": "observe",
+      "at": "2026-11-29T14:07:56.887Z",
+      "evidence": {
+        "kind": "static_scan",
+        "boundary": "candidate",
+        "producer": "deterministic",
+        "source": "semgrep",
+        "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+        "runtime_oracle": false
+      }
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "file": "core/drills.py",
+      "line": 568,
+      "end_line": 568,
+      "severity": "high",
+      "category": "弱随机数",
+      "kind": "semgrep",
+      "advisory": true,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "core/drills.py",
+          "line": 568,
+          "evidence_hash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-0c44a54ca21c5d19ae1ffd4b",
+      "file": "core/drills.py",
+      "line": 568,
+      "end_line": 568,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "core/drills.py",
+          "line": 568,
+          "evidence_hash": "d0eb67e9d3f843a1d7ea0adf3d340d618f509a906790cf5aa1e4835cd229708d",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 609,
+      "end_line": 609,
+      "severity": "high",
+      "category": "弱随机数",
+      "kind": "semgrep",
+      "advisory": true,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "core/drills.py",
+          "line": 609,
+          "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-0cda7cf83fc31ed321d62a59",
+      "file": "core/drills.py",
+      "line": 609,
+      "end_line": 609,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "core/drills.py",
+          "line": 609,
+          "evidence_hash": "322396611cbbd520a6500119af8ffb49edcc3e7e0e6a58bad092d0606a9093d8",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 626,
+      "end_line": 626,
+      "severity": "high",
+      "category": "弱随机数",
+      "kind": "semgrep",
+      "advisory": true,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "core/drills.py",
+          "line": 626,
+          "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-ec06f40fa4583e1dff119aa9",
+      "file": "core/drills.py",
+      "line": 626,
+      "end_line": 626,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "core/drills.py",
+          "line": 626,
+          "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "file": "tests/test_drills.py",
+      "line": 38,
+      "end_line": 38,
+      "severity": "high",
+      "category": "弱随机数",
+      "kind": "semgrep",
+      "advisory": true,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "tests/test_drills.py",
+          "line": 38,
+          "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    },
+    {
+      "finding_id": "mimosa-930bcaa5b2d3ce147e54ed99",
+      "file": "tests/test_drills.py",
+      "line": 38,
+      "end_line": 38,
+      "severity": "low",
+      "category": "不安全的随机数",
+      "kind": "semgrep",
+      "advisory": false,
+      "status": "candidate",
+      "evidence_boundary": "candidate",
+      "evidence": [
+        {
+          "kind": "static_scan",
+          "boundary": "candidate",
+          "producer": "deterministic",
+          "source": "semgrep",
+          "file": "tests/test_drills.py",
+          "line": 38,
+          "evidence_hash": "48c08608206b47b288946f8b98722c72e8b0d27d9eee8d4a57f0cdf281864402",
+          "runtime_oracle": false
+        }
+      ],
+      "already_reported_to_agent": false,
+      "selected_for_rewake": false
+    }
+  ],
+  "artifacts": {
+    "immutable_report": ".mimosa/reports/task-review-sess_5b37ebda-4ef0-4b3f-97f8-60c4938fa86e-20261129T140756887Z-13348-ce9214417bce.json",
+    "latest_report": ".mimosa/reports/task-review-sess_5b37ebda-4ef0-4b3f-97f8-60c4938fa86e.json",
+    "history_summary": ".mimosa/history/run-20261129T140756887Z-13348-ce9214417bce.json"
+  }
+}

@@ -1,0 +1,1324 @@
+{
+  "version": "1.2.0",
+  "generated": "2026-10-14",
+  "profile": {
+    "name": "示例",
+    "birth": "1990-05-20",
+    "birth_time": "14:30",
+    "city": "北京",
+    "lat": 39.9042,
+    "lon": 116.4074,
+    "gender": "",
+    "birth_note": "公历（夏令时已还原）"
+  },
+  "chart": {
+    "planets": {
+      "Sun": {
+        "lon": 58.96,
+        "sign": "金牛座",
+        "deg": 28.96,
+        "retro": false,
+        "house": 9,
+        "cusp_warning": false
+      },
+      "Moon": {
+        "lon": 359.39,
+        "sign": "双鱼座",
+        "deg": 29.39,
+        "retro": false,
+        "house": 7,
+        "cusp_warning": false
+      },
+      "Mercury": {
+        "lon": 38.3,
+        "sign": "金牛座",
+        "deg": 8.3,
+        "retro": false,
+        "house": 8,
+        "cusp_warning": false
+      },
+      "Venus": {
+        "lon": 18.24,
+        "sign": "白羊座",
+        "deg": 18.24,
+        "retro": false,
+        "house": 8,
+        "cusp_warning": false
+      },
+      "Mars": {
+        "lon": 351.84,
+        "sign": "双鱼座",
+        "deg": 21.84,
+        "retro": false,
+        "house": 7,
+        "cusp_warning": false
+      },
+      "Jupiter": {
+        "lon": 100.5,
+        "sign": "巨蟹座",
+        "deg": 10.5,
+        "retro": false,
+        "house": 10,
+        "cusp_warning": false
+      },
+      "Saturn": {
+        "lon": 295.09,
+        "sign": "摩羯座",
+        "deg": 25.09,
+        "retro": true,
+        "house": 5,
+        "cusp_warning": false
+      },
+      "Uranus": {
+        "lon": 279.06,
+        "sign": "摩羯座",
+        "deg": 9.06,
+        "retro": true,
+        "house": 4,
+        "cusp_warning": false
+      },
+      "Neptune": {
+        "lon": 284.28,
+        "sign": "摩羯座",
+        "deg": 14.28,
+        "retro": true,
+        "house": 4,
+        "cusp_warning": false
+      },
+      "Pluto": {
+        "lon": 226.03,
+        "sign": "天蝎座",
+        "deg": 16.03,
+        "retro": true,
+        "house": 3,
+        "cusp_warning": false
+      }
+    },
+    "houses": [
+      169.22634018780064,
+      194.47614974186155,
+      224.31623955294893,
+      257.5984520730387,
+      291.2971008836353,
+      322.2434879759288,
+      349.22634018780064,
+      14.476149741861548,
+      44.3162395529489,
+      77.59845207303869,
+      111.29710088363532,
+      142.24348797592884
+    ],
+    "house_system": "Placidus",
+    "asc": 169.23,
+    "asc_sign": "处女座",
+    "mc": 77.6,
+    "mc_sign": "双子座",
+    "aspects": [
+      {
+        "p1": "Sun",
+        "p2": "Moon",
+        "angle": 60,
+        "name": "六合",
+        "symbol": "⚹",
+        "orb": 0.43,
+        "orb_factor": 0.892
+      },
+      {
+        "p1": "Mercury",
+        "p2": "Uranus",
+        "angle": 120,
+        "name": "拱相",
+        "symbol": "△",
+        "orb": 0.76,
+        "orb_factor": 0.873
+      },
+      {
+        "p1": "Venus",
+        "p2": "MC",
+        "angle": 60,
+        "name": "六合",
+        "symbol": "⚹",
+        "orb": 0.64,
+        "orb_factor": 0.84
+      },
+      {
+        "p1": "Jupiter",
+        "p2": "Uranus",
+        "angle": 180,
+        "name": "对冲",
+        "symbol": "☍",
+        "orb": 1.44,
+        "orb_factor": 0.82
+      },
+      {
+        "p1": "ASC",
+        "p2": "MC",
+        "angle": 90,
+        "name": "刑相",
+        "symbol": "□",
+        "orb": 1.63,
+        "orb_factor": 0.729
+      },
+      {
+        "p1": "Mars",
+        "p2": "ASC",
+        "angle": 180,
+        "name": "对冲",
+        "symbol": "☍",
+        "orb": 2.61,
+        "orb_factor": 0.673
+      },
+      {
+        "p1": "Neptune",
+        "p2": "Pluto",
+        "angle": 60,
+        "name": "六合",
+        "symbol": "⚹",
+        "orb": 1.75,
+        "orb_factor": 0.562
+      },
+      {
+        "p1": "Jupiter",
+        "p2": "Neptune",
+        "angle": 180,
+        "name": "对冲",
+        "symbol": "☍",
+        "orb": 3.78,
+        "orb_factor": 0.528
+      },
+      {
+        "p1": "Mercury",
+        "p2": "Jupiter",
+        "angle": 60,
+        "name": "六合",
+        "symbol": "⚹",
+        "orb": 2.2,
+        "orb_factor": 0.45
+      },
+      {
+        "p1": "Sun",
+        "p2": "Saturn",
+        "angle": 120,
+        "name": "拱相",
+        "symbol": "△",
+        "orb": 3.87,
+        "orb_factor": 0.355
+      },
+      {
+        "p1": "Uranus",
+        "p2": "Neptune",
+        "angle": 0,
+        "name": "合相",
+        "symbol": "☌",
+        "orb": 5.22,
+        "orb_factor": 0.348
+      },
+      {
+        "p1": "Venus",
+        "p2": "Neptune",
+        "angle": 90,
+        "name": "刑相",
+        "symbol": "□",
+        "orb": 3.96,
+        "orb_factor": 0.34
+      },
+      {
+        "p1": "Mars",
+        "p2": "MC",
+        "angle": 90,
+        "name": "刑相",
+        "symbol": "□",
+        "orb": 4.24,
+        "orb_factor": 0.293
+      },
+      {
+        "p1": "Pluto",
+        "p2": "ASC",
+        "angle": 60,
+        "name": "六合",
+        "symbol": "⚹",
+        "orb": 3.2,
+        "orb_factor": 0.201
+      },
+      {
+        "p1": "Mars",
+        "p2": "Saturn",
+        "angle": 60,
+        "name": "六合",
+        "symbol": "⚹",
+        "orb": 3.25,
+        "orb_factor": 0.188
+      },
+      {
+        "p1": "Neptune",
+        "p2": "ASC",
+        "angle": 120,
+        "name": "拱相",
+        "symbol": "△",
+        "orb": 4.95,
+        "orb_factor": 0.176
+      },
+      {
+        "p1": "Jupiter",
+        "p2": "Pluto",
+        "angle": 120,
+        "name": "拱相",
+        "symbol": "△",
+        "orb": 5.53,
+        "orb_factor": 0.078
+      },
+      {
+        "p1": "Moon",
+        "p2": "Mars",
+        "angle": 0,
+        "name": "合相",
+        "symbol": "☌",
+        "orb": 7.55,
+        "orb_factor": 0.056
+      },
+      {
+        "p1": "Mercury",
+        "p2": "Pluto",
+        "angle": 180,
+        "name": "对冲",
+        "symbol": "☍",
+        "orb": 7.73,
+        "orb_factor": 0.034
+      },
+      {
+        "p1": "Mars",
+        "p2": "Pluto",
+        "angle": 120,
+        "name": "拱相",
+        "symbol": "△",
+        "orb": 5.81,
+        "orb_factor": 0.032
+      },
+      {
+        "p1": "Saturn",
+        "p2": "ASC",
+        "angle": 120,
+        "name": "拱相",
+        "symbol": "△",
+        "orb": 5.86,
+        "orb_factor": 0.023
+      },
+      {
+        "p1": "Mercury",
+        "p2": "Neptune",
+        "angle": 120,
+        "name": "拱相",
+        "symbol": "△",
+        "orb": 5.98,
+        "orb_factor": 0.003
+      }
+    ],
+    "balance": {
+      "element": {
+        "火": {
+          "weight": 0.8,
+          "planets": [
+            "Venus"
+          ],
+          "pct": 11.3
+        },
+        "土": {
+          "weight": 3.4,
+          "planets": [
+            "Sun",
+            "Mercury",
+            "Saturn",
+            "Uranus",
+            "Neptune"
+          ],
+          "pct": 47.9
+        },
+        "风": {
+          "weight": 0.0,
+          "planets": [],
+          "pct": 0.0
+        },
+        "水": {
+          "weight": 2.9,
+          "planets": [
+            "Moon",
+            "Mars",
+            "Jupiter",
+            "Pluto"
+          ],
+          "pct": 40.8
+        }
+      },
+      "mode": {
+        "基本": {
+          "weight": 3.0,
+          "planets": [
+            "Venus",
+            "Jupiter",
+            "Saturn",
+            "Uranus",
+            "Neptune"
+          ],
+          "pct": 42.3
+        },
+        "固定": {
+          "weight": 2.3,
+          "planets": [
+            "Sun",
+            "Mercury",
+            "Pluto"
+          ],
+          "pct": 32.4
+        },
+        "变动": {
+          "weight": 1.8,
+          "planets": [
+            "Moon",
+            "Mars"
+          ],
+          "pct": 25.4
+        }
+      },
+      "dominant_element": "土",
+      "lacking_element": "风",
+      "dominant_mode": "基本",
+      "lacking_mode": "变动"
+    },
+    "time_known": true
+  },
+  "forecasts": {
+    "day": {
+      "label": "今日运势",
+      "date_range": "2026-09-02 ~ 2026-09-03",
+      "scores": {
+        "domains": {
+          "事业": {
+            "score": 41,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 21,
+            "raw": -0.5757999999999999
+          },
+          "财富": {
+            "score": 50,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 23,
+            "raw": 0.022566666666666624
+          },
+          "爱情": {
+            "score": 43,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 18,
+            "raw": -0.3969666666666667
+          },
+          "健康": {
+            "score": 44,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 15,
+            "raw": -0.3827
+          },
+          "学业": {
+            "score": 66,
+            "rating": "顺遂",
+            "icon": "✨",
+            "n": 23,
+            "raw": 1.0141
+          },
+          "人际": {
+            "score": 60,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 31,
+            "raw": 0.5791666666666666
+          }
+        },
+        "n_events": 104,
+        "overall": 74,
+        "overall_raw": 1.5767666666666669,
+        "overall_rating": "顺遂",
+        "overall_icon": "✨",
+        "confidence": 0.87
+      },
+      "key_events": [
+        {
+          "date": "2026-09-02",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Uranus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.14,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-09-02",
+          "transit": "Mercury",
+          "transit_cn": "行运水星",
+          "natal": "Neptune",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.39,
+          "direction": "吉",
+          "theme": "信息与沟通：签约、谈判、学习、出行的窗口"
+        },
+        {
+          "date": "2026-09-02",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Mercury",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.9,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-09-03",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Neptune",
+          "aspect": "对冲",
+          "symbol": "☍",
+          "orb": 0.14,
+          "direction": "挑战",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2026-09-03",
+          "transit": "Moon",
+          "transit_cn": "行运月亮",
+          "natal": "ASC",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 1.44,
+          "direction": "吉",
+          "theme": "情绪潮汐：放大所触领域的感受与直觉（时效以小时计）"
+        }
+      ],
+      "ingress": [],
+      "sign_ingress": []
+    },
+    "week": {
+      "label": "本周运势",
+      "date_range": "2026-09-02 ~ 2026-09-09",
+      "scores": {
+        "domains": {
+          "事业": {
+            "score": 44,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 34,
+            "raw": -0.34629999999999994
+          },
+          "财富": {
+            "score": 46,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 28,
+            "raw": -0.26287499999999997
+          },
+          "爱情": {
+            "score": 40,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 29,
+            "raw": -0.5995999999999999
+          },
+          "健康": {
+            "score": 46,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 31,
+            "raw": -0.23582499999999995
+          },
+          "学业": {
+            "score": 56,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 25,
+            "raw": 0.34865
+          },
+          "人际": {
+            "score": 53,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 44,
+            "raw": 0.15077499999999994
+          }
+        },
+        "n_events": 136,
+        "overall": 54,
+        "overall_raw": 0.24332500000000015,
+        "overall_rating": "平稳",
+        "overall_icon": "🌤",
+        "confidence": 0.85
+      },
+      "key_events": [
+        {
+          "date": "2026-09-02",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Uranus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.14,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-09-02",
+          "transit": "Mercury",
+          "transit_cn": "行运水星",
+          "natal": "Neptune",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.39,
+          "direction": "吉",
+          "theme": "信息与沟通：签约、谈判、学习、出行的窗口"
+        },
+        {
+          "date": "2026-09-06",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Neptune",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.56,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-09-06",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Pluto",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.7,
+          "direction": "吉",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2026-09-02",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Mercury",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.9,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        }
+      ],
+      "ingress": [],
+      "sign_ingress": [
+        {
+          "date": "2026-09-03",
+          "planet": "Moon",
+          "planet_cn": "行运月亮",
+          "from_sign": "金牛座",
+          "to_sign": "双子座",
+          "theme": "情绪潮汐：放大所触领域的感受与直觉（时效以小时计）"
+        },
+        {
+          "date": "2026-09-06",
+          "planet": "Moon",
+          "planet_cn": "行运月亮",
+          "from_sign": "双子座",
+          "to_sign": "巨蟹座",
+          "theme": "情绪潮汐：放大所触领域的感受与直觉（时效以小时计）"
+        },
+        {
+          "date": "2026-09-08",
+          "planet": "Moon",
+          "planet_cn": "行运月亮",
+          "from_sign": "巨蟹座",
+          "to_sign": "狮子座",
+          "theme": "情绪潮汐：放大所触领域的感受与直觉（时效以小时计）"
+        }
+      ]
+    },
+    "month": {
+      "label": "本月运势",
+      "date_range": "2026-09-02 ~ 2026-10-02",
+      "scores": {
+        "domains": {
+          "事业": {
+            "score": 57,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 68,
+            "raw": 0.4457125
+          },
+          "财富": {
+            "score": 48,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 44,
+            "raw": -0.12304999999999999
+          },
+          "爱情": {
+            "score": 49,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 60,
+            "raw": -0.03269999999999998
+          },
+          "健康": {
+            "score": 54,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 77,
+            "raw": 0.23758749999999998
+          },
+          "学业": {
+            "score": 44,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 38,
+            "raw": -0.36245000000000005
+          },
+          "人际": {
+            "score": 49,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 76,
+            "raw": -0.04390000000000005
+          }
+        },
+        "n_events": 225,
+        "overall": 48,
+        "overall_raw": -0.11018749999999991,
+        "overall_rating": "波动",
+        "overall_icon": "🌧",
+        "confidence": 0.86
+      },
+      "key_events": [
+        {
+          "date": "2026-09-14",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Mars",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.03,
+          "direction": "吉",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2026-09-23",
+          "transit": "Jupiter",
+          "transit_cn": "行运木星",
+          "natal": "Venus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.09,
+          "direction": "吉",
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        },
+        {
+          "date": "2026-09-02",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Uranus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.14,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-09-27",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Moon",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.15,
+          "direction": "吉",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2026-09-10",
+          "transit": "Mercury",
+          "transit_cn": "行运水星",
+          "natal": "Sun",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.23,
+          "direction": "吉",
+          "theme": "信息与沟通：签约、谈判、学习、出行的窗口"
+        }
+      ],
+      "ingress": [],
+      "sign_ingress": [
+        {
+          "date": "2026-09-10",
+          "planet": "Venus",
+          "planet_cn": "行运金星",
+          "from_sign": "天秤座",
+          "to_sign": "天蝎座",
+          "theme": "爱与价值：桃花、审美、财务进账的甜蜜点"
+        },
+        {
+          "date": "2026-09-11",
+          "planet": "Mercury",
+          "planet_cn": "行运水星",
+          "from_sign": "处女座",
+          "to_sign": "天秤座",
+          "theme": "信息与沟通：签约、谈判、学习、出行的窗口"
+        },
+        {
+          "date": "2026-09-23",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "处女座",
+          "to_sign": "天秤座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-09-28",
+          "planet": "Mars",
+          "planet_cn": "行运火星",
+          "from_sign": "巨蟹座",
+          "to_sign": "狮子座",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2026-09-30",
+          "planet": "Mercury",
+          "planet_cn": "行运水星",
+          "from_sign": "天秤座",
+          "to_sign": "天蝎座",
+          "theme": "信息与沟通：签约、谈判、学习、出行的窗口"
+        }
+      ]
+    },
+    "half_year": {
+      "label": "未来半年运势",
+      "date_range": "2026-09-02 ~ 2027-03-03",
+      "scores": {
+        "domains": {
+          "事业": {
+            "score": 51,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 75,
+            "raw": 0.0518714285714286
+          },
+          "财富": {
+            "score": 49,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 45,
+            "raw": -0.05699285714285712
+          },
+          "爱情": {
+            "score": 54,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 58,
+            "raw": 0.2502785714285714
+          },
+          "健康": {
+            "score": 51,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 95,
+            "raw": 0.0589
+          },
+          "学业": {
+            "score": 48,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 48,
+            "raw": -0.09835714285714288
+          },
+          "人际": {
+            "score": 56,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 85,
+            "raw": 0.35687857142857143
+          }
+        },
+        "n_events": 241,
+        "overall": 50,
+        "overall_raw": -0.013692857142857182,
+        "overall_rating": "平稳",
+        "overall_icon": "🌤",
+        "confidence": 0.81
+      },
+      "key_events": [
+        {
+          "date": "2026-12-23",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Mercury",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.04,
+          "direction": "吉",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2026-09-02",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Uranus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.14,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-01-20",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Sun",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.34,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-09-16",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Mars",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.67,
+          "direction": "吉",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2026-12-23",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Uranus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.72,
+          "direction": "吉",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        }
+      ],
+      "ingress": [
+        {
+          "date": "2026-10-17",
+          "planet": "Jupiter",
+          "planet_cn": "行运木星",
+          "from_house": 11,
+          "to_house": 12,
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        },
+        {
+          "date": "2027-02-10",
+          "planet": "Jupiter",
+          "planet_cn": "行运木星",
+          "from_house": 12,
+          "to_house": 11,
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        }
+      ],
+      "sign_ingress": [
+        {
+          "date": "2026-09-23",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "处女座",
+          "to_sign": "天秤座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-10-23",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "天秤座",
+          "to_sign": "天蝎座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-11-22",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "天蝎座",
+          "to_sign": "射手座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-12-22",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "射手座",
+          "to_sign": "摩羯座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-01-20",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "摩羯座",
+          "to_sign": "水瓶座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-02-19",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "水瓶座",
+          "to_sign": "双鱼座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        }
+      ]
+    },
+    "year": {
+      "label": "全年运势",
+      "date_range": "2026-09-02 ~ 2027-09-02",
+      "scores": {
+        "domains": {
+          "事业": {
+            "score": 51,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 130,
+            "raw": 0.030084615384615383
+          },
+          "财富": {
+            "score": 51,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 86,
+            "raw": 0.04146153846153844
+          },
+          "爱情": {
+            "score": 53,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 103,
+            "raw": 0.20656538461538457
+          },
+          "健康": {
+            "score": 48,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 147,
+            "raw": -0.13267692307692308
+          },
+          "学业": {
+            "score": 48,
+            "rating": "波动",
+            "icon": "🌧",
+            "n": 85,
+            "raw": -0.09462692307692305
+          },
+          "人际": {
+            "score": 54,
+            "rating": "平稳",
+            "icon": "🌤",
+            "n": 149,
+            "raw": 0.2238384615384615
+          }
+        },
+        "n_events": 414,
+        "overall": 48,
+        "overall_raw": -0.0990346153846154,
+        "overall_rating": "波动",
+        "overall_icon": "🌧",
+        "confidence": 0.81
+      },
+      "key_events": [
+        {
+          "date": "2027-09-02",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Uranus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.09,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-01-26",
+          "transit": "Mars",
+          "transit_cn": "行运火星",
+          "natal": "Uranus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.12,
+          "direction": "吉",
+          "theme": "行动与冲突：执行力爆棚，同时易怒易冲撞"
+        },
+        {
+          "date": "2027-09-02",
+          "transit": "Jupiter",
+          "transit_cn": "行运木星",
+          "natal": "Mercury",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.28,
+          "direction": "吉",
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        },
+        {
+          "date": "2027-05-08",
+          "transit": "Jupiter",
+          "transit_cn": "行运木星",
+          "natal": "Venus",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.29,
+          "direction": "吉",
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        },
+        {
+          "date": "2026-11-14",
+          "transit": "Sun",
+          "transit_cn": "行运太阳",
+          "natal": "Mars",
+          "aspect": "拱相",
+          "symbol": "△",
+          "orb": 0.6,
+          "direction": "吉",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        }
+      ],
+      "ingress": [
+        {
+          "date": "2026-10-17",
+          "planet": "Jupiter",
+          "planet_cn": "行运木星",
+          "from_house": 11,
+          "to_house": 12,
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        },
+        {
+          "date": "2027-02-10",
+          "planet": "Jupiter",
+          "planet_cn": "行运木星",
+          "from_house": 12,
+          "to_house": 11,
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        },
+        {
+          "date": "2027-03-13",
+          "planet": "Saturn",
+          "planet_cn": "行运土星",
+          "from_house": 7,
+          "to_house": 8,
+          "theme": "压实与考验：二十九年的大课，所触领域被要求“负责”"
+        },
+        {
+          "date": "2027-06-14",
+          "planet": "Jupiter",
+          "planet_cn": "行运木星",
+          "from_house": 11,
+          "to_house": 12,
+          "theme": "扩张与机遇：十二年一遇的幸运窗口，所触领域被放大"
+        }
+      ],
+      "sign_ingress": [
+        {
+          "date": "2026-09-23",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "处女座",
+          "to_sign": "天秤座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-10-23",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "天秤座",
+          "to_sign": "天蝎座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-11-22",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "天蝎座",
+          "to_sign": "射手座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2026-12-22",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "射手座",
+          "to_sign": "摩羯座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-01-20",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "摩羯座",
+          "to_sign": "水瓶座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-02-19",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "水瓶座",
+          "to_sign": "双鱼座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-03-21",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "双鱼座",
+          "to_sign": "白羊座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-04-20",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "白羊座",
+          "to_sign": "金牛座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-05-21",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "金牛座",
+          "to_sign": "双子座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-06-22",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "双子座",
+          "to_sign": "巨蟹座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-07-23",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "巨蟹座",
+          "to_sign": "狮子座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        },
+        {
+          "date": "2027-08-23",
+          "planet": "Sun",
+          "planet_cn": "行运太阳",
+          "from_sign": "狮子座",
+          "to_sign": "处女座",
+          "theme": "聚焦与彰显：照亮所触领域，带来存在感与主动权"
+        }
+      ]
+    }
+  },
+  "remedy": {
+    "natal": {
+      "sun": {
+        "sign": "金牛座",
+        "stone": "祖母绿",
+        "crystal": "绿幽灵",
+        "colors": [
+          "墨绿",
+          "大地棕"
+        ],
+        "numbers": [
+          2,
+          6
+        ],
+        "metal": "铜",
+        "direction": "东北",
+        "wear": "绿幽灵吊坠贴身佩戴，求财场景配黄铜饰品"
+      },
+      "moon": {
+        "sign": "双鱼座",
+        "stone": "海蓝宝",
+        "crystal": "紫锂辉",
+        "colors": [
+          "海蓝",
+          "薰衣草紫"
+        ],
+        "numbers": [
+          3,
+          12
+        ],
+        "metal": "白金",
+        "direction": "西北偏西",
+        "wear": "海蓝宝戒指，创作/冥想日佩戴"
+      },
+      "asc": {
+        "sign": "处女座",
+        "stone": "蓝宝石",
+        "crystal": "萤石",
+        "colors": [
+          "藏青",
+          "米白"
+        ],
+        "numbers": [
+          5,
+          6
+        ],
+        "metal": "铂",
+        "direction": "西南",
+        "wear": "萤石置于工位左手边，蓝宝石戒指助专注"
+      },
+      "element_boost": {
+        "element": "风",
+        "pct": 0.0,
+        "meaning": "沟通、思维、人际连接",
+        "colors": [
+          "天蓝",
+          "白",
+          "薄荷绿"
+        ],
+        "stones": [
+          "海蓝宝",
+          "白水晶",
+          "萤石"
+        ],
+        "advice": "多开口表达与写作，参加社群活动，工位保持通风"
+      },
+      "element_note": "本命土元素最强（47.9%），风元素最弱（0.0%）→ 宜补风（沟通、思维、人际连接）"
+    },
+    "transit": {
+      "planet": "Mars",
+      "wear": "红玛瑙/石榴石",
+      "why": "行运火星当值：提升行动力，化解冲撞",
+      "lucky": {
+        "number": 9,
+        "color": "红色"
+      }
+    },
+    "summary": {
+      "主守护石": "祖母绿",
+      "情绪守护石": "海蓝宝",
+      "气场守护石": "蓝宝石",
+      "当期佩戴": "红玛瑙/石榴石",
+      "幸运色": [
+        "墨绿",
+        "大地棕",
+        "天蓝"
+      ],
+      "幸运数字": [
+        2,
+        6
+      ],
+      "开运方位": "东北",
+      "守护金属": "铜"
+    }
+  },
+  "disclaimer": "本报告基于西洋占星学的象征体系生成，仅供文化娱乐与自我探索参考，不构成医疗、法律、投资或任何现实决策依据。人生走向由你的选择与行动决定。"
+}

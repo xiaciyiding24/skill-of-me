@@ -1,0 +1,116 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "updated": "2026-07-27",
+    "note": "专利/商标/外观设计检索入口与字段映射。"
+  },
+  "databases": [
+    {
+      "name": "中国国家知识产权局",
+      "name_en": "China National Intellectual Property Administration (CNIPA)",
+      "region": "CN",
+      "types": ["invention", "utility_model", "design"],
+      "search_url": "https://pss-system.cnipa.gov.cn/",
+      "english_search_url": "https://english.cnipa.gov.cn/",
+      "api_available": false,
+      "fields": ["申请号", "公开号", "申请人", "发明人", "IPC分类号", "摘要", "权利要求"],
+      "notes": "中国发明/实用新型/外观设计专利官方检索入口。"
+    },
+    {
+      "name": "Google Patents",
+      "name_en": "Google Patents",
+      "region": "GLOBAL",
+      "types": ["invention", "utility_model", "design"],
+      "search_url": "https://patents.google.com/",
+      "api_available": false,
+      "fields": ["publication_number", "title", "abstract", "claims", "inventor", "assignee", "priority_date"],
+      "notes": "聚合多国专利，含 CN/US/EP/JP/KR 等，免费。"
+    },
+    {
+      "name": "USPTO",
+      "name_en": "United States Patent and Trademark Office",
+      "region": "US",
+      "types": ["invention", "design", "trademark"],
+      "search_url": "https://www.uspto.gov/patents/search",
+      "api_available": true,
+      "api_doc": "https://developer.uspto.gov/",
+      "fields": ["patent_number", "title", "abstract", "inventor", "assignee", "claims", "classification"],
+      "notes": "美国专利与商标局；含 PAIR/PEDS 申请案状态查询。"
+    },
+    {
+      "name": "EPO Espacenet",
+      "name_en": "European Patent Office (Espacenet)",
+      "region": "EU",
+      "types": ["invention"],
+      "search_url": "https://worldwide.espacenet.com/",
+      "api_available": true,
+      "fields": ["publication_number", "title", "abstract", "inventor", "applicant", "classification"],
+      "notes": "Espacenet 覆盖全球 100+ 国家专利数据；含机器翻译。"
+    },
+    {
+      "name": "WIPO PATENTSCOPE",
+      "name_en": "World Intellectual Property Organization",
+      "region": "GLOBAL",
+      "types": ["invention", "international"],
+      "search_url": "https://patentscope.wipo.int/",
+      "api_available": true,
+      "fields": ["publication_number", "international_classification", "applicant", "priority_date"],
+      "notes": "PCT 国际专利检索；含成员国国家阶段信息。"
+    },
+    {
+      "name": "JPO",
+      "name_en": "Japan Patent Office",
+      "region": "JP",
+      "types": ["invention", "design"],
+      "search_url": "https://www.j-platpat.inpit.go.jp/",
+      "api_available": false,
+      "fields": ["公開番号", "出願番号", "発明者", "出願人", "IPC"],
+      "notes": "日本特许厅；J-PlatPat 提供多语言界面。"
+    },
+    {
+      "name": "KIPRIS",
+      "name_en": "Korea Intellectual Property Rights Information Service",
+      "region": "KR",
+      "types": ["invention", "utility_model", "design", "trademark"],
+      "search_url": "https://www.kipris.or.kr/",
+      "api_available": true,
+      "fields": ["출원번호", "등록번호", "출원인", "발명자"],
+      "notes": "韩国知识产权检索服务；含英文界面。"
+    },
+    {
+      "name": "TIPO",
+      "name_en": "Taiwan Intellectual Property Office",
+      "region": "TW",
+      "types": ["invention", "design", "trademark"],
+      "search_url": "https://www.tipo.gov.tw/",
+      "api_available": false,
+      "fields": ["證書號", "申請號", "申請人", "發明人"],
+      "notes": "台湾经济部智慧财产局。"
+    },
+    {
+      "name": "HKIPD",
+      "name_en": "Hong Kong Intellectual Property Department",
+      "region": "HK",
+      "types": ["design", "trademark"],
+      "search_url": "https://www.ipd.gov.hk/",
+      "api_available": false,
+      "fields": ["registration_number", "applicant"],
+      "notes": "香港知识产权署；外观设计与商标检索；发明专利以 PCT/EP 为基础。"
+    },
+    {
+      "name": "澳门经济及科技发展局",
+      "name_en": "Macao Economic and Technological Development Bureau",
+      "region": "MO",
+      "types": ["trademark", "design"],
+      "search_url": "https://www.dsedt.gov.mo/",
+      "api_available": false,
+      "fields": ["registration_number"],
+      "notes": "澳门知识产权；含商标与设计专利。"
+    }
+  ],
+  "search_strategies": {
+    "novelty": "以权利要求关键词 + 申请人 + 优先权日组合检索，必要时扩展到 IPC 分类号邻域。",
+    "inventiveness": "对比最相似现有专利的技术方案差异，评估非显而易见性。",
+    "design_patent": "外观设计以图片特征为主，配合产品类别分类号（洛迦诺分类）。"
+  }
+}

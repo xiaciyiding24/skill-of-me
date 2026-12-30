@@ -1,0 +1,5 @@
+# 可选依赖：核心功能零依赖可跑
+python-docx>=0.8.11      # Word 报告
+pyttsx3>=2.90            # TTS（缺省走 Windows PowerShell System.Speech）
+SpeechRecognition>=3.10  # 麦克风 STT（需网络；缺省打字）
+# 开发期数据生成才需要：sxtwl、lunar_python

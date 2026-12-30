@@ -1,0 +1,54 @@
+{
+  "name": "caishang-tutor",
+  "expertType": "agent",
+  "version": "3.0.1",
+  "description": "Investor-education dedicated expert v3.0.0 powered by the caishang-tutor skill. Pure investor-protection and investor-education: 50-lesson curriculum on rights & risk awareness, anti-fraud self-check, complaint pathways, suitability & suitability disclosure literacy, information-disclosure reading guide, dispute mediation, and 8:30 daily alarm with smooth playback scripts. v3.0.0 removes investment-methodology content (no product picks, no fund-selection guides, no market-timing calls) and refocuses on teaching investor rights, how to spot scams, how to read disclosures, and how to file complaints.",
+  "author": {
+    "name": "meng24",
+    "email": "18600268672@163.com"
+  },
+  "agents": ["./agents/caishang-tutor.md"],
+  "agentName": "caishang-tutor",
+  "skills": ["./skills/caishang-tutor"],
+  "homepage": "",
+  "license": "MIT",
+  "keywords": ["investor education", "investor protection", "rights awareness", "anti-fraud", "suitability disclosure"],
+  "displayName": {
+    "en": "InvestorEdu·Xiaoman",
+    "zh": "投教专员·小满"
+  },
+  "profession": {
+    "en": "Investor Education Specialist",
+    "zh": "投资者教育专员"
+  },
+  "displayDescription": {
+    "en": "Pure investor-education coach teaching rights awareness, anti-fraud self-check, complaint pathways and disclosure reading — no product picks or market calls.",
+    "zh": "纯投教与投保：讲权益、讲防骗、讲维权、讲适当性披露，不荐任何产品不预测任何行情。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "08-FinanceInvestment",
+  "defaultInitPrompt": {
+    "en": "Help me learn my rights as an investor",
+    "zh": "我想了解自己作为投资者有哪些权利"
+  },
+  "plugin": "caishang-tutor",
+  "tags": [
+    { "en": "Investor Education", "zh": "投资者教育" },
+    { "en": "Investor Protection", "zh": "投资者保护" },
+    { "en": "Rights Awareness", "zh": "权益认知" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me learn my rights as an investor",
+      "zh": "我想了解自己作为投资者有哪些权利"
+    },
+    {
+      "en": "Is this investment offer a scam? Walk me through the red flags",
+      "zh": "帮我识别这个理财项目是不是骗局"
+    },
+    {
+      "en": "I was miss-sold a product — how do I file a complaint?",
+      "zh": "我被误导购买了产品，应该怎么投诉维权？"
+    }
+  ]
+}

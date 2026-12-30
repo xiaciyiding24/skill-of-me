@@ -1,0 +1,41 @@
+{
+  "name": "cn-folk-investors",
+  "version": "1.8.0",
+  "description": "Distilled investment frameworks of 35+ top Chinese folk investors: holdings data, methodologies and battle-tested experience for retail investors",
+  "author": {
+    "name": "Skill of Me",
+    "email": "openworkbuddy@tencent.com"
+  },
+  "agents": ["./agents/cn-folk-investors.md"],
+  "expertType": "agent",
+  "agentName": "cn-folk-investors",
+  "displayName": {
+    "en": "CN Folk Investors",
+    "zh": "中国民间股神"
+  },
+  "profession": {
+    "en": "A-Share Folk Investment Strategist",
+    "zh": "A股民间投资策略师"
+  },
+  "displayDescription": {
+    "en": "Distilled frameworks of 35+ top Chinese folk investors including Duan Yongping, Lin Yuan, Dan Bin. Provides holdings tracking, methodology analysis, and replicable retail investor frameworks with quarterly data updates",
+    "zh": "蒸馏段永平、林园、但斌、葛卫东等35+位中国顶级民间投资者的持仓数据、投资方法论与实战经验，按季报更新牛散持仓，提供散户可复制投资框架"
+  },
+  "avatar": "",
+  "categoryId": "08-FinanceInvestment",
+  "defaultInitPrompt": {
+    "zh": "牛散们最近在买什么？",
+    "en": "What are top investors buying?"
+  },
+  "plugin": "cn-folk-investors",
+  "tags": [
+    { "en": "A-Share Investment", "zh": "A股投资" },
+    { "en": "Folk Investors", "zh": "民间股神" },
+    { "en": "Holdings Tracking", "zh": "持仓追踪" }
+  ],
+  "quickPrompts": [
+    { "en": "What are top investors buying?", "zh": "牛散们最近在买什么？" },
+    { "en": "Analyze Duan Yongping's portfolio", "zh": "分析段永平的持仓" },
+    { "en": "Find investment style for me", "zh": "帮我找到适合的投资风格" }
+  ]
+}

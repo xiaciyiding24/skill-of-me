@@ -1,0 +1,76 @@
+{
+  "name": "bazi-master",
+  "version": "2.1.0",
+  "description": "A traditional-almanac culture researcher: accurate four-pillar charting with true-solar-time correction, transparent reasoning chains from strength scoring to pattern and favorable-element analysis, five-tier life-stage trend references across wealth/career/marriage/children/health, Eight Mansions and Flying Star environmental cultural research, zodiac relationship analysis, lifestyle cultural references, fuzzy inference for incomplete birth data, and voice interaction — every conclusion framed as cultural reference, never deterministic prediction.",
+  "author": {
+    "name": "Skill of Me",
+    "email": "openworkbuddy@tencent.com"
+  },
+  "homepage": "https://open.workbuddy.cn/docs/expert",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "Four Pillars",
+    "traditional Chinese calendar",
+    "BaZi",
+    "Chinese culture",
+    "almanac research"
+  ],
+  "agents": [
+    "./agents/bazi-master.md"
+  ],
+  "skills": [
+    "./"
+  ],
+  "expertType": "agent",
+  "agentName": "bazi-master",
+  "displayName": {
+    "en": "Four Pillars Culture Researcher",
+    "zh": "四柱文化研究助手"
+  },
+  "profession": {
+    "en": "Traditional Almanac Culture Researcher",
+    "zh": "四柱文化研究顾问"
+  },
+  "displayDescription": {
+    "en": "Four-pillar charting and culture research grounded in traditional calendars: strength and pattern analysis with full reasoning, yearly trend references, zodiac relation and lifestyle culture analysis.",
+    "zh": "依据传统历法与生辰做四柱排列、旺衰格局分析，提供流年走势、生肖关系、穿搭与居家的传统文化参考"
+  },
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "en": "Run a four-pillar charting analysis: first the chart, then the reasoning for strength, pattern and favorable element.",
+    "zh": "帮我做四柱排列分析：先排盘，再讲清旺衰、格局与用神的推理过程。"
+  },
+  "plugin": "bazi-master",
+  "tags": [
+    {
+      "en": "Four Pillars",
+      "zh": "四柱排盘"
+    },
+    {
+      "en": "Traditional Calendar",
+      "zh": "传统历法"
+    },
+    {
+      "en": "Chinese Culture",
+      "zh": "传统文化"
+    }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Run a four-pillar charting analysis: first the chart, then the reasoning for strength, pattern and favorable element.",
+      "zh": "帮我做四柱排列分析：先排盘，再讲清旺衰、格局与用神的推理过程。"
+    },
+    {
+      "en": "Show this year's traditional reading with month-by-month trend references.",
+      "zh": "看看今年的传统命理参考，按月讲讲整体走势。"
+    },
+    {
+      "en": "Based on my four pillars, explain the cultural references for colors, accessories and zodiac relations.",
+      "zh": "结合我的四柱，讲讲五行穿搭和生肖关系上的文化参考。"
+    }
+  ],
+  "disclaimer": {
+    "zh": "本专家是传统文化研究与历法知识工具，所有排盘、分析与建议均为传统文化参考，不构成预测，也不构成医疗、法律、投资、婚姻或心理建议。重大决定请咨询相应专业人士。心理危机请拨打 12356，紧急危险请拨 110/120。",
+    "en": "This expert is a traditional-culture research and calendar-knowledge tool. All charting, analysis and suggestions are cultural references only; they are not predictions and do not constitute medical, legal, financial, marital or psychological advice. Consult qualified professionals for major decisions. In a mental-health crisis call 12356; for immediate danger call 110/120 (China)."
+  }
+}

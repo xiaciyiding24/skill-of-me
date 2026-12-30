@@ -1,0 +1,107 @@
+{
+  "schema": "fund-advisor/data-quality@1",
+  "generated_at": "2026-12-17 14:00:25",
+  "data_dir": "D:\\claude 开发\\skill of me\\fund-advisor\\data",
+  "status": "healthy",
+  "score": 100.0,
+  "counts": {
+    "managers": 4423,
+    "managers_unique": 4423,
+    "products": 30927,
+    "products_unique": 30927,
+    "companies": 162,
+    "companies_unique": 162,
+    "holdings_rows": 5929,
+    "holdings_funds": 632,
+    "holdings_stocks": 1219,
+    "views": 1400,
+    "news": 1185
+  },
+  "duplicates": {
+    "managers": 0,
+    "products": 0,
+    "companies": 0
+  },
+  "coverage": {
+    "manager_current_fund_in_products_pct": 100.0,
+    "holdings_fund_in_products_pct": 100.0
+  },
+  "freshness": {
+    "managers": {
+      "date": "2026-12-17",
+      "days_old": 0,
+      "status": "fresh"
+    },
+    "products": {
+      "date": "2026-12-17",
+      "days_old": 0,
+      "status": "fresh"
+    },
+    "companies": {
+      "date": "2026-12-17",
+      "days_old": 0,
+      "status": "fresh"
+    },
+    "holdings": {
+      "date": "2026-10-28T00:38:12.452900",
+      "days_old": 50,
+      "status": "stale"
+    },
+    "views": {
+      "date": "2026-10-29",
+      "days_old": 49,
+      "status": "stale"
+    },
+    "news": {
+      "date": "2026-12-17",
+      "days_old": 0,
+      "status": "fresh"
+    }
+  },
+  "files": {
+    "managers": {
+      "name": "fund_managers_distilled.json",
+      "exists": true,
+      "size_kb": 2384.5,
+      "rows": 4423
+    },
+    "products": {
+      "name": "fund_products.json",
+      "exists": true,
+      "size_kb": 1622.6,
+      "rows": 30927
+    },
+    "companies": {
+      "name": "fund_companies_distilled.json",
+      "exists": true,
+      "size_kb": 56.1,
+      "rows": 162
+    },
+    "holdings": {
+      "name": "holdings_database.json",
+      "exists": true,
+      "size_kb": 256.0,
+      "rows": 5929
+    },
+    "views": {
+      "name": "manager_views.json",
+      "exists": true,
+      "size_kb": 1442.6,
+      "rows": 1400
+    },
+    "news": {
+      "name": "manager_news.json",
+      "exists": true,
+      "size_kb": 24.1,
+      "rows": 1185
+    }
+  },
+  "issues": [],
+  "components": {
+    "files": 30.0,
+    "counts": 25.0,
+    "duplicates": 10.0,
+    "coverage": 20.0,
+    "freshness": 15.0
+  }
+}

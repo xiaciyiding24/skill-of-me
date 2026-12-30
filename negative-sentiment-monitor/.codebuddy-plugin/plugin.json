@@ -1,0 +1,45 @@
+{
+  "name": "negative-sentiment-monitor",
+  "version": "3.0.0",
+  "description": "全平台负面舆情监控与智能投诉处理系统：50+平台全覆盖，源头溯源与传播追踪，内容交叉核实，自动扫描闭环，CLI/MCP/对话三入口",
+  "displayName": {
+    "zh": "舆情监控助手",
+    "en": "Sentiment Monitor"
+  },
+  "displayDescription": {
+    "zh": "50+平台舆情监控管线，源头溯源传播追踪，内容交叉核实验证，一键投诉，自动定时扫描闭环",
+    "en": "50+ platform sentiment monitoring: source tracing, cross-verification, one-click complaints, auto-scan closed loop, CLI + MCP + dialog"
+  },
+  "categoryId": "07-OfficeAutomation",
+  "expertType": "office",
+  "agentName": "舆情监控助手",
+  "profession": {
+    "zh": "公关媒体专家",
+    "en": "PR Media Expert"
+  },
+  "tags": [
+    {"zh": "舆情监控", "en": "Sentiment Monitor"},
+    {"zh": "溯源核实", "en": "Source Tracing"},
+    {"zh": "投诉处理", "en": "Complaint Handler"}
+  ],
+  "avatar": "",
+  "agents": ["agents/negative-sentiment-monitor.md"],
+  "defaultInitPrompt": {
+    "zh": "扫描全部平台并溯源核实负面舆情",
+    "en": "Scan all platforms and verify negative sentiment with source tracing"
+  },
+  "quickPrompts": [
+    {
+      "zh": "扫描全部平台并溯源核实负面舆情",
+      "en": "Scan all platforms and verify negative sentiment with source tracing"
+    },
+    {
+      "zh": "添加监控对象",
+      "en": "Add monitoring target"
+    },
+    {
+      "zh": "查询今天的溯源核实结果",
+      "en": "Query today's source tracing and verification results"
+    }
+  ]
+}

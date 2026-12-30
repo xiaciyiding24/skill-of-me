@@ -1,0 +1,54 @@
+{
+  "name": "astro-fortune",
+  "expertType": "agent",
+  "version": "1.2.1",
+  "description": "Astrology fortune expert powered by the astro-fortune skill: natal charts, quantified daily-to-yearly fortune scores, couple synastry and lucky guidance.",
+  "author": {
+    "name": "meng24",
+    "email": "18600268672@163.com"
+  },
+  "agents": ["./agents/astro-fortune.md"],
+  "agentName": "astro-fortune",
+  "skills": ["./skills/astro-fortune"],
+  "homepage": "",
+  "license": "MIT",
+  "keywords": ["astrology", "horoscope", "synastry"],
+  "displayName": {
+    "en": "Astria",
+    "zh": "占星师·星野"
+  },
+  "profession": {
+    "en": "Astrologer",
+    "zh": "占星运势顾问"
+  },
+  "displayDescription": {
+    "en": "Natal charts, quantified daily-to-yearly fortune scores and couple synastry with lucky guidance.",
+    "zh": "输入生日出生地，为你排出本命星盘与日月升星座，量化每日到全年运势，解读情侣合盘，附守护石开运建议。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "en": "Check my fortune today",
+    "zh": "看看我今天的运势"
+  },
+  "plugin": "astro-fortune",
+  "tags": [
+    { "en": "Astrology", "zh": "占星" },
+    { "en": "Horoscope", "zh": "星座运势" },
+    { "en": "Synastry", "zh": "情侣合盘" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Check my fortune today",
+      "zh": "看看我今天的运势"
+    },
+    {
+      "en": "Read my natal chart",
+      "zh": "帮我排一下本命星盘"
+    },
+    {
+      "en": "Run a couple synastry for us",
+      "zh": "我们俩合不合？来个情侣合盘"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==75.8.2", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fund-advisor"
+version = "12.9.1"
+description = "基金投资智能顾问 - 数据质量审计/实时估值与官方净值/数据运维CLI + 投顾/投后/配置与优化/目标跟踪/量化回测/因子/情景/经理对话/跟仓/行为画像/定制报告/语音交互/自进化学习 + 外部MCP数据接入 + 知识库互联/目标产品池/组合录入/X光透视/市场脉搏 + 产品业绩筛选/排行/对比 + 2026-12-17 全量数据刷新"
+requires-python = ">=3.8"
+# 零依赖:core skill 只需要 Python 3.8+ 标准库
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/example/fund-advisor"
+Documentation = "https://github.com/example/fund-advisor/blob/main/SKILL.md"
+"Bug Tracker" = "https://github.com/example/fund-advisor/issues"
+
+[project.scripts]
+fund-advisor = "fund_advisor.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts*", "fund_advisor*"]
+
+[tool.setuptools.package-data]
+# 数据目录在包根而不是 fund_advisor/ 内；core 运行只读包根 data/，
+# 不声明不存在的 py.typed 与包内 data/*.json，避免打包时产生空占位。
+"scripts" = ["**/*.json", "**/*.md"]

@@ -1,0 +1,5 @@
+# 运行时零第三方依赖（纯标准库：math、datetime、sqlite3、http.client、json）
+# 以下为开发/测试依赖：
+pytest>=7.0
+# 可选：装了就跑 tests/test_swisseph_golden.py 与权威星历逐宫头/逐行星对照，没装自动跳过
+# pyswisseph>=2.10
