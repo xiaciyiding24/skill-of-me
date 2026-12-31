@@ -1,5 +1,9 @@
 ---
 name: sanjibao-finance-writing
+display_name: "三大报财经写作与审稿"
+display_name_en: "Financial News Writing & Editorial Review"
+description_zh: "面向《中国证券报》《上海证券报》《中国基金报》的财经新闻起稿、改稿、跨媒体改写、标题撰写与事实/合规审校；覆盖市场快讯、政策宏观、公司产业、调研、专访、数据服务、观察评论与投教风险。材料不足时输出采访或检索提纲；不虚构事实、实探或专访，不生成个股或基金买卖指令。"
+description_en: "A Chinese financial-news writing and editorial-review skill for drafting, revising and adapting copy in the styles of China Securities Journal, Shanghai Securities News and China Fund News. Covers market briefs, policy and macro, companies and industries, field reporting, interviews, data-led service pieces, commentary and investor education/risk. When facts are missing, it returns interview or research outlines rather than inventing reporting. It does not provide stock or fund buy/sell instructions."
 description: 本技能用于按中国证券报（cs）、上海证券报（cn）、中国基金报（fund）的编辑写法做财经新闻起稿、改稿与跨媒体改写、标题撰写、事实合规审稿，以及材料不足时的采访检索提纲；覆盖 A 市场快讯、B 政策宏观、C 公司产业、D 一线实探调研、E 人物专访、F 数据榜服务、G 观察评论、H 投教风险八类。当用户提到三大报文风、三报改稿、财经新闻起稿或合规审校时使用；不用于生成个股基金买卖指令、无事实依据的新闻成稿或虚构实探专访。
 agent_created: true
 ---
