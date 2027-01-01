@@ -1,5 +1,8 @@
 ---
 name: fund-advisor
+display_name_en: "Fund Advisor"
+description_zh: "面向公募基金研究与组合管理的本地优先 Agent Skill：支持持仓导入与跟踪、基金与经理研究、产品筛选、季度持仓复盘、组合配置与穿透、量化回测、目标跟踪及报告导出。核心基于 Python 标准库，无需 pip 即可运行；MCP Server、LLM、实时数据与知识库同步为可选能力。导入持仓与本地记录默认留在设备上；仅供学习与研究，不构成投资建议。"
+description_en: "A local-first Agent Skill for mutual-fund research and portfolio workflows: import and track holdings, screen funds, research managers, review quarterly holdings, analyze and allocate portfolios, run backtests, track goals and export reports. The core uses only the Python standard library; the MCP server, LLM features, live data and knowledge-base sync are optional. Imported holdings and local records stay on-device unless the user explicitly requests an external sync. For education and research only; not investment advice."
 version: 12.9.1
 agent_created: true
 display_name: 基金投资智能顾问
